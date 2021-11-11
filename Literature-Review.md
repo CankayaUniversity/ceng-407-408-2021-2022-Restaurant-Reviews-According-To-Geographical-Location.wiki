@@ -21,7 +21,7 @@ Based on the background of the problem above, the formulation of this problem is
 How to build an application for finding the location of restaurants in the city of Ankara using the Location-Based services method?
 How to implement the application on Android-based devices using Location Based Services (LBS)?
 
-###Literature Review
+### Literature Review
 #3.1 Location-Based Services (LBS)
 Location-Based Services (LBS) is a general term used to describe the technology used to locate the device in use. LBS is a service that is used to find out the position of the user, then uses that information to provide personalized services and applications. The two main elements of LBS are:
 #3.2 Location Manager (API Maps)
@@ -51,7 +51,7 @@ This system can make it easier for users to find the nearest restaurant, so it i
 The Google Maps road data that is built is more complete to support the selection of a more diverse route.
  
  
-###6.  References
+### 6.  References
  
 Layona Rita & Budi Yulianto, An Implementation of Location Based Service (LBS) for Community Tracking. Accessed on https://journal.binus.ac.id/index.php/comtech/article/view/3749/3129 .
  
