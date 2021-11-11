@@ -28,10 +28,15 @@ Providing tools/sources for LBS, Application Programming Interface (API) Maps pr
 Users can determine their location, track movement/movement, as well as proximity to a specific location by detecting displacement.
 Currently, it is built from new information and communication technologies (New Information and Communication Technologies / NICTS) which include: mobile telecommunications systems and handheld devices, with data originating from the internet and Geographic Information Systems (GIS) using spatial databases. 
 Location-Based Services have five important components, which include:
+
 **1. Mobile Devices:** A tool used by the user to request the required information. Information can be provided in the form of sound, images, and text.
+
 **2. Communication Network:** a communication network that sends user data and requested information from the mobile terminal to the Service Provider and then sends the requested information back to the user. Communication Network can be a cellular network (GSM, CDMA), Wireless Local Area Network (WLAN), or Wireless Wide Area Network (WWAN).
+
 **3. Positioning Component:** To process service, the user's position must be known.
+
 **4. Service and Application Provider:** Service providers offer a wide range of services to users and are responsible for processing the information requested by users.
+
 **5. Data and Content Provider:** Service providers do not always keep all the required data accessible to the user. For that, data can be requested from data and content providers.
  
 Need of the Study 
