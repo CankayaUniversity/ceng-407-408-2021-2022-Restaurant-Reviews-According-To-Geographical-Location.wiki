@@ -22,11 +22,11 @@ How to build an application for finding the location of restaurants in the city 
 How to implement the application on Android-based devices using Location Based Services (LBS)?
 
 ### Literature Review
-#3.1 Location-Based Services (LBS)
+# 3.1 Location-Based Services (LBS)
 Location-Based Services (LBS) is a general term used to describe the technology used to locate the device in use. LBS is a service that is used to find out the position of the user, then uses that information to provide personalized services and applications. The two main elements of LBS are:
-#3.2 Location Manager (API Maps)
+# 3.2 Location Manager (API Maps)
 Providing tools/sources for LBS, Application Programming Interface (API) Maps provides facilities for displaying, manipulating maps along with other features such as satellite views, roads, or a combination thereof. This package is located at com.google.android.maps.
-#3.3 Location Providers (API Locations)
+# 3.3 Location Providers (API Locations)
 Users can determine their location, track movement/movement, as well as proximity to a specific location by detecting displacement.
 Currently, it is built from new information and communication technologies (New Information and Communication Technologies / NICTS) which include: mobile telecommunications systems and handheld devices, with data originating from the internet and Geographic Information Systems (GIS) using spatial databases. 
 Location-Based Services have five important components, which include:
@@ -44,7 +44,7 @@ Some companies provide table booking facility to customers if they plan to visit
  
 User interface of mobile and websites also pays a vital role as these are the platforms from where orders are placed. Some seasoned customers feel that the reviews and ratings updated on websites are scripted just because some restaurants need to be more visible on websites.
  
-###5. Conclusion
+### 5. Conclusion
 The conclusions that can be obtained from the implementation of a geographic information system to use a search for the location of a restaurant in the city of Ankara with an Android-based local-based service method are:
 This system can only be used to locate the nearest restaurant using a smartphone as this media application.
 This system can make it easier for users to find the nearest restaurant, so it is easier for users to determine which restaurant they will visit.
