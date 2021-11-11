@@ -41,9 +41,10 @@ User interface of mobile and websites also pays a vital role as these are the pl
  
 # 4. Conclusion
 The conclusions that can be obtained from the implementation of a geographic information system to use a search for the location of a restaurant in the city of Ankara with an Android-based local-based service method are:
-This system can only be used to locate the nearest restaurant using a smartphone as this media application.
-This system can make it easier for users to find the nearest restaurant, so it is easier for users to determine which restaurant they will visit.
-The Google Maps road data that is built is more complete to support the selection of a more diverse route.
+
+* This system can only be used to locate the nearest restaurant using a smartphone as this media application.
+* This system can make it easier for users to find the nearest restaurant, so it is easier for users to determine which restaurant they will visit.
+* The Google Maps road data that is built is more complete to support the selection of a more diverse route.
  
  
 # 5.  References
