@@ -16,7 +16,7 @@ The current technology also makes it easier for programmers to make this applica
 Customer would be more delighted if online food ordering services gives an option of delivery and confirmation email will be send to customer regarding order status.. In current scenario every online food ordering and delivery service firm has mobile app on various app stores and almost many people in urban areas carry smart phone. When order is placed through mobile app, customer can track their order on mobile app itself because of GPS which is already installed in every smart phone. App also shows the estimated time of the delivery (Shantashree Das, Debomalya Ghose). [5]
 	In urban areas Online food delivery services rely on urban transportation due highly dense traffic in cities. These services exploit user-generated contents to promote collaborative consumption among its members. Researcher has evaluated the impact of traffic conditions (through the use of Google Maps API) which is the key performance indicators of online food ordering and delivery services. From the overall research it is found that traffic conditions exerted no practical effects on transactions volume and delivery time fulfillment, even though early deliveries showed a quality issue association with the number of comments provided by customers after receiving the orders at door step (Juan C. Correa, 2017). [3]
  
-###Formulation of the problem
+## Formulation of the problem
 Based on the background of the problem above, the formulation of this problem is:
 How to build an application for finding the location of restaurants in the city of Ankara using the Location-Based services method?
 How to implement the application on Android-based devices using Location Based Services (LBS)?
