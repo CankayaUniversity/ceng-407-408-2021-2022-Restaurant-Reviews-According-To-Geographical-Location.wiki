@@ -1,1 +1,1 @@
-[Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/workplan1.pdf).
+[Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/workplan1.pdf)
