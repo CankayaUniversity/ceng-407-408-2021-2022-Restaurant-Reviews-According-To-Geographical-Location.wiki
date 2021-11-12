@@ -19,25 +19,25 @@ Mobile apps are the easiest way to order food. It has been observed that there i
 
 If online food ordering services offer a delivery option, the customer will be more satisfied and a confirmation email will be sent to the customer regarding the order status. In the current scenario, every online food ordering and delivery service company has a mobile app in various app stores, and almost many people carry smartphones in urban areas. When an order is placed through the mobile application, the customer can track their orders via the mobile application, thanks to the GPS installed on each smartphone. The app also shows the estimated time of delivery (Shantashree Das, Debomalya Ghose) [5].
 
+Yemeksepeti is actually a food ordering app but in Yemeksepeti you could also look at comments made for any restaurant, but in Yemeksepeti you can’t add images to food you ordered or you can't vote any comment done for any restaurant, unlike in Yemeksepeti in our project we could upvote, downvote other reviews add images of food and you could even have road map to the destination.
+
 # 4.Background
 ## 4.1 Location-Based Services (LBS)
-Location-Based Services (LBS) is a general term used to describe the technology used to locate the device in use. LBS is a service that is used to find out the position of the user, then uses that information to provide personalized services and applications. The two main elements of LBS are:
+LBS is the term that describes the technology used to locate the device. LBS is basically finding users Location by taking signal from users telephone catching that signal from satellites and resending that location in mathematical location to user. After finding users location use that location to give services. LBS are composed of two parts; first part is Location Manager second part is Location Providers.
 ## 4.2 Location Manager (API Maps)
-Providing tools/sources for LBS, Application Programming Interface (API) Maps provides facilities for displaying, manipulating maps along with other features such as satellite views, roads, or a combination thereof. This package is located at com.google.android.maps.
+Location Manager is something like a middleman it takes data from Location Providers and helps the user to process that data like getting mathematical values turning them into maps or changing maps or changing the view of user like satelite views etc.This package is located at com.google.android.maps.
 ## 4.3 Location Providers (API Locations)
-Users can determine their location, track movement/movement, as well as proximity to a specific location by detecting displacement.
-Currently, it is built from new information and communication technologies (New Information and Communication Technologies / NICTS) which include: mobile telecommunications systems and handheld devices, with data originating from the internet and Geographic Information Systems (GIS) using spatial databases. 
-Location-Based Services have five important components, which include:
+By detecting displacement, users can determine their location, track movement/movement, and determine proximity to a particular location. Currently, it is built from new information and communication technologies (New Information and Communication Technologies / NICTS): mobile telecommunications systems and handheld devices, data from the internet and Geographic Information Systems (GIS) using spatial databases. Location Based Services has five key components, including:
 
 * Mobile Devices: A tool used by the user to request the required information. Information can be provided in the form of sound, images, and text.
 
-* Communication Network: a communication network that sends user data and requested information from the mobile terminal to the Service Provider and then sends the requested information back to the user. Communication Network can be a cellular network (GSM, CDMA), Wireless Local Area Network (WLAN), or Wireless Wide Area Network (WWAN).
+* Communication Network: A communication network is needed to firstly encapsulate the users data and the information that is requested and send that to the service provider.Service providers would send the requested information to the user by user data. Communication Network could be one of the three; Cellular network(GSM, CDMA), Wireless Wide Area Network(WWAN), Wireless Local Area Network.
 
-* Positioning Component: To process service, the user's position must be known.
+* Positioning Component: When a service is running it needs the user's current position.
 
-* Service and Application Provider: Service providers offer a wide range of services to users and are responsible for processing the information requested by users.
+* Service and Application Provider: Service and Application providers present their services to users and wait for user feedback to improve their works.
 
-* Data and Content Provider: Service providers do not always keep all the required data accessible to the user. For that, data can be requested from data and content providers.
+* Data and Content Provider: As Service providers are not responsible for saving all the required data. Data and content providers are needed to request data.
  
 # 5. Conclusion
 The results that can be obtained from the application of a geographic information system to use the location search of a restaurant in the province of Ankara with an Android-based local-based service method are:
