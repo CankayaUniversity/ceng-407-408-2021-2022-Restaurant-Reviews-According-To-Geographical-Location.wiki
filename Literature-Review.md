@@ -26,15 +26,15 @@ Yemeksepeti is actually a food ordering app but in Yemeksepeti you could also lo
 
 # 4.Background
 ## 4.1 Location-Based Services (LBS)
-LBS is the term that describes the technology used to locate the device. LBS is basically finding users Location by taking signal from users telephone catching that signal from satellites and resending that location in mathematical location to user. After finding user's location, use that location to give services. LBS are composed of two parts; first part is Location Manager second part is Location Providers [12,13] .
+LBS is the term that describes the technology used to locate the device. LBS is basically finding users Location by taking signal from users telephone catching that signal from satellites and resending that location in mathematical location to user. After finding the user's location, use that location to give services. LBS are composed of two parts; first part is Location Manager second part is Location Providers [12,13] .
 ## 4.2 Location Manager (API Maps)
-Location Manager is something like a middleman it takes data from Location Providers and helps the user to process that data like getting mathematical values turning them into maps or changing maps or changing the view of user like satellite views etc. This package is located at com.google.android.maps.
+Location Manager is something like a middleman. It takes data from Location Providers and helps the user to process that data like getting mathematical values turning them into maps or changing maps or changing the view of the user like satellite views etc. This package is located at com.google.android.maps.
 ## 4.3 Location Providers (API Locations)
 By detecting displacement, users can determine their location, track movement, and determine proximity to a particular location. Currently, it is built from new information and communication technologies (New Information and Communication Technologies / NICTS), mobile telecommunications systems and handheld devices, data from the Internet and Geographic Information Systems (GIS) using spatial databases. Location Based Services has five key components, including:
 
 * Mobile Devices: A tool used by the user to request the required information. Information can be provided in the form of sound, images, and text.
 
-* Communication Network: A communication network is needed to firstly encapsulate the users data and the information that is requested and send that to the service provider.Service providers would send the requested information to the user by user data. Communication Network could be one of the three; Cellular network(GSM, CDMA), Wireless Wide Area Network(WWAN), Wireless Local Area Network.
+* Communication Network: A communication network is needed to first encapsulate the users data and the information that is requested and send that to the service provider.Service providers would send the requested information to the user by user data. Communication Network could be one of the three; Cellular network(GSM, CDMA), Wireless Wide Area Network(WWAN), Wireless Local Area Network.
 
 * Positioning Component: When a service is running it needs the user's current position.
 
@@ -55,7 +55,7 @@ The results that can be obtained from the application of a geographic informatio
 
 * The generated Google Maps road data is more complete to support a more diverse route selection.
 
-There are lot of Review systems and GPS systems but there are not many applications that combines those two system to create a new one. In our system we hope to create an application that would help users to find new places to go when they are hungry, help them locate hidden nice restaurants in hard to find places. Users don’t even need to go to that location to know if that place is good or bad as other reviewers would score that place already. User’s could also get achievements for scoring a restaurant that doesn’t have any reviews or scores. In conclusion we hope to create a Restaurant reviewing application that would help user to find new locations to eat food and enjoy.
+There are a lot of Review systems and GPS systems but there are not many applications that combine those two systems to create a new one. In our system we hope to create an application that would help users to find new places to go when they are hungry, help them locate hidden nice restaurants in hard to find places. Users don’t even need to go to that location to know if that place is good or bad as other reviewers would score that place already. User’s could also get achievements for scoring a restaurant that doesn’t have any reviews or scores. In conclusion we hope to create a Restaurant reviewing application that would help users to find new locations to eat food and enjoy.
 
 # 6.  References
  
