@@ -41,7 +41,11 @@ By detecting displacement, users can determine their location, track movement, a
 * Service and Application Provider: Service and Application providers present their services to users and wait for user feedback to improve their works.
 
 * Data and Content Provider: As Service providers are not responsible for saving all the required data. Data and content providers are needed to request data.
- 
+
+## 4.4 Captcha 
+
+Captcha is an test that stops automated sign in process.Captcha is a test that Gives an text in what is wanted is written and different photos and ask user to choose which photos are related to text.For average human it takes 10 sec[14] to solve a captcha as it is easy for a human brain to read a text and create a image that corresponds to that text but for a computer it firstly have to know what the text means than check for images that corresponds to that and find images closer to the image the computer finds so it is harder for computer than human.[15]
+
 # 5. Conclusion
 The results that can be obtained from the application of a geographic information system to use the location search of a restaurant in the province of Ankara with an Android-based local-based service method are:
  
@@ -77,8 +81,12 @@ There are lot of Review systems and gps systems but there is not much applicatio
 
 11. http://en.wikipedia.org/wiki/Tag_(metadata)
 
-12. Koeppel, I. What are location services? From a GIS Perspective, ESRI white paper.2000.
+12. Koeppel, I. What are location services? From a GIS Perspective, ESRI white paper.2000. Accessed on: https://www.researchgate.net/publication/222679581_Location_Based_Services_and_GIS_in_Perspective
 
-13. Shiode, N., Li, C., Batty, M., Longley, P., & Maguire, D. The impact and penetration of location-based services. In H. A. Karimi & A. Hammad (Eds.), Telegeoinformatics: location-based computing and services, 2004, pp. 349–366, CRC Press.
+13. Shiode, N., Li, C., Batty, M., Longley, P., & Maguire, D. The impact and penetration of location-based services. In H. A. Karimi & A. Hammad (Eds.), Telegeoinformatics: location-based computing and services, 2004, pp. 349–366, CRC Press. Accessed on: https://www.researchgate.net/publication/32884883_The_impact_and_penetration_of_location-based_services
+
+14. Bursztein, Elie; Bethard, Steven; Fabry, Celine; Mitchell, John C.; Jurafsky, Dan (2010). "How Good are Humans at Solving CAPTCHAs? A Large Scale Evaluation" (PDF). Proceedings of the 2010 IEEE Symposium on Security and Privacy: 399–413. CiteSeerX 10.1.1.164.7848. doi:10.1109/SP.2010.31. ISBN 978-1-4244-6894-2. S2CID 14204454. Retrieved March 30, 2018. Accessed on: https://web.stanford.edu/~jurafsky/burszstein_2010_captcha.pdf
+
+15. https://en.wikipedia.org/wiki/CAPTCHA
 
 ***
