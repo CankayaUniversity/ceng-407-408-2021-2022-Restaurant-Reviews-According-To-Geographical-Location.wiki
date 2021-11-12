@@ -65,9 +65,9 @@ There are lot of Review systems and gps systems but there is not much applicatio
 
 5. Shantashree Das, Debomalya Ghose. Influence Of Online Food Delivery Apps On The Operations Of The Restaurant Business. Accessed on http://www.ijstr.org/final-print/dec2019/Influence-Of-Online-Food-Delivery-Apps-On-The-Operations-Of-The-Restaurant-Business-.pdf
 
-6. 2000. https://ourworldindata.org/internet#:~:text=Globally%20the%20number%20of%20internet,online%20for%20the%20first%20time.
+6. https://ourworldindata.org/internet#:~:text=Globally%20the%20number%20of%20internet,online%20for%20the%20first%20time.
 
-7. 2021. https://www.oberlo.com/blog/internet-statistics
+7. https://www.oberlo.com/blog/internet-statistics
 
 8. https://www.science.org/doi/ 10.1126/science.aap9559
 
