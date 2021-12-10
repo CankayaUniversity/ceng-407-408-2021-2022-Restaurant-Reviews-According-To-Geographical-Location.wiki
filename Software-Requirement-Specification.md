@@ -1,29 +1,29 @@
-# **1.Introduction**
-Restaurant Review App according to Geographic Location is a project that helps users find restaurants based on their needs. The main goal of the project is to provide users with an easy-to-use application that helps them find restaurants according to their taste and convenience. Users can also give feedback about restaurants by rating and writing reviews. The Google Maps API shows the restaurants in the current range. The application also makes it easy for the user to send invitations to friends/colleagues for events.
-## **1.1-Purpose**
-The purpose of this document is to give a detailed description of the requirements for the “Restaurant Review App according to Geographic Location” project. It will indicate the purpose and complete statement for the development of the system. It will also explain system constraints, interface and interactions with other external applications. Through this app, users can share their experience of visiting restaurants and provide reviews of foods reach the restaurants they want to go to.Basically, this app will help build a social community for food lovers.
-## **1.2-Scope of Project**
-Restaurant Review App by Geolocation" is a GPS-based mobile application that helps users find the closest restaurants based on the user's current location and other features such as top rated restaurants, restaurant type, and more.
+# **1 Introduction**
+"Restaurant Review App according to Geographic Location" is a project that helps users find restaurants based on their needs. The main goal of the project is to provide users with an easy-to-use application that helps them find restaurants according to their taste and convenience. Users can also give feedback about restaurants by rating and writing reviews. The Google Maps API shows the restaurants in the current range. The application also makes it easy for the user to send invitations to friends/colleagues for events.
+## **1.1 Purpose**
+The purpose of this document is to give a detailed description of the requirements for the “Restaurant Review App according to Geographic Location” project. It will indicate the purpose and complete statement for the development of the system. It will also explain system constraints, interface and interactions with other external applications. Through this app, users can share their experience of visiting restaurants and provide reviews of foods reach the restaurants they want to go to. Basically, this app will help build a social community for food lovers.
+## **1.2 Scope of Project**
+"Restaurant Review App according to Geographic Location" is a GPS-based mobile application that helps users find the closest restaurants based on the user's current location and other features such as top rated restaurants, restaurant type, and more.
 Restaurant owners can provide restaurant information using this application. This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. For example, the manager can verify reviews posted in the restaurant's comments section.
 This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. The administrator can, for example, update restaurants and manage user information.
-Also, the software needs both an Internet and GPS connection to receive and display results. manage the system and keep information accurate. The administrator can, for example, update restaurants and manage user information.
-Also, the software needs both an Internet and GPS connection to receive and display results. All system information is kept in a database located on a web server. The software also interacts with the GPS Navigator on the user's mobile phone. Using the GPS Navigator, users can view the restaurants they want on the map and have access to a real-time map that will help them access the location of the restaurants. The app is also capable of presenting both summary and detailed information about restaurants.
-Thanks to this navigator, users can easily find the closest and most perfect place to eat according to their needs and needs. This app will definitely boost restaurant business. On the other hand, this app guides food lovers to meet their restaurant requirements. This app will be a common platform for users and restaurant owners to learn the latest details about restaurants. This is the purpose of our application. 
+Also, the software needs both an Internet and GPS connection to receive and display results.  
+ All system information is kept in a database located on a web server. The software also interacts with the GPS Navigator on the user's mobile phone. Using the GPS Navigator, users can view the restaurants they want on the map and have access to a real-time map that will help them access the location of the restaurants. The app is also capable of presenting both summary and detailed information about restaurants.
+Thanks to this navigator, users can easily find the closest and most perfect place to eat according to their needs and needs. This app will definitely boost restaurant business. On the other hand, this app guides food lovers to meet their restaurant requirements. This app will be a common platform for users and restaurant owners to learn the latest details about restaurants.
 
 
 
 ## **1.3-Definitions, Abbreviations, Acronyms**
--Android Studio:A mobile coding environment for creating an mobile application for google play.
+Android Studio: A mobile coding environment for creating an mobile application for Google Play.
 
--Real Time Maps:
+Real Time Maps:
 
-App: Application:Mobile application is application software prepared to work on mobile devices.
+App (Application): Mobile application is application software prepared to work on mobile devices.
 
-API: Application Programming Interface:Apı helps two diffrent software to use each other’s functions.
+API (Application Programming Interface): API helps two different software to use each other’s functions.
 
-GPS: Global Positioning System:GPS, or the Global Positioning System, is a global navigation satellite system that provides location, velocity and time synchronization. 
+GPS (Global Positioning System): GPS, or the Global Positioning System, is a global navigation satellite system that provides location, velocity and time synchronization. 
 
-SRS: Software Requirements Specification:
+SRS: Software Requirements Specification
 
 2D: 2 Dimensional
 
@@ -38,48 +38,48 @@ DB: Database
 IEEE: Institute of Electrical and Electronics Engineers
 
 ## **1.4-Overview of Document**
-This SRS document is generated by using the IEEE STD 830-1998. Also, the rest of the document contains five important parts which are Introduction, Overall Description, Specific Requirements, Appendices and Index.
-Introduction part describes an overview of the whole SRS. Overall description part contains general information that is not too specific and is provided as a background for the following sections. Specific Requirements contains more detail and presents the requirements with many different diagrams that illustrate the functional requirements of the project. Appendix includes tables of all of the functional and non-functional requirements, as well as description for each use case of the Project. Finally, the Index part contains information to help the audience to follow SRS documents easily.
+This SRS document is generated by using the IEEE STD 830-1998. Also, the rest of the document contains five important parts which are Introduction, Overall Description, Specific Requirements and References.
+Introduction part describes an overview of the whole SRS. Overall description part contains general information that is not too specific and is provided as a background for the following sections. Specific Requirements contains more detail and presents the requirements with many different diagrams that illustrate the functional requirements of the project.
 # **2. Overall Description**
 # **2.1 Product Perspective**
 This section will give an overview of the whole system. The system will be explained in its context to show how the system interacts with other systems and introduce the basic functionality of it. It will also describe what type of stakeholders that will use the system and what functionality is available for each type. At last, the constraints and assumptions for the system will be presented.
  ## **2.1.1 Development Methodology**
 This system will consist of two parts: one mobile application and one web server. The mobile application will be used to find restaurants and view information about them while the web server will be used for managing the information about the restaurants and the system as a whole.  The mobile application will need to communicate to a GPS application within the mobile phone, which in turn communicates with a physical GPS device to find the location of the user. The GPS will provide the mobile application with locations of both the user and the restaurants and the distance between them, but it will also provide maps and the functionality to display the application’s data on the map. The functionality provided by the GPS will be embedded into the application in order for the user to be able to use the functions in the application in a seamlessly manner. Since this is a data-centric product it will need somewhere to store the data. For that, a database will be used. Both the mobile application and web server will communicate with the database, however in slightly different ways. The mobile application will only use the database to get data while the web server will also add and modify data. All of the database communication will go over the Internet.
 # **2.2 Product Functions**
-Getting user position:After receiving permission from the user we receive their coordinates from their mobile phone.
-Getting desired position:After receiving a position name from the user, get the desired location’s mathematical coordinates from the database and send that to the receiver.
-Creating a Map:After Getting position and desired position Create a 2D map using road map creator(Open for change) to wanted position using the most ideal way.
-Sending a mail:If a user gets banned or one or more of the user's reviews are getting deleted send a notification to the user(also used for signing up).
-Update Restaurants/Reviews:as we dont want our information of restaurants or reviews to be old we constantly update our reviews or restaurant information.
-CheckImage:(Optional):Check if the image entered is a food or food related or other image,if not food ignore image,else receive image.
-Authentication Services:Making sure user is not bot and User has entered from legal ways.
+Getting user position: After receiving permission from the user we receive their coordinates from their mobile phone.
+Getting desired position: After receiving a position name from the user, get the desired location’s mathematical coordinates from the database and send that to the receiver.
+Creating a Map: After getting position and desired position create a 2D map using road map creator(Open for change) to wanted position using the most ideal way.
+Sending a mail: If a user gets banned or one or more of the user's reviews are getting deleted send a notification to the user(also used for signing up).
+Update Restaurants/Reviews: As we don't want our information of restaurants or reviews to be old we constantly update our reviews or restaurant information.
+CheckImage:(Optional): Check if the image entered is a food or food related or other image, if not food ignore image, else receive image.
+Authentication Services: Making sure user is not bot and User has entered from legal ways.
 # **2.3. User Characteristics**
 In particular, the users who use this project are the people who have difficulty in deciding what to eat and where to go, and they need options for this. Users should have this information for functions such as search, GPS information and filtering. They should also be aware of the use of mobile phones.
 # **2.4 Constraints**
-The mobile application is constrained by the system interface to the GPS navigation system within the mobile phone. Since there are multiple system and multiple GPS manufacturers, the interface will most likely not be the same for every one of them. Also, there may be a difference between what navigation features each of them provide. The Internet connection is also a constraint for the application. Since the application fetches data from the database over the Internet, it is crucial that there is an Internet connection for the application to function. Both the web server and the mobile application will be constrained by the capacity of the database. Since the database is shared between both application it may be forced to queue incoming requests and thereforw increase the time it takes to fetch data.
+The mobile application is constrained by the system interface to the GPS navigation system within the mobile phone. Since there are multiple system and multiple GPS manufacturers, the interface will most likely not be the same for every one of them. Also, there may be a difference between what navigation features each of them provide. The Internet connection is also a constraint for the application. Since the application fetches data from the database over the Internet, it is crucial that there is an Internet connection for the application to function. Both the web server and the mobile application will be constrained by the capacity of the database. Since the database is shared between both application it may be forced to queue incoming requests and therefore increase the time it takes to fetch data.
 # **2.5 Assumptions and Dependencies**
 ## **2.5.1 Assumptions:**
--User expected to know how google maps is used.
--User should have bare minimum knowledge regarding smart phone usage
-- Mail services is expected to working.
+-User expected to know how Google Maps is used.
+-User should have bare minimum knowledge regarding smart phone usage.
+-Mail services is expected to working.
 -Google services should be running.
 -We hope users upload images relevant to their comments. 
 ## **2.5.2 Dependencies:**
--User should give access to gps services
+-User should give access to GPS services.
 -User should have stable internet connections.
--User’s device should support android services.
--This application is not made for specified users so it doesn’t have text-to voice services so user is expected to have the capacity to see.
-# **3. SpecificRequirements**
+-User’s device should support Android services.
+-This application is not made for specified users so it doesn’t have text-to voice services so User is expected to have the capacity to see.
+# **3. Specific Requirements**
 # **3.1. External Interface Requirements**
 ## **3.1.1. User Interfaces**
- User Interface must be in a clear and user friendly structure. UI should provide the users consistency of users’ information. Also, possible errors should be minimized because of the situation of target user group. If user meets any error during using the system, error messages should help the user in positive, actionable and professional approach. Also, error messages should be appropriate for user knowledge and situation. The user interface should be successfully designed not to encounter any difficulties.
+ User Interface must be in a clear and user-friendly structure. UI should provide the users consistency of users’ information. Also, possible errors should be minimized because of the situation of target user group. If user meets any error during using the system, error messages should help the user in positive, actionable and professional approach. Also, error messages should be appropriate for user knowledge and situation. The user interface should be successfully designed not to encounter any difficulties.
  The target user group in the project is the people who are undecided about where to go and what to eat and need options. So the UI filtering option should be good and the options should be well listed.
 
 ## **3.1.2. Hardware Interfaces**
-The project is a mobile based application . Client side application will be developed as an Android application. To use this system, user should have an Android based operating system. In addition, a camera may be needed for this project in order to comment on restaurants by adding photos.There will also be a server. And on this server, information such as restaurant type, score, location and user information will be stored here.
+The project is a mobile based application. Client side application will be developed as an Android application. To use this system, User should have an Android based operating system. In addition, a camera may be needed for this project in order to comment on restaurants by adding photos. There will also be a server. And on this server, information such as restaurant type, score, location and user information will be stored here.
 
 ## **3.1.3. Software Interfaces**
-To develop the Android application, Eclipse will be used as a client-side IDE. Also, Java is the main programming language to develop android applications in Eclipse. Android studio will be used and google libraries will be used.
+To develop the Android application, Eclipse will be used as a client-side IDE. Also, Java is the main programming language to develop Android applications in Eclipse. Android Studio will be used and Google libraries will be used.
 
 In addition, in order to develop this project, Google's own database, especially the Google API, will be provided by Başarsoft, and information will be gained about roads and a map library. This library will help us to define successful and minimum error.
 
@@ -95,13 +95,13 @@ Use Case Diagram:
 
 ![Open Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/openpageuc1.PNG?raw=true)
 
-Use Case Name:Open Page
+Use Case Name: Open Page
 
 Use Case Number: UC-01
 
 Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors: User,Admin,Anonymous
+Actors: User, Admin, Anonymous
 
 Overview:
 
@@ -114,9 +114,9 @@ Related Use Cases: -
 Typical Flow Description:
 
 	Pre-Condition: 
-	1.Internet connection must be available.
+	1. Internet connection must be available.
 	Post-Condition:
-	The user is logged into the system.
+	1. The user is logged into the system.
 	Typical Flow Description:
 	1. The user clicks the "Register" button to register to the application, or the "Login",” Login as Admin”,” Login as Anonymous” button if he / she is registered.
 	2. The user is transferred to the "Register" or "Login" screen.
@@ -141,7 +141,7 @@ Use Case Diagram:
 
 Use Case Number: UC-02
 
-Authors: Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
 Actors: User
 
@@ -155,14 +155,14 @@ Related Use Cases: UC-01
 
 Typical Flow Description:
 
-	Precondition:
+	Pre-conditions:
 	1. User must switch from Open Page to Register Page.
 	2. The user must not be registered to the system before.
-	Post Status:
+	Post-conditions:
 	1. As a result of the correct actions, it is registered in the system.
 	Typical Flow Description:
-	1. The user defines "User Name", "email" and "Password" for himself, fills in the fields and clicks the register button.
-	2. The system checks whether the Username and email are already registered.
+	1. The user defines "User Name", "E-mail" and "Password" for himself/herself, fills in the fields and clicks the register button.
+	2. The system checks whether the Username and E-mail are already registered.
 	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
 
 ## **3.2.3  Member Login Page**
@@ -193,10 +193,10 @@ Related Use Cases: UC-01
 
 Typical Flow Description:
 
-	Pre-Condition:
-	1. User must switch from open Page to Login Page.
-	2. It must enter the username and password correctly.
-	Post-Condition:
+	Pre-Conditions:
+	1. User must switch from Open Page to Login Page.
+	2. It must enter the Username and Password correctly.
+	Post-Conditions:
 	1. As a result of the correct operations, it has entered the system.
 	Typical Flow Description:
 	1. User clicks the "Login" button by filling in the "Username" and "Password" information.
@@ -213,38 +213,38 @@ Use Case Diagram:
 
 ![Admin Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Adminloginuc4.PNG?raw=true)
 
-Use case name:Admin Login
+Use case name: Admin Login
 
-Use case number:UC-04
+Use case number: UC-04
 
-Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Users,System
+Actors: Users, System
 
 Overview:
 
-The role of an admin is important to manage the mobile application maintainability after the deployment. the potential actions that the restaurant admin 
+The role of an admin is important to manage the mobile application maintainability after the deployment. The potential actions that the restaurant admin 
 can perform. This is a super user role that can control or edit the roles of all the other actors in the system. The admin can add, delete or edit the menu items. The admin can edit the users and their roles in the system.
 
 References: 1,2,3
 
-Related use cases:UC-01
+Related use cases: UC-01
 
 Typical Flow Description:
 
-	Preconditions:
-	1.User must have an Internet connection.
-        post Conditions:
-	1.user’s login type is set to Admin.
-        2.accepted functions are set.
+	Precondition:
+	1. User must have an Internet connection.
+        Postconditions:
+	1. User’s login type is set to Admin.
+        2. Accepted functions are set.
 	Exceptional Situations:
-        1.Admin forget His/Her password
+        1. Admin forget his/her password.
         Successful Scenario:
-	1)Admin enters id,password
-	2)system sets user’s login type as Admin
-	3)sets acceptable operations.
+	1) Admin enters id, password.
+	2) System sets user’s login type as Admin.
+	3) Sets acceptable operations.
         Alternatives:	
-        1)Admin enters Reboot code.
+        1) Admin enters Reboot code.
 
 ## **3.2.5 Anonymous login**
 
@@ -252,17 +252,17 @@ Use Case Diagram:
 
 ![Anonymous Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/anonimuc5.PNG?raw=true)
 
-Use case name:Anonymous login
+Use case name: Anonymous login
 
-Use case number:UC-05
+Use case number: UC-05
 
-Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Anonymous User,System
+Actors: Anonymous User, System
 
 Overview:
 
-When user’s don’t want to waste their time to logging in and just search restaurants around them or look for particular Restourant’s reviews.Calls login setter for system,sets value of user to anonymous
+When user’s do not want to waste their time to logging in and just search restaurants around them or look for particular restaurant’s reviews. Calls login setter for system,sets value of user to anonymous.
 
 References: 1,2,3
 
@@ -272,15 +272,15 @@ Typical Flow Description:
 
 	Preconditions:
 	-
-	post Conditions:
-	1.user’s login type is set to anonymous.
-	2.accepted functions are set.
-	Exceptional Situations:
-	1.User pressed around the button but not to the button.
+	Postconditions:
+	1. User’s login type is set to Anonymous.
+	2. Accepted functions are set.
+	Exceptional Situation:
+	1. User pressed around the button but not to the button.
 	Successful Scenario:
-	1)presses the anonymous login
-	2)system sets user’s login type as Anonymous 
-	3)sets acceptable operations.	
+	1) Presses the anonymous login.
+	2) System sets user’s login type as Anonymous .
+	3) Sets acceptable operations.	
 
 ## **3.2.6 Adding to the blacklist**
 
@@ -288,13 +288,13 @@ Use Case Diagram:
 
 ![Adding Blacklist](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/writingtoblacklist.jpg?raw=true)
 
-Use case name:Adding to the blacklist
+Use case name: Adding to the blacklist
 
-Use case number:UC-06
+Use case number: UC-06
 
-Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Users,Admin,System,Mail System
+Actors: Users, Admin, System, Mail System
 
 Overview:
 
@@ -302,26 +302,26 @@ When a particular User constantly writes wrong reviews that deletes or add’s i
 
 References: 1,2,3
 
-Related use cases:-
+Related use cases: -
 
 Typical Flow Description:
 
-	Preconditions:
-	1.Student DB should be accessible.
-	2.Admin must select to add blacklist.
-	3.There should be an user with given id
-	post Conditions:
-	1.a mail is sended to the user that says S/He is banned.
-	2.Users data is added to blackList Db
-	3.User’s id is deleted from user database.
-	4.user’s reviews is not changed.		
-	Exceptional Situations:
-	4.Admin banned wrong person.
+	Pre-Conditions:
+	1. Student DB should be accessible.
+	2. Admin must select to add blacklist.
+	3. There should be an user with given id.
+	Post-Conditions:
+	1. A mail is sended to the user that says she/he is banned.
+	2. Users data is added to BlackList Db.
+	3. User’s id is deleted from User database.
+	4. User’s reviews is not changed.		
+	Exceptional Situation:
+	1. Admin banned wrong person.
 	Successful Scenario:
-	1)Admin press send to blacklist
-	2)System adds user data to blacklist
-	3)System delete users data from user’s database.
-	4)System sends mail to the user that His/Her account is suspended.
+	1)Admin press send to blacklist.
+	2)System adds User data to blacklist.
+	3)System delete users data from User’s database.
+	4)System sends mail to the User that his/her account is suspended.
 
 
 
