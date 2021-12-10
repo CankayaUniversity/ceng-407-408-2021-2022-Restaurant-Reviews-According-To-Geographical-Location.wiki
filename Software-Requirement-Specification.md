@@ -665,7 +665,7 @@ For Security first of all we are holding our user's data in web database so ther
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
 # **3.6	Software System Attributes**
 ## **3.6.1 Portability**	
-We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones.After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
+We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones [4].After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
 ## **3.6.2 Usability**	
 This app. is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
 ## **3.6.3 Reliability**
@@ -677,11 +677,11 @@ For security we are going to put user data in separate database. Also we could u
 
 # **4-Reference**
 
-R1:https://www.wrike.com/blog/what-is-a-use-case/
+1. https://www.wrike.com/blog/what-is-a-use-case/
 
-R2:https://www.edrawsoft.com/article/use-case-diagram-examples.html
+2. https://www.edrawsoft.com/article/use-case-diagram-examples.html
 
-R3:https://www.geeksforgeeks.org/designing-use-cases-for-a-project/
+3. https://www.geeksforgeeks.org/designing-use-cases-for-a-project/
 
 4.Akıllı telefon harcamaları yüzde 50 arttı - Son Dakika Haberleri. Accessed on: https://www.trthaber.com/haber/ekonomi/akilli-telefon-harcamalari-son-bir-yilda-yuzde-50-artti-571161.html.
 
