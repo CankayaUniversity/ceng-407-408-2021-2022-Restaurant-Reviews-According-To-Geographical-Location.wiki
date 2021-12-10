@@ -659,19 +659,22 @@ Typical Flow Description:
 
 # **3.3	Performance Requirements**
 For the best performance user’s should have updated android services in their phone and Network connection to have stable and up to date info regarding restaurants. 
-# **3.4. Design Constraint**
+# **3.4. Security Requiments**
+For Security first of all we are holding our user's data in web database so there wont be any data of any user in another user's mobile device,also we are going to add encryption to our database when uploading data so even  when someone manage to get user's data in their hands they could'nt read or change that data as they want
+# **3.5. Design Constraint**
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
-# **3.5	Software System Attributes**
-## **3.5.1 Portability**	
+# **3.6	Software System Attributes**
+## **3.6.1 Portability**	
 We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones. Our project will be pretty portable.
-## **3.5.2 Usability**	
+## **3.6.2 Usability**	
 This app. is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
-## **3.5.3 Reliability**
+## **3.6.3 Reliability**
 first of all we are making sure no bot’s are entered to this app, also we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort we are also going to use store user data in separate database which only admin can reach that database.
-## **3.5.4 Availability**	
+## **3.6.4 Availability**	
 This mobile application is going to be available on Google play store so anyone who has google play in their phone, and has network connection can use this application
-## **3.5.5 Security**
+## **3.6.5 Security**
 For security we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
+
 # **4-Reference**
 
 R1:https://www.wrike.com/blog/what-is-a-use-case/
