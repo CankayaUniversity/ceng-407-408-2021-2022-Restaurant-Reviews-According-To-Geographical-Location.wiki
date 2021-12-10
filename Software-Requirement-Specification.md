@@ -324,10 +324,10 @@ Typical Flow Description:
 	4)System sends mail to the user that His/Her account is suspended.
 
 Use Case:
- ∙ Restaurant type
- ∙ Range
-   .Rating
-   .Save
+*Restaurant type
+*Range
+*Rating
+*Save
 
 ## **3.2.7 Filtering**
 
