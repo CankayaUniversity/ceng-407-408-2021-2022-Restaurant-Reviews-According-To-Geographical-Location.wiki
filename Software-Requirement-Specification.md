@@ -665,7 +665,7 @@ For Security first of all we are holding our user's data in web database so ther
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
 # **3.6	Software System Attributes**
 ## **3.6.1 Portability**	
-We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones. Our project will be pretty portable.
+We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones.After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
 ## **3.6.2 Usability**	
 This app. is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
 ## **3.6.3 Reliability**
