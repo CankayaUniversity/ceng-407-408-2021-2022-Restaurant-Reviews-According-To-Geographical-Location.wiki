@@ -58,7 +58,7 @@ In particular, the users who use this project are the people who have difficulty
 # **2.4 Constraints**
 The mobile application is constrained by the system interface to the GPS navigation system within the mobile phone. Since there are multiple system and multiple GPS manufacturers, the interface will most likely not be the same for every one of them. Also, there may be a difference between what navigation features each of them provide. The Internet connection is also a constraint for the application. Since the application fetches data from the database over the Internet, it is crucial that there is an Internet connection for the application to function. Both the web server and the mobile application will be constrained by the capacity of the database. Since the database is shared between both application it may be forced to queue incoming requests and thereforw increase the time it takes to fetch data.
 # **2.5 Assumptions and Dependencies**
-## **2.5.1 ASSUMPTIONS:**
+## **2.5.1 Assumptions:**
 -User expected to know how google maps is used.
 -User should have bare minimum knowledge regarding smart phone usage
 - Mail services is expected to working.
