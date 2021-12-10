@@ -104,10 +104,10 @@ Actors: User,Admin,Anonymous
 Overview: This use case is the page with the options to login to the application.
 References: R1,R2,R3
 Related Use Cases: -
-Pre-Condition: 
-1.	Internet connection must be available.
+       Pre-Condition: 
+1.Internet connection must be available.
 Post-Condition:
- The user is logged into the system.
+The user is logged into the system.
 Typical Flow Description:
 1. The user clicks the "Register" button to register to the application, or the "Login",” Login as Admin”,” Login as Anonymous” button if he / she is registered.
 2. The user is transferred to the "Register" or "Login" screen.
@@ -127,15 +127,15 @@ Actors: User
 Overview: This use case allows users to register with the system.
 References: R1,R2,R3
 Related Use Cases: UC-01
-Precondition:
-1. User must switch from Open Page to Register Page.
-2. The user must not be registered to the system before.
-Post Status:
-1. As a result of the correct actions, it is registered in the system.
-Typical Flow Description:
-   1. The user defines "User Name", "email" and "Password" for himself, fills in the fields and clicks the register button.
-   2. The system checks whether the Username and email are already registered.
-   3. If there is an error condition, it is indicated on the screen. Re-enters user information.
+	Precondition:
+	1. User must switch from Open Page to Register Page.
+	2. The user must not be registered to the system before.
+	Post Status:
+	1. As a result of the correct actions, it is registered in the system.
+	Typical Flow Description:
+	1. The user defines "User Name", "email" and "Password" for himself, fills in the fields and clicks the register button.
+	2. The system checks whether the Username and email are already registered.
+	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
 
 
 
@@ -150,19 +150,19 @@ Actors: User
 Overview: This use case allows users to log into the system.
 References: R1,R2,R3
 Related Use Cases: UC-01
-Pre-Condition:
-1. User must switch from open Page to Login Page.
-2. It must enter the username and password correctly.
-Post-Condition:
-1. As a result of the correct operations, it has entered the system.
-Typical Flow Description:
- 1. User clicks the "Login" button by filling in the "Username" and "Password" information.
- 2. The system checks the User Name-Password match.
- 3. If there is an error condition, it is indicated on the screen. Re-enters user information.
-Alternative Flow Description:
- 1. If the user has forgotten his password, click the "Forgot My Password" button.
- 2. The system sends a password reset mail to the e-mail address.
- 3. The user can reset his password in line with the incoming mail.
+	Pre-Condition:
+	1. User must switch from open Page to Login Page.
+	2. It must enter the username and password correctly.
+	Post-Condition:
+	1. As a result of the correct operations, it has entered the system.
+	Typical Flow Description:
+	1. User clicks the "Login" button by filling in the "Username" and "Password" information.
+	2. The system checks the User Name-Password match.
+	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
+	Alternative Flow Description:
+	1. If the user has forgotten his password, click the "Forgot My Password" button.
+	2. The system sends a password reset mail to the e-mail address.
+	3. The user can reset his password in line with the incoming mail.
 
 
 ## **3.2.4**
@@ -180,7 +180,6 @@ References: R1,R2,R3
 Related use cases:UC-01
 
 Typical Flow Description:
-
 	Preconditions:
 	1.User must have an Internet connection.
         post Conditions:
@@ -194,7 +193,6 @@ Typical Flow Description:
 	3)sets acceptable operations.
         Alternatives:	
         1)Admin enters Reboot code.
-
 ## **3.2.5**
 Use case name:Anonymous login
 Use case number:UC-05
@@ -211,18 +209,15 @@ Typical Flow Description:
 
 	Preconditions:
 	-
-post Conditions:
+	post Conditions:
 	1.user’s login type is set to anonymous.
-2.accepted functions are set.
+	2.accepted functions are set.
 	Exceptional Situations:
-1.User pressed around the button but not to the button.
-	
-Successful Scenario:
+	1.User pressed around the button but not to the button.
+	Successful Scenario:
 	1)presses the anonymous login
 	2)system sets user’s login type as Anonymous 
-	3)sets acceptable operations.
-Alternatives: -
-	
+	3)sets acceptable operations.	
 ## **3.2.6**
 Use case name:Adding to the blacklist
 Use case number:UC-06
@@ -234,20 +229,18 @@ When a particular User constantly writes wrong reviews that deletes or add’s i
 References: R1,R2,R3
 Related use cases:-
 Typical Flow Description:
-
 	Preconditions:
 	1.Student DB should be accessible.
-2.Admin must select to add blacklist.
-3.There should be an user with given id
-post Conditions:
+	2.Admin must select to add blacklist.
+	3.There should be an user with given id
+	post Conditions:
 	1.a mail is sended to the user that says S/He is banned.
 	2.Users data is added to blackList Db
-3.User’s id is deleted from user database.
-4.user’s reviews is not changed.		
-Exceptional Situations:
-4.Admin banned wrong person.
-	
-Successful Scenario:
+	3.User’s id is deleted from user database.
+	4.user’s reviews is not changed.		
+	Exceptional Situations:
+	4.Admin banned wrong person.
+	Successful Scenario:
 	1)Admin press send to blacklist
 	2)System adds user data to blacklist
 	3)System delete users data from user’s database.
