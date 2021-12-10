@@ -125,15 +125,15 @@ Typical Flow Description:
 	"Login as Admin" button.
 	2. If the person entering the application is " Anonymous ", he / she clicks the
 	"Login as Anonymous " button.
-Use Case: Register Page 
 
-* Register 
-
-Use Case Diagram:
 
 ## **3.2.2 Registration Page**
 
 Use Case Name: Registration Page
+
+Use Case: Register Page 
+
+* Register 
 
 Use Case Diagram:
 
