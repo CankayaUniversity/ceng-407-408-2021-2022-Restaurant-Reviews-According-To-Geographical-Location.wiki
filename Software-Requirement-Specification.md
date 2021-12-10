@@ -1,8 +1,8 @@
 # **1.Introduction**
 Restaurant Review App according to Geographic Location is a project that helps users find restaurants based on their needs. The main goal of the project is to provide users with an easy-to-use application that helps them find restaurants according to their taste and convenience. Users can also give feedback about restaurants by rating and writing reviews. The Google Maps API shows the restaurants in the current range. The application also makes it easy for the user to send invitations to friends/colleagues for events.
-**## 1.1-Purpose**
+## **1.1-Purpose**
 The purpose of this document is to give a detailed description of the requirements for the “Restaurant Review App according to Geographic Location” project. It will indicate the purpose and complete statement for the development of the system. It will also explain system constraints, interface and interactions with other external applications. Through this app, users can share their experience of visiting restaurants and provide reviews of foods reach the restaurants they want to go to.Basically, this app will help build a social community for food lovers.
-**## 1.2-Scope of Project**
+## ** 1.2-Scope of Project**
 Restaurant Review App by Geolocation" is a GPS-based mobile application that helps users find the closest restaurants based on the user's current location and other features such as top rated restaurants, restaurant type, and more.
 Restaurant owners can provide restaurant information using this application. This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. For example, the manager can verify reviews posted in the restaurant's comments section.
 This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. The administrator can, for example, update restaurants and manage user information.
