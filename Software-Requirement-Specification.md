@@ -107,7 +107,7 @@ Overview:
 
 This use case is the page with the options to login to the application.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related Use Cases: -
 
@@ -149,7 +149,7 @@ Overview:
 
 This use case allows users to register with the system.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related Use Cases: UC-01
 
@@ -187,7 +187,7 @@ Overview:
 
 This use case allows users to log into the system.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related Use Cases: UC-01
 
@@ -226,7 +226,7 @@ Overview:
 The role of an admin is important to manage the mobile application maintainability after the deployment. the potential actions that the restaurant admin 
 can perform. This is a super user role that can control or edit the roles of all the other actors in the system. The admin can add, delete or edit the menu items. The admin can edit the users and their roles in the system.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:UC-01
 
@@ -264,7 +264,7 @@ Overview:
 
 When user’s don’t want to waste their time to logging in and just search restaurants around them or look for particular Restourant’s reviews.Calls login setter for system,sets value of user to anonymous
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases: UC-01
 
@@ -300,7 +300,7 @@ Overview:
 
 When a particular User constantly writes wrong reviews that deletes or add’s inappropriate images below food images they are added to blacklist so they can’t reenter this app. 
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:-
 
@@ -345,7 +345,7 @@ Actors: Anonymous,User
 
 Overview: This use case allows users and admin to filter by distance and meal options when choosing a restaurant
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:
 
@@ -383,7 +383,7 @@ Overview:
 When the show button is pressed Restaurant names,average points,location difference between user and restaurant would show if clicked show other reviews 
 according to different user’s reviews to that particular restaurant.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:
 
@@ -425,7 +425,7 @@ Overview:
 When users are choosing the restaurants that they would like to eat they would like to make sure that the restaurant is good so reviewing restaurants uc 
 is used to give users an easier way to make sure that restaurant is good.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:UC-10,UC-11,UC-12
 
@@ -464,7 +464,7 @@ Overview:
 
 The user can write a review and see all the reviews of a selected restaurant from these screens. The review includes the rating and an opinion about the restaurant,This use case also allows users to rate restaurants. 
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:-
 
@@ -516,7 +516,7 @@ Overview:
 
 When other users find particular review useful for what they are searching for they would give it a positive point,or if it is fake,irrelevant to the food or not useful to the user’s they could give it a negative point,when a review gets lot genitive points than positive it automatically gets removed by the system.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:UC-10
 
@@ -551,7 +551,7 @@ Overview:
 
 When the user clicks the scan button this use case is called this use case is the parent of UC4 and UC3.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:UC12,UC13
 
@@ -593,7 +593,7 @@ Overview:
 
 When user would like to choose a restaurant around him he opens the map every restaurant around the user with different colours according to average points that restaurant has,would have a Button that would send user to that location
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:UC-14
 
@@ -635,7 +635,7 @@ Overview:
 
 When User would choose the restaurant that he/she would like to go he/she press the button and the location would open in google maps. with given coordinates.
 
-References: R1,R2,R3
+References: 1,2,3
 
 Related use cases:-
 
