@@ -104,20 +104,22 @@ Actors: User,Admin,Anonymous
 Overview: This use case is the page with the options to login to the application.
 References: R1,R2,R3
 Related Use Cases: -
-       Pre-Condition: 
-1.Internet connection must be available.
-Post-Condition:
-The user is logged into the system.
 Typical Flow Description:
-1. The user clicks the "Register" button to register to the application, or the "Login",” Login as Admin”,” Login as Anonymous” button if he / she is registered.
-2. The user is transferred to the "Register" or "Login" screen.
-Alternative Flow Description:
- 1. If the person entering the application is "Admin", he / she clicks the
- "Login as Admin" button.
-2. If the person entering the application is " Anonymous ", he / she clicks the
- "Login as Anonymous " button.
+
+	Pre-Condition: 
+	1.Internet connection must be available.
+	Post-Condition:
+	The user is logged into the system.
+	Typical Flow Description:
+	1. The user clicks the "Register" button to register to the application, or the "Login",” Login as Admin”,” Login as Anonymous” button if he / she is registered.
+	2. The user is transferred to the "Register" or "Login" screen.
+	Alternative Flow Description:
+	1. If the person entering the application is "Admin", he / she clicks the
+	"Login as Admin" button.
+	2. If the person entering the application is " Anonymous ", he / she clicks the
+	"Login as Anonymous " button.
 Use Case: Register Page 
- • Register 
+• Register 
 Use Case Diagram:
 ## **3.2.2**
 Use Case Name: Registration Page
@@ -127,6 +129,8 @@ Actors: User
 Overview: This use case allows users to register with the system.
 References: R1,R2,R3
 Related Use Cases: UC-01
+Typical Flow Description:
+
 	Precondition:
 	1. User must switch from Open Page to Register Page.
 	2. The user must not be registered to the system before.
@@ -136,8 +140,6 @@ Related Use Cases: UC-01
 	1. The user defines "User Name", "email" and "Password" for himself, fills in the fields and clicks the register button.
 	2. The system checks whether the Username and email are already registered.
 	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
-
-
 
 ## **3.2.3**
 Use Case: Member login page
@@ -150,6 +152,8 @@ Actors: User
 Overview: This use case allows users to log into the system.
 References: R1,R2,R3
 Related Use Cases: UC-01
+Typical Flow Description:
+
 	Pre-Condition:
 	1. User must switch from open Page to Login Page.
 	2. It must enter the username and password correctly.
@@ -164,10 +168,8 @@ Related Use Cases: UC-01
 	2. The system sends a password reset mail to the e-mail address.
 	3. The user can reset his password in line with the incoming mail.
 
-
 ## **3.2.4**
 Use Case Diagram:
-
 
 Use case name:Admin Login
 Use case number:UC-04
@@ -180,6 +182,7 @@ References: R1,R2,R3
 Related use cases:UC-01
 
 Typical Flow Description:
+
 	Preconditions:
 	1.User must have an Internet connection.
         post Conditions:
@@ -193,6 +196,7 @@ Typical Flow Description:
 	3)sets acceptable operations.
         Alternatives:	
         1)Admin enters Reboot code.
+
 ## **3.2.5**
 Use case name:Anonymous login
 Use case number:UC-05
@@ -218,6 +222,7 @@ Typical Flow Description:
 	1)presses the anonymous login
 	2)system sets user’s login type as Anonymous 
 	3)sets acceptable operations.	
+
 ## **3.2.6**
 Use case name:Adding to the blacklist
 Use case number:UC-06
@@ -260,19 +265,21 @@ Actors: Anonymous,User
 Overview: This use case allows users and admin to filter by distance and meal options when choosing a restaurant
 References: R1,R2,R3
 Related use cases:
-
-Precondition:
-1. The user must be logged in.
-2.The user must decide what he wants to eat.
-3. The user must decide the distance he wants to go.
-Post Condition:
-1. The restaurants that are suitable for the user's selection are listed for the correct actions.
 Typical Flow Description:
-   1. The user chooses the type of food they want from the food options.
-   2. The user selects the range.
-   3. and  The user click the save button.
-Alternate Stream Description:
-1.	If there is no restaurant in the desired type or range, it will receive an error message.
+
+	Precondition:
+	1. The user must be logged in.
+	2.The user must decide what he wants to eat.
+	3. The user must decide the distance he wants to go.
+	Post Condition:
+	1. The restaurants that are suitable for the user's selection are listed for the correct actions.
+	Typical Flow Description:
+	1. The user chooses the type of food they want from the food options.
+	2. The user selects the range.
+	3. and  The user click the save button.
+	Alternate Stream Description:
+	1.If there is no restaurant in the desired type or range, it will receive an error message.
+
 ## **3.2.8**
 Use Case Name: Showing Restaurant Details
 Use case number:UC-08
@@ -280,10 +287,7 @@ Author:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
 Actors:User,Anonymous,System,GoogleMaps
 Overview:
 When the show button is pressed Restaurant names,average points,location difference between user and restaurant would show if clicked show other reviews according to different user’s reviews to that particular restaurant.
-
-
 References: R1,R2,R3
-
 Related use cases:
 Typical Flow Description:
 
@@ -291,12 +295,11 @@ Typical Flow Description:
 	1.Show button should be pressed
 	2.User should have a network connection.
 	post Conditions:
-1.Restaurant information would be Shown.
+	1.Restaurant information would be Shown.
 	2.a cross would be in top right that would go back
-
 	Exceptional Situations:
-	
-Successful Scenario:
+	-
+	Successful Scenario:
 	1)User clicks show
 	2)User’s current coordinate is sended to System 
 	3)Restaurant N meters close to the user is selected
@@ -304,6 +307,7 @@ Successful Scenario:
 	5)Restaurant points are added 
 	6)Restaurant are listed according to their location
 	7)Restaurants are shown in search.
+
 ## **3.2.9**
 Use case name:Reviewing Restaurants
 Use case number:UC-09
@@ -316,17 +320,16 @@ When users are choosing the restaurants that they would like to eat they would l
 References: R1,R2,R3
 Related use cases:UC-10,UC-11,UC-12
 Typical Flow Description:
-
 	Preconditions:
 	1.There should be restaurant details in the database
-2.User should have internet connection
-3.UC1,UCBa,UCBe should be accessible
-post Conditions:
+	2.User should have internet connection
+	3.UC1,UCBa,UCBe should be accessible
+	post Conditions:
 	1.If UCBa or UCBe is called, the Restaurant reviews page is refreshed.
-2.If UC1 is called check if any of the review is deleted refresh the page
-Exceptional Situations:
-
-Successful Scenario:
+	2.If UC1 is called check if any of the review is deleted refresh the page
+	Exceptional Situations:
+	-
+	Successful Scenario:
 	1)Check for Any Use Case call
 	2)If UCBa is called change the restaurant reviews page
 	3)If UCBe is called refresh Restaurant page
@@ -341,7 +344,7 @@ Overview:
 The user can write a review and see all the reviews of a selected restaurant from these screens. The review includes the rating and an opinion about the restaurant,This use case also allows users to rate restaurants. 
 
 References: R1,R2,R3
-Related use cases
+Related use cases:-
 Typical Flow Description:
 
 	Preconditions:
@@ -349,19 +352,17 @@ Typical Flow Description:
 	-User should have internet connection
 	-User should give access to GPS services
 	-User’s Should opened the application in restaurant location
-post Conditions:
--Check location service
-if was in location
--update database
--refresh is called
--exit activity
-if wasn’t in location
--send error message
--exit activity
-Exceptional Situations:
-
-	
-Successful Scenario:
+	post Conditions:
+	-Check location service
+	if was in location
+	-update database
+	-refresh is called
+	-exit activity
+	if wasn’t in location
+	-send error message
+	-exit activity
+	Exceptional Situations:
+	Successful Scenario:
 	1)User Clicks Give review
 	2)System checks if User had been in location for past 2 hours
 	İf was in location:
@@ -372,12 +373,12 @@ Successful Scenario:
 	7a) The user clicks on the rating button of the relevant restaurant.
    	8a) Gives points from 1-5.
 	if wasn’t in location
-3b)stop review
-4b)give error message
-5b)exit page
+	3b)stop review
+	4b)give error message
+	5b)exit page
+	Alternate Stream Description:
+	If the 1st user has not been to this restaurant, he will receive an error message and cannot give points.
 
-Alternate Stream Description:
-   If the 1st user has not been to this restaurant, he will receive an error message and cannot give points.
 ## **3.2.11**
 
 Use case name:Deleting reviews
@@ -386,28 +387,23 @@ Author:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
 Actors:Users,System
 Overview:
 When other users find particular review useful for what they are searching for they would give it a positive point,or if it is fake,irrelevant to the food or not useful to the user’s they could give it a negative point,when a review gets lot genitive points than positive it automatically gets removed by the system.
-
-
 References: R1,R2,R3
 Related use cases:UC-10
-
 Typical Flow Description:
 
 	Preconditions:
 	1.Restaurant should be in database
 	2.User should have internet connection
-post Conditions:
+	post Conditions:
 	1.Review's points should be changed
-2.if negative is higher review should be deleted
+	2.if negative is higher review should be deleted
 	Exceptional Situations:
-1.at the same time 2 reviews is given
-	
-Successful Scenario:
+	1.at the same time 2 reviews is given
+	Successful Scenario:
 	1)User would press up or down
 	2)The system will check the difference between positive and negative points.
 	3)If there is a difference Delete the review.
 	4)If there is no difference Let the review be there.
-
 
 ## **3.2.12**
 Use case name:GPS services
@@ -416,8 +412,6 @@ Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
 Actors:Users,Anonymous,System,GoogleMaps
 Overview:
 When the user clicks the scan button this use case is called this use case is the parent of UC4 and UC3.
-
-
 References: R1,R2,R3
 Related use cases:UC12,UC13
 Typical Flow Description:
@@ -426,21 +420,18 @@ Typical Flow Description:
 	2.User should have a network connection.
 	3.Users should accept GPS services.
 	4.Google maps should be accessible.
-post Conditions:
+	post Conditions:
 	1.User exits the application
 	2.User reaches the destination,UC6 is called
-Exceptional Situations:
-
-Successful Scenario:
+	Exceptional Situations:
+	-
+	Successful Scenario:
 	1)User clicks Scan
 	2)UC 4 is called in which user asked to select which restaurant does user would like to go
 	3)after an Restaurant is selected and accept is selected UC 3 is called which draws a map and reads users coordinates
 	4a)if User has reached their destination User will be asked to review that restaurant.
 	4b)if User closes the app before the user reaches their destination nothing would happen.
-5a)UC6 is called.
-
-
-
+	5a)UC6 is called.
 
 ## **3.2.13**
 Use case name:Show restaurants
@@ -449,12 +440,8 @@ Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
 Actors:Users,System,Google Maps
 Overview:
 When user would like to choose a restaurant around him he opens the map every restaurant around the user with different colours according to average points that restaurant has,would have a Button that would send user to that location
-
-
 References: R1,R2,R3
-
 Related use cases:UC-14
-
 Typical Flow Description:
 
 	Preconditions:
@@ -463,12 +450,11 @@ Typical Flow Description:
 	3.Restaurant coordinates should be in DB
 	4.Restaurants should have reviews
 	post Conditions:
-1.Restaurants are listed
+	1.Restaurants are listed
 	2.Restaurants are printed according to their points average
 	Exceptional Situations:
-3.Restaurant is closed
-	
-Successful Scenario:
+	3.Restaurant is closed
+	Successful Scenario:
 	1)User selects scan
 	2)Other restaurants around user would shown according to coordinates in coordinate select
 	3)system checks their points according to their point average give them a color tag
@@ -482,11 +468,8 @@ Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
 Actors:User,Google Map,System
 Overview:
 When User would choose the restaurant that he/she would like to go he/she press the button and the location would open in google maps. with given coordinates.
-
-
 References: R1,R2,R3
-Related use cases:
-
+Related use cases:-
 Typical Flow Description:
 
 	Preconditions:
@@ -494,22 +477,16 @@ Typical Flow Description:
 	2.User should have network connection.
 	3.User Should accept GPS services
 	post Conditions:
-1.google maps will open
+	1.google maps will open
 	2A map is drawn according to location
-
-Exceptional Situations:
-1.Restaurant is Closed.
-	
-Successful Scenario:
-
+	Exceptional Situations:
+	1.Restaurant is Closed.
+	Successful Scenario:
 	1)Users clicks take me there
 	2)user’s location is packaged with restaurant location
 	3)package is sended to google maps
 	4)created a shortest route to the restaurant
 	5)a map is drawn as an app.
-
-
-
 
 # **3.3	Performance Requirements **
 For the best performance user’s should have updated android services in their phone and Network connection to have stable and up to date info regarding restaurants. 
