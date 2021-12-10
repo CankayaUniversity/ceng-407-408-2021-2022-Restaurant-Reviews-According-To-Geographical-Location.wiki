@@ -167,6 +167,8 @@ Typical Flow Description:
 
 ## **3.2.3  Member Login Page**
 
+Use Case Diagram:
+
 ![Member Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/mamberloginuc2.PNG?raw=true)
 
 Use Case: Member Login Page
