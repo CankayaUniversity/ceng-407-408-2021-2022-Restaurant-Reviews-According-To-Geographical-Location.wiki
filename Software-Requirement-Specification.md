@@ -624,7 +624,7 @@ first of all we are making sure no bot’s are entered to this app, also we are 
 This mobile application is going to be available on Google play store so anyone who has google play in their phone, and has network connection can use this application
 ## **3.5.5 Security**
 For security we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
-#**4-Reference**
+# **4-Reference**
 -https://www.trthaber.com/haber/ekonomi/akilli-telefon-harcamalari-son-bir-yilda-yuzde-50-artti-571161.html
 
 yilda-yuzde-50-artti-571161.html
