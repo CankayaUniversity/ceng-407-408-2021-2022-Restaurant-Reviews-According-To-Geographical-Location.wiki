@@ -131,6 +131,8 @@ Use Case Diagram:
 
 Use Case Name: Registration Page
 
+![Register Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/registeruc3.PNG?raw=true)
+
 Use Case Number: UC-02
 
 Authors: Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -158,6 +160,9 @@ Typical Flow Description:
 	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
 
 ## **3.2.3  Member Login Page**
+
+![Member Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/mamberloginuc2.PNG?raw=true)
+
 Use Case: Member Login Page
 *  Login
 *  Forgot My Password
@@ -267,6 +272,8 @@ Typical Flow Description:
 
 ## **3.2.6 Adding to the blacklist**
 
+![Adding Blacklist](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/writingtoblacklist.jpg?raw=true)
+
 Use case name:Adding to the blacklist
 
 Use case number:UC-06
@@ -310,6 +317,8 @@ Use Case:
 
 ## **3.2.7 Filtering**
 
+![Filtering](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/filteruc7.PNG?raw=true)
+
 Use Case Name: Filtering
 
 Usage Case Number: UC-07
@@ -340,6 +349,8 @@ Typical Flow Description:
 	1.If there is no restaurant in the desired type or range, it will receive an error message.
 
 ## **3.2.8 Showing Restaurant Details**
+
+![Showing restaurant details](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/detail.jpeg?raw=true)
 
 Use Case Name: Showing Restaurant Details
 
@@ -379,6 +390,8 @@ Typical Flow Description:
 
 ## **3.2.9 Reviewing Restaurants**
 
+![Reviewing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/review.jpg?raw=true)
+
 Use case name:Reviewing Restaurants
 
 Use case number:UC-09
@@ -414,6 +427,8 @@ Typical Flow Description:
 	4)If UC-10 is called, the restaurant reviews page is refreshed.
 
 ## **3.2.10 Commenting And Rating**
+
+![Rating and Commenting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/uc11commentverate.PNG?raw=true)
 
 Use case name:Commenting And Rating
 
@@ -539,6 +554,8 @@ Typical Flow Description:
 	5a)UC6 is called.
 
 ## **3.2.13 Show Restaurants**
+
+![Showing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/showre.jpeg?raw=true)
 
 Use case name:Show restaurants
 
