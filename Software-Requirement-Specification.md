@@ -94,10 +94,10 @@ In addition, in order to develop this project, Google's own database, especially
 # **3.2 Use Cases:**
 ## **3.2.1 Open Page**
 Use Case: Open page
-∙ Register 
-∙ Login as Admin 
-.Login as Anonymous
-∙ Login
+* Register 
+* Login as Admin 
+* Login as Anonymous
+* Login
 
 Use Case Name:Open Page
 
@@ -129,7 +129,7 @@ Typical Flow Description:
 	"Login as Anonymous " button.
 Use Case: Register Page 
 
-Register 
+* Register 
 
 Use Case Diagram:
 
@@ -162,9 +162,9 @@ Typical Flow Description:
 	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
 
 ## **3.2.3  Member Login Page**
-Use Case: Member login page
- ∙ Login
- ∙ Forgot My Password
+Use Case: Member Login Page
+*  Login
+*  Forgot My Password
 
 Use Case Name:  Member Login Page
 
