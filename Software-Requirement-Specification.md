@@ -170,7 +170,6 @@ Typical Flow Description:
 
 ## **3.2.4 Admin Login**
 Use Case Diagram:
-
 Use case name:Admin Login
 Use case number:UC-04
 Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -178,9 +177,7 @@ Actors:Users,System
 Overview:
 The role of an admin is important to manage the mobile application maintainability after the deployment. the potential actions that the restaurant admin can perform. This is a super user role that can control or edit the roles of all the other actors in the system. The admin can add, delete or edit the menu items. The admin can edit the users and their roles in the system.
 References: R1,R2,R3
-
 Related use cases:UC-01
-
 Typical Flow Description:
 
 	Preconditions:
@@ -318,6 +315,7 @@ When users are choosing the restaurants that they would like to eat they would l
 References: R1,R2,R3
 Related use cases:UC-10,UC-11,UC-12
 Typical Flow Description:
+
 	Preconditions:
 	1.There should be restaurant details in the database
 	2.User should have internet connection
