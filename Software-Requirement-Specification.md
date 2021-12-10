@@ -428,7 +428,6 @@ When the user clicks the scan button this use case is called this use case is th
 References: R1,R2,R3
 Related use cases:UC12,UC13
 Typical Flow Description:
-
 	Preconditions:
 	1.User should click scan.
 	2.User should have a network connection.
