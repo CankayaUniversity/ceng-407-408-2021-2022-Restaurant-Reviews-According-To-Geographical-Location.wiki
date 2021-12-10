@@ -97,7 +97,6 @@ Use Case: Open page
 .Login as Anonymous
 ∙ Login
 
-
 Use Case Name:Open Page
 Use Case Number: UC-01
 Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
@@ -184,17 +183,17 @@ Typical Flow Description:
 
 	Preconditions:
 	1.User must have an Internet connection.
-post Conditions:
+        post Conditions:
 	1.user’s login type is set to Admin.
-2.accepted functions are set.
+        2.accepted functions are set.
 	Exceptional Situations:
-1.Admin forget His/Her password
-Successful Scenario:
+        1.Admin forget His/Her password
+        Successful Scenario:
 	1)Admin enters id,password
 	2)system sets user’s login type as Admin
 	3)sets acceptable operations.
-Alternatives:	
--Admin enters Reboot code.
+        Alternatives:	
+        1)Admin enters Reboot code.
 
 ## **3.2.5**
 Use case name:Anonymous login
