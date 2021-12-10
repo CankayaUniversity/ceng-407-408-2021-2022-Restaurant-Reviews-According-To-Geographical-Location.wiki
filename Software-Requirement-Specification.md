@@ -91,6 +91,8 @@ Use Case: Open page
 * Login as Anonymous
 * Login
 
+Use Case Diagram:
+
 ![Open Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/openpageuc1.PNG?raw=true)
 
 Use Case Name:Open Page
@@ -132,6 +134,8 @@ Use Case Diagram:
 ## **3.2.2 Registration Page**
 
 Use Case Name: Registration Page
+
+Use Case Diagram:
 
 ![Register Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/registeruc3.PNG?raw=true)
 
@@ -204,7 +208,9 @@ Typical Flow Description:
 ## **3.2.4 Admin Login**
 
 Use Case Diagram:
+
 ![Admin Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Adminloginuc4.PNG?raw=true)
+
 Use case name:Admin Login
 
 Use case number:UC-04
@@ -240,6 +246,8 @@ Typical Flow Description:
 
 ## **3.2.5 Anonymous login**
 
+Use Case Diagram:
+
 ![Anonymous Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/anonimuc5.PNG?raw=true)
 
 Use case name:Anonymous login
@@ -273,6 +281,8 @@ Typical Flow Description:
 	3)sets acceptable operations.	
 
 ## **3.2.6 Adding to the blacklist**
+
+Use Case Diagram:
 
 ![Adding Blacklist](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/writingtoblacklist.jpg?raw=true)
 
@@ -319,6 +329,8 @@ Use Case:
 
 ## **3.2.7 Filtering**
 
+Use Case Diagram:
+
 ![Filtering](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/filteruc7.PNG?raw=true)
 
 Use Case Name: Filtering
@@ -351,6 +363,8 @@ Typical Flow Description:
 	1.If there is no restaurant in the desired type or range, it will receive an error message.
 
 ## **3.2.8 Showing Restaurant Details**
+
+Use Case Diagram:
 
 ![Showing restaurant details](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/detail.jpeg?raw=true)
 
@@ -392,6 +406,8 @@ Typical Flow Description:
 
 ## **3.2.9 Reviewing Restaurants**
 
+Use Case Diagram:
+
 ![Reviewing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/review.jpg?raw=true)
 
 Use case name:Reviewing Restaurants
@@ -429,6 +445,8 @@ Typical Flow Description:
 	4)If UC-10 is called, the restaurant reviews page is refreshed.
 
 ## **3.2.10 Commenting And Rating**
+
+Use Case Diagram:
 
 ![Rating and Commenting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/uc11commentverate.PNG?raw=true)
 
@@ -557,6 +575,8 @@ Typical Flow Description:
 
 ## **3.2.13 Show Restaurants**
 
+Use Case Diagram:
+
 ![Showing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/showre.jpeg?raw=true)
 
 Use case name:Show restaurants
@@ -596,6 +616,8 @@ Typical Flow Description:
 
 
 ## **3.2.14 Send To Restaurants**
+
+Use Case Diagram:
 
 ![Creating a map](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/creatingmap.jpeg?raw=true)
 
@@ -650,8 +672,6 @@ This mobile application is going to be available on Google play store so anyone 
 For security we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 # **4-Reference**
 -https://www.trthaber.com/haber/ekonomi/akilli-telefon-harcamalari-son-bir-yilda-yuzde-50-artti-571161.html
-
-yilda-yuzde-50-artti-571161.html
 
 https://www.basarsoft.com.tr/
 
