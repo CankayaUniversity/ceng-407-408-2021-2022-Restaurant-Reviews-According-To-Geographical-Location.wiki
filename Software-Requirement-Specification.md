@@ -673,15 +673,16 @@ This mobile application is going to be available on Google play store so anyone 
 ## **3.5.5 Security**
 For security we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 # **4-Reference**
--https://www.trthaber.com/haber/ekonomi/akilli-telefon-harcamalari-son-bir-yilda-yuzde-50-artti-571161.html
-
-https://www.basarsoft.com.tr/
-
-https://ceaksan.com/tr/api-nedir
 
 R1:https://www.wrike.com/blog/what-is-a-use-case/
 
 R2:https://www.edrawsoft.com/article/use-case-diagram-examples.html
 
 R3:https://www.geeksforgeeks.org/designing-use-cases-for-a-project/
+
+4.Akıllı telefon harcamaları yüzde 50 arttı - Son Dakika Haberleri. Accessed on: https://www.trthaber.com/haber/ekonomi/akilli-telefon-harcamalari-son-bir-yilda-yuzde-50-artti-571161.html.
+
+5.Google Maps Platform: Maps API nedir? | Başarsoft. Accessed on: https://www.basarsoft.com.tr/.
+
+https://ceaksan.com/tr/api-nedir
 
