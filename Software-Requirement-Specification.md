@@ -116,7 +116,7 @@ Typical Flow Description:
 	Post-Condition:
 	1. The user is logged into the system.
 	Typical Flow Description:
-	1. The user clicks the "Register" button to register to the application, or the "Login",” Login as Admin”,” Login as Anonymous” button if he / she is registered.
+	1. The user clicks the "Register" button to register to the application, or the "Login", ” Login as Admin”, ” Login as Anonymous” button if he / she is registered.
 	2. The user is transferred to the "Register" or "Login" screen.
 	Alternative Flow Description:
 	1. If the person entering the application is "Admin", he / she clicks the
@@ -398,7 +398,7 @@ Typical Flow Description:
 	-
 	Successful Scenario:
 	1) User clicks show.
-	2) User’s current coordinate is sended to System .
+	2) User’s current coordinate is sended to System.
 	3) Restaurant N meters close to the user is selected.
 	4) Restaurant details are added.
 	5) Restaurant points are added.
