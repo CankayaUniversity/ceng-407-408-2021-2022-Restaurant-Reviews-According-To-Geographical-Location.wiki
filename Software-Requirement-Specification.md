@@ -91,6 +91,8 @@ Use Case: Open page
 * Login as Anonymous
 * Login
 
+![Open Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/openpageuc1.PNG?raw=true)
+
 Use Case Name:Open Page
 
 Use Case Number: UC-01
