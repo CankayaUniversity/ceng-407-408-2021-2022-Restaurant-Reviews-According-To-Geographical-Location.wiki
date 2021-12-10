@@ -90,7 +90,7 @@ To develop the Android application, Eclipse will be used as a client-side IDE. A
 In addition, in order to develop this project, Google's own database, especially the Google API, will be provided by Başarsoft, and information will be gained about roads and a map library. This library will help us to define successful and minimum error.
 
 # **3.2 Use Cases:**
-## **3.2.1**
+## **3.2.1 Open Page**
 Use Case: Open page
 ∙ Register 
 ∙ Login as Admin 
@@ -121,7 +121,7 @@ Typical Flow Description:
 Use Case: Register Page 
 • Register 
 Use Case Diagram:
-## **3.2.2**
+## **3.2.2 Registration Page**
 Use Case Name: Registration Page
 Use Case Number: UC-02
 Authors: Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -141,7 +141,7 @@ Typical Flow Description:
 	2. The system checks whether the Username and email are already registered.
 	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
 
-## **3.2.3**
+## **3.2.3  Member Login Page**
 Use Case: Member login page
  ∙ Login
  ∙ Forgot My Password
@@ -168,7 +168,7 @@ Typical Flow Description:
 	2. The system sends a password reset mail to the e-mail address.
 	3. The user can reset his password in line with the incoming mail.
 
-## **3.2.4**
+## **3.2.4 Admin Login**
 Use Case Diagram:
 
 Use case name:Admin Login
@@ -197,7 +197,7 @@ Typical Flow Description:
         Alternatives:	
         1)Admin enters Reboot code.
 
-## **3.2.5**
+## **3.2.5 Anonymous login**
 Use case name:Anonymous login
 Use case number:UC-05
 Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -223,7 +223,7 @@ Typical Flow Description:
 	2)system sets user’s login type as Anonymous 
 	3)sets acceptable operations.	
 
-## **3.2.6**
+## **3.2.6 Adding to the blacklist**
 Use case name:Adding to the blacklist
 Use case number:UC-06
 Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -257,7 +257,7 @@ Use Case:
  ∙ Range
    .Rating
    .Save
-## **3.2.7**
+## **3.2.7 Filtering**
 Use Case Name: Filtering
 Usage Case Number: UC-07
 Authors: Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -268,19 +268,19 @@ Related use cases:
 Typical Flow Description:
 
 	Precondition:
-	1. The user must be logged in.
+	1.The user must be logged in.
 	2.The user must decide what he wants to eat.
-	3. The user must decide the distance he wants to go.
+	3.The user must decide the distance he wants to go.
 	Post Condition:
-	1. The restaurants that are suitable for the user's selection are listed for the correct actions.
+	1.The restaurants that are suitable for the user's selection are listed for the correct actions.
 	Typical Flow Description:
-	1. The user chooses the type of food they want from the food options.
-	2. The user selects the range.
-	3. and  The user click the save button.
+	1.The user chooses the type of food they want from the food options.
+	2.The user selects the range.
+	3.and  The user click the save button.
 	Alternate Stream Description:
 	1.If there is no restaurant in the desired type or range, it will receive an error message.
 
-## **3.2.8**
+## **3.2.8 Showing Restaurant Details**
 Use Case Name: Showing Restaurant Details
 Use case number:UC-08
 Author:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -308,15 +308,13 @@ Typical Flow Description:
 	6)Restaurant are listed according to their location
 	7)Restaurants are shown in search.
 
-## **3.2.9**
+## **3.2.9 Reviewing Restaurants**
 Use case name:Reviewing Restaurants
 Use case number:UC-09
 Author:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
 Actors:Users,System,Anonymous
 Overview:
 When users are choosing the restaurants that they would like to eat they would like to make sure that the restaurant is good so reviewing restaurants uc is used to give users an easier way to make sure that restaurant is good.
-
-
 References: R1,R2,R3
 Related use cases:UC-10,UC-11,UC-12
 Typical Flow Description:
@@ -335,7 +333,7 @@ Typical Flow Description:
 	3)If UCBe is called refresh Restaurant page
 	4)If UC1 is called, the restaurant reviews page is refreshed.
 
-## **3.2.10**
+## **3.2.10 Commenting And Rating**
 Use case name:Commenting And Rating
 Use case number:UC-10
 Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -379,7 +377,7 @@ Typical Flow Description:
 	Alternate Stream Description:
 	If the 1st user has not been to this restaurant, he will receive an error message and cannot give points.
 
-## **3.2.11**
+## **3.2.11 Deleting Reviews**
 
 Use case name:Deleting reviews
 Use case number:UC-11
@@ -405,7 +403,7 @@ Typical Flow Description:
 	3)If there is a difference Delete the review.
 	4)If there is no difference Let the review be there.
 
-## **3.2.12**
+## **3.2.12 GPS Services**
 Use case name:GPS services
 Use case number:UC-12
 Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -415,6 +413,7 @@ When the user clicks the scan button this use case is called this use case is th
 References: R1,R2,R3
 Related use cases:UC12,UC13
 Typical Flow Description:
+
 	Preconditions:
 	1.User should click scan.
 	2.User should have a network connection.
@@ -433,7 +432,7 @@ Typical Flow Description:
 	4b)if User closes the app before the user reaches their destination nothing would happen.
 	5a)UC6 is called.
 
-## **3.2.13**
+## **3.2.13Show Restaurants**
 Use case name:Show restaurants
 Use case number:UC-13
 Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
@@ -461,11 +460,11 @@ Typical Flow Description:
 	4)according to their color tag show restaurant in different colors
 	5)map is done user would choose.
 
-## **3.2.14**
-Use case name:send to restaurants
+## **3.2.14 Send To Restaurants**
+Use case name:Send to restaurants
 Use case number:UC-14
 Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
-Actors:User,Google Map,System
+Actors:User,GoogleMaps,System
 Overview:
 When User would choose the restaurant that he/she would like to go he/she press the button and the location would open in google maps. with given coordinates.
 References: R1,R2,R3
@@ -498,10 +497,10 @@ We are creating a mobile application as around 97.2% of Turkey's population are 
 ## **3.5.2	Usability**	
 This app. is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
 ## **3.5.3	Reliability	**
-first of all we are making sure no bot’s are entered to this app,also we are making sure users are logged in to make reviews for any restaurant so our program will ee quite reliable also for our user’s comfort we are also going to use store user data in seperate database which only admin can reach that database.
+first of all we are making sure no bot’s are entered to this app, also we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort we are also going to use store user data in separate database which only admin can reach that database.
 ## **3.5.4	Availability**	
 This mobile application is going to be available on Google play store so anyone who has google play in their phone, and has network connection can use this application
 ## **3.5.5	Security**
-For security we are going to put user data in seperate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
+For security we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 
 
