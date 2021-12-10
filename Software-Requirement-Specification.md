@@ -578,6 +578,8 @@ Typical Flow Description:
 
 ## **3.2.14 Send To Restaurants**
 
+![Creating a map](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/creatingmap.jpeg?raw=true)
+
 Use case name:Send to restaurants
 
 Use case number:UC-14
