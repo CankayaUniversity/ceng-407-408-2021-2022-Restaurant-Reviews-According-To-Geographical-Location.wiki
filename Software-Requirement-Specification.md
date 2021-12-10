@@ -323,17 +323,19 @@ Typical Flow Description:
 	3)System delete users data from user’s database.
 	4)System sends mail to the user that His/Her account is suspended.
 
-Use Case:
-*Restaurant type
-*Range
-*Rating
-*Save
+
 
 ## **3.2.7 Filtering**
 
 Use Case Diagram:
 
 ![Filtering](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/filteruc7.PNG?raw=true)
+
+Use Case:
+* Restaurant type
+* Range
+* Rating
+* Save
 
 Use Case Name: Filtering
 
