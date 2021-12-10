@@ -58,15 +58,24 @@ The mobile application is constrained by the system interface to the GPS navigat
 # **2.5. Assumptions and Dependencies**
 ## **2.5.1. Assumptions**
 -User expected to know how Google Maps is used.
+
 -User should have bare minimum knowledge regarding smart phone usage.
+
 -Mail services is expected to working.
+
 -Google services should be running.
+
 -We hope users upload images relevant to their comments. 
+
 ## **2.5.2. Dependencies**
 -User should give access to GPS services.
+
 -User should have stable internet connections.
+
 -User’s device should support Android services.
+
 -This application is not made for specified users so it doesn’t have text-to voice services so User is expected to have the capacity to see.
+
 # **3. Specific Requirements**
 # **3.1. External Interface Requirements**
 ## **3.1.1. User Interfaces**
