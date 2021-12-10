@@ -14,7 +14,9 @@ Thanks to this navigator, users can easily find the closest and most perfect pla
 
 ## **1.3-Definitions, Abbreviations, Acronyms**
 -Android Studio:A mobile coding environment for creating an mobile application for google play.
+
 -Real Time Maps:
+
 App: Application:Mobile application is application software prepared to work on mobile devices.
 
 API: Application Programming Interface:Apı helps two diffrent software to use each other’s functions.
@@ -98,12 +100,19 @@ Use Case: Open page
 ∙ Login
 
 Use Case Name:Open Page
+
 Use Case Number: UC-01
+
 Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
+
 Actors: User,Admin,Anonymous
+
 Overview: This use case is the page with the options to login to the application.
+
 References: R1,R2,R3
+
 Related Use Cases: -
+
 Typical Flow Description:
 
 	Pre-Condition: 
@@ -119,16 +128,27 @@ Typical Flow Description:
 	2. If the person entering the application is " Anonymous ", he / she clicks the
 	"Login as Anonymous " button.
 Use Case: Register Page 
-• Register 
+
+Register 
+
 Use Case Diagram:
+
 ## **3.2.2 Registration Page**
+
 Use Case Name: Registration Page
+
 Use Case Number: UC-02
+
 Authors: Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+
 Actors: User
+
 Overview: This use case allows users to register with the system.
+
 References: R1,R2,R3
+
 Related Use Cases: UC-01
+
 Typical Flow Description:
 
 	Precondition:
@@ -145,13 +165,21 @@ Typical Flow Description:
 Use Case: Member login page
  ∙ Login
  ∙ Forgot My Password
+
 Use Case Name:  Member Login Page
+
 Use Case Number: UC-03
+
 Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç 
+
 Actors: User
+
 Overview: This use case allows users to log into the system.
+
 References: R1,R2,R3
+
 Related Use Cases: UC-01
+
 Typical Flow Description:
 
 	Pre-Condition:
