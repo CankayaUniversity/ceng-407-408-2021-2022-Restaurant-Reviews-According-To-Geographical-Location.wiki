@@ -318,10 +318,10 @@ Typical Flow Description:
 	Exceptional Situation:
 	1. Admin banned wrong person.
 	Successful Scenario:
-	1)Admin press send to blacklist.
-	2)System adds User data to blacklist.
-	3)System delete users data from User’s database.
-	4)System sends mail to the User that his/her account is suspended.
+	1) Admin press send to blacklist.
+	2) System adds User data to blacklist.
+	3) System delete users data from User’s database.
+	4) System sends mail to the User that his/her account is suspended.
 
 
 
@@ -341,11 +341,11 @@ Use Case Name: Filtering
 
 Usage Case Number: UC-07
 
-Authors: Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
 Actors: Anonymous,User
 
-Overview: This use case allows users and admin to filter by distance and meal options when choosing a restaurant
+Overview: This use case allows users and Admin to filter by distance and meal options when choosing a restaurant.
 
 References: 1,2,3
 
@@ -353,18 +353,18 @@ Related use cases:
 
 Typical Flow Description:
 
-	Precondition:
-	1.The user must be logged in.
-	2.The user must decide what he wants to eat.
-	3.The user must decide the distance he wants to go.
-	Post Condition:
-	1.The restaurants that are suitable for the user's selection are listed for the correct actions.
+	Pre-Conditions:
+	1. The user must be logged in.
+	2. The user must decide what he wants to eat.
+	3. The user must decide the distance he wants to go.
+	Post-Conditions:
+	1. The restaurants that are suitable for the user's selection are listed for the correct actions.
 	Typical Flow Description:
-	1.The user chooses the type of food they want from the food options.
-	2.The user selects the range.
-	3.and  The user click the save button.
+	2. The user chooses the type of food they want from the food options.
+	3. The user selects the range.
+	4. The user clicks the save button.
 	Alternate Stream Description:
-	1.If there is no restaurant in the desired type or range, it will receive an error message.
+	1. If there is no restaurant in the desired type or range, it will receive an error message.
 
 ## **3.2.8 Showing Restaurant Details**
 
@@ -374,39 +374,38 @@ Use Case Diagram:
 
 Use Case Name: Showing Restaurant Details
 
-Use case number:UC-08
+Use case number: UC-08
 
-Author:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:User,Anonymous,System,GoogleMaps
+Actors: User, Anonymous, System, Google Maps
 
 Overview:
 
-When the show button is pressed Restaurant names,average points,location difference between user and restaurant would show if clicked show other reviews 
-according to different user’s reviews to that particular restaurant.
+When the show button is pressed Restaurant names, average points, location difference between user and restaurant would show if clicked show other reviews according to different user’s reviews to that particular restaurant.
 
 References: 1,2,3
 
-Related use cases:
+Related use cases: -
 
 Typical Flow Description:
 
-	Preconditions:
-	1.Show button should be pressed
-	2.User should have a network connection.
-	post Conditions:
-	1.Restaurant information would be Shown.
-	2.a cross would be in top right that would go back
+	Pre-Conditions:
+	1. Show button should be pressed.
+	2. User should have a network connection.
+	Post-Conditions:
+	1. Restaurant information would be shown.
+	2. A cross would be in top right that would go back.
 	Exceptional Situations:
 	-
 	Successful Scenario:
-	1)User clicks show
-	2)User’s current coordinate is sended to System 
-	3)Restaurant N meters close to the user is selected
-	4)Restaurant details are added
-	5)Restaurant points are added 
-	6)Restaurant are listed according to their location
-	7)Restaurants are shown in search.
+	1) User clicks show.
+	2) User’s current coordinate is sended to System .
+	3) Restaurant N meters close to the user is selected.
+	4) Restaurant details are added.
+	5) Restaurant points are added.
+	6) Restaurant are listed according to their location.
+	7) Restaurants are shown in search.
 
 ## **3.2.9 Reviewing Restaurants**
 
@@ -414,13 +413,13 @@ Use Case Diagram:
 
 ![Reviewing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/review.jpg?raw=true)
 
-Use case name:Reviewing Restaurants
+Use case name: Reviewing Restaurants
 
-Use case number:UC-09
+Use case number: UC-09
 
-Author:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Author: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Users,System,Anonymous
+Actors: Users, System, Anonymous
 
 Overview:
 
@@ -429,24 +428,24 @@ is used to give users an easier way to make sure that restaurant is good.
 
 References: 1,2,3
 
-Related use cases:UC-10,UC-11,UC-12
+Related use cases: UC-10, UC-11, UC-12
 
 Typical Flow Description:
 
-	Preconditions:
-	1.There should be restaurant details in the database
-	2.User should have internet connection
-	3.UC1,UCBa,UCBe should be accessible
-	post Conditions:
-	1.If UC-11 or UC-12 is called, the Restaurant reviews page is refreshed.
-	2.If UC-10 is called check if any of the review is deleted refresh the page
+	Pre-Conditions:
+	1. There should be restaurant details in the database.
+	2. User should have internet connection.
+	3. UC1,UCBa,UCBe should be accessible.
+	Post-Conditions:
+	1. If UC-11 or UC-12 is called, the Restaurant reviews page is refreshed.
+	2. If UC-10 is called check if any of the review is deleted refresh the page.
 	Exceptional Situations:
 	-
 	Successful Scenario:
-	1)Check for Any Use Case call
-	2)If UC-11 is called change the restaurant reviews page
-	3)If UC-12 is called refresh Restaurant page
-	4)If UC-10 is called, the restaurant reviews page is refreshed.
+	1) Check for Any Use Case call.
+	2) If UC-11 is called change the restaurant reviews page.
+	3) If UC-12 is called refresh Restaurant page.
+	4) If UC-10 is called, the restaurant reviews page is refreshed.
 
 ## **3.2.10 Commenting And Rating**
 
@@ -454,17 +453,17 @@ Use Case Diagram:
 
 ![Rating and Commenting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/uc11commentverate.PNG?raw=true)
 
-Use case name:Commenting And Rating
+Use case name: Commenting And Rating
 
-Use case number:UC-10
+Use case number: UC-10
 
-Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Users,System
+Actors: Users, System
 
 Overview:
 
-The user can write a review and see all the reviews of a selected restaurant from these screens. The review includes the rating and an opinion about the restaurant,This use case also allows users to rate restaurants. 
+The user can write a review and see all the reviews of a selected restaurant from these screens. The review includes the rating and an opinion about the restaurant. This use case also allows users to rate restaurants. 
 
 References: 1,2,3
 
@@ -473,81 +472,81 @@ Related use cases:-
 Typical Flow Description:
 
 	Preconditions:
-	-User should be logged in
-	-User should have internet connection
-	-User should give access to GPS services
-	-User’s Should opened the application in restaurant location
-	post Conditions:
-	-Check location service
-	if was in location
-	-update database
-	-refresh is called
-	-exit activity
-	if wasn’t in location
-	-send error message
-	-exit activity
+	- User should be logged in.
+	- User should have Internet connection.
+	- User should give access to GPS services.
+	- User’s should opened the application in Restaurant location.
+	Post-Conditions:
+	- Check location service.
+	If was in location
+	- Update database.
+	- Refresh is called.
+	- Exit activity.
+	If wasn’t in location
+	- Send error message.
+	- Exit activity.
 	Exceptional Situations:
 	Successful Scenario:
-	1)User Clicks Give review
-	2)System checks if User had been in location for past 2 hours
+	1) User clicks give review.
+	2) System checks if User had been in location for past 2 hours.
 	İf was in location:
-	3a)Get user review massage
-	4a)Send Review to Restaurant DB
-	5a)Call refresh use case
-	6a)Give Comment is given message
+	3a) Get user review message.
+	4a) Send Review to Restaurant DB.
+	5a) Call refresh use case.
+	6a) Give Comment is given message.
 	7a) The user clicks on the rating button of the relevant restaurant.
    	8a) Gives points from 1-5.
-	if wasn’t in location
-	3b)stop review
-	4b)give error message
-	5b)exit page
+	If wasn’t in location
+	3b) Stop review.
+	4b) Give error message.
+	5b) Exit page.
 	Alternate Stream Description:
-	If the 1st user has not been to this restaurant, he will receive an error message and cannot give points.
+	If the 1st user has not been to this restaurant, he/she will receive an error message and cannot give points.
 
 ## **3.2.11 Deleting Reviews**
 
-Use case name:Deleting reviews
+Use case name: Deleting reviews
 
-Use case number:UC-11
+Use case number: UC-11
 
-Author:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Author: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Users,System
+Actors: Users, System
 
 Overview:
 
-When other users find particular review useful for what they are searching for they would give it a positive point,or if it is fake,irrelevant to the food or not useful to the user’s they could give it a negative point,when a review gets lot genitive points than positive it automatically gets removed by the system.
+When other users find particular review useful for what they are searching for they would give it a positive point, or if it is fake, irrelevant to the food or not useful to the user’s they could give it a negative point, when a review gets lot genitive points than positive it automatically gets removed by the system.
 
-References: 1,2,3
+References: 1, 2, 3
 
-Related use cases:UC-10
+Related use cases: UC-10
 
 Typical Flow Description:
 
-	Preconditions:
-	1.Restaurant should be in database
-	2.User should have internet connection
-	post Conditions:
-	1.Review's points should be changed
-	2.if negative is higher review should be deleted
+	Pre-Conditions:
+	1. Restaurant should be in database.
+	2. User should have internet connection.
+	Post-Conditions:
+	1. Review's points should be changed.
+	2. if negative is higher review should be deleted.
 	Exceptional Situations:
-	1.at the same time 2 reviews is given
+	1. At the same time 2 reviews is given.
 	Successful Scenario:
-	1)User would press up or down
-	2)The system will check the difference between positive and negative points.
-	3)If there is a difference Delete the review.
-	4)If there is no difference Let the review be there.
+	1) User would press up or down.
+	2) The system will check the difference between positive and negative points.
+	3) If there is a difference Then Delete the review.
+	4) If there is no difference Then Let the review be there.
 
 
 ## **3.2.12 GPS Services**
 
-Use case name:GPS services
+Use case name: GPS services
 
-Use case number:UC-12
+Use case number: UC-12
 
-Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Users,Anonymous,System,GoogleMaps
+Actors: Users, Anonymous, System, Google Maps
 
 Overview:
 
@@ -555,27 +554,27 @@ When the user clicks the scan button this use case is called this use case is th
 
 References: 1,2,3
 
-Related use cases:UC12,UC13
+Related use cases: UC12, UC13
 
 Typical Flow Description:
 
-	Preconditions:
-	1.User should click scan.
-	2.User should have a network connection.
-	3.Users should accept GPS services.
-	4.Google maps should be accessible.
-	post Conditions:
-	1.User exits the application
-	2.User reaches the destination,UC6 is called
+	Pre-Conditions:
+	1. User should click scan.
+	2. User should have a network connection.
+	3. Users should accept GPS services.
+	4. Google Maps should be accessible.
+	Post-Conditions:
+	1.User exits the application.
+	2.User reaches the destination, UC6 is called.
 	Exceptional Situations:
 	-
 	Successful Scenario:
-	1)User clicks Scan
-	2)UC 4 is called in which user asked to select which restaurant does user would like to go
-	3)after an Restaurant is selected and accept is selected UC 3 is called which draws a map and reads users coordinates
-	4a)if User has reached their destination User will be asked to review that restaurant.
-	4b)if User closes the app before the user reaches their destination nothing would happen.
-	5a)UC6 is called.
+	1) User clicks Scan.
+	2) UC 4 is called in which user asked to select which restaurant does user would like to go.
+	3) After an Restaurant is selected and accept is selected UC 3 is called which draws a map and reads users coordinates.
+	4a) If User has reached their destination User will be asked to review that restaurant.
+	4b) If User closes the app before the user reaches their destination nothing would happen.
+	5a) UC6 is called.
 
 ## **3.2.13 Show Restaurants**
 
@@ -583,40 +582,40 @@ Use Case Diagram:
 
 ![Showing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/showre.jpeg?raw=true)
 
-Use case name:Show restaurants
+Use case name: Show restaurants
 
-Use case number:UC-13
+Use case number: UC-13
 
-Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:Users,System,Google Maps
+Actors: Users, System, Google Maps
 
 Overview:
 
-When user would like to choose a restaurant around him he opens the map every restaurant around the user with different colours according to average points that restaurant has,would have a Button that would send user to that location
+When user would like to choose a restaurant around him/her, he/she opens the map every restaurant around the user with different colours according to average points that restaurant has, would have a button that would send user to that location.
 
-References: 1,2,3
+References: 1, 2, 3
 
-Related use cases:UC-14
+Related use cases: UC-14
 
 Typical Flow Description:
 
-	Preconditions:
-	1.User should have internet connection
-	2.User should give permission to GPS services
-	3.Restaurant coordinates should be in DB
-	4.Restaurants should have reviews
-	post Conditions:
-	1.Restaurants are listed
-	2.Restaurants are printed according to their points average
-	Exceptional Situations:
-	3.Restaurant is closed
+	Pre-Conditions:
+	1. User should have internet connection.
+	2. User should give permission to GPS services.
+	3. Restaurant coordinates should be in DB.
+	4. Restaurants should have reviews.
+	Post-Conditions:
+	1. Restaurants are listed.
+	2. Restaurants are printed according to their points average.
+	Exceptional Situation:
+	1. Restaurant is closed.
 	Successful Scenario:
-	1)User selects scan
-	2)Other restaurants around user would shown according to coordinates in coordinate select
-	3)system checks their points according to their point average give them a color tag
-	4)according to their color tag show restaurant in different colors
-	5)map is done user would choose.
+	1) User selects scan.
+	2) Other restaurants around user would shown according to coordinates in coordinate select.
+	3) System checks their points according to their point average give them a color tag.
+	4) According to their color tag show restaurant in different colors.
+	5) Map is done user would choose.
 
 
 ## **3.2.14 Send To Restaurants**
@@ -625,57 +624,57 @@ Use Case Diagram:
 
 ![Creating a map](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/creatingmap.jpeg?raw=true)
 
-Use case name:Send to restaurants
+Use case name: Send to restaurants
 
-Use case number:UC-14
+Use case number: UC-14
 
-Authors:Beste Şankaynağı,Baran Yiğit,Coşkun Oruç
+Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors:User,GoogleMaps,System
+Actors: User, GoogleMaps, System
 
 Overview:
 
-When User would choose the restaurant that he/she would like to go he/she press the button and the location would open in google maps. with given coordinates.
+When User would choose the restaurant that he/she would like to go he/she press the button and the location would open in Google Maps with given coordinates.
 
-References: 1,2,3
+References: 1, 2, 3
 
-Related use cases:-
+Related use cases: -
 
 Typical Flow Description:
 
-	Preconditions:
-	1.User should click send me
-	2.User should have network connection.
-	3.User Should accept GPS services
-	post Conditions:
-	1.google maps will open
-	2A map is drawn according to location
+	Pre-Conditions:
+	1. User should click send me.
+	2. User should have network connection.
+	3. User should accept GPS services.
+	Post-Conditions:
+	1. Google Maps will open.
+	2. A map is drawn according to location.
 	Exceptional Situations:
 	1.Restaurant is Closed.
 	Successful Scenario:
-	1)Users clicks take me there
-	2)user’s location is packaged with restaurant location
-	3)package is sended to google maps
-	4)created a shortest route to the restaurant
-	5)a map is drawn as an app.
+	1) Users clicks take me there.
+	2) User’s location is packaged with restaurant location.
+	3) Package is sent to Google Maps.
+	4) Created a shortest route to the restaurant.
+	5) A map is drawn as an app.
 
 # **3.3	Performance Requirements**
-For the best performance user’s should have updated android services in their phone and Network connection to have stable and up to date info regarding restaurants. 
+For the best performance user’s should have updated Android services in their phone and Network connection to have stable and up to date info regarding restaurants. 
 # **3.4. Security Requiments**
-For Security first of all we are holding our user's data in web database so there wont be any data of any user in another user's mobile device,also we are going to add encryption to our database when uploading data so even  when someone manage to get user's data in their hands they could'nt read or change that data as they want
+For security, we are holding our user's data in web database so there won't be any data of any user in another user's mobile device. Also we are going to add encryption to our database when uploading data so even when someone manage to get user's data in their hands they could not read or change that data as they want.
 # **3.5. Design Constraint**
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
 # **3.6	Software System Attributes**
 ## **3.6.1 Portability**	
-We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones [4].After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
+We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones [4]. After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
 ## **3.6.2 Usability**	
-This app. is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
+This application is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
 ## **3.6.3 Reliability**
-first of all we are making sure no bot’s are entered to this app, also we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort we are also going to use store user data in separate database which only admin can reach that database.
+First of all we are making sure no bot’s are entered to this application. Also we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort. We are also going to use store user data in separate database which only admin can reach that database.
 ## **3.6.4 Availability**	
-This mobile application is going to be available on Google play store so anyone who has google play in their phone, and has network connection can use this application
+This mobile application is going to be available on Google Play Store so anyone who has Google Play in their phone, and has network connection can use this application.
 ## **3.6.5 Security**
-For security we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
+For security, we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 
 # **4-Reference**
 
