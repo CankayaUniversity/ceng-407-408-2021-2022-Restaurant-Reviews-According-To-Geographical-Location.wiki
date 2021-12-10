@@ -321,15 +321,15 @@ Typical Flow Description:
 	2.User should have internet connection
 	3.UC1,UCBa,UCBe should be accessible
 	post Conditions:
-	1.If UCBa or UCBe is called, the Restaurant reviews page is refreshed.
-	2.If UC1 is called check if any of the review is deleted refresh the page
+	1.If UC-11 or UC-12 is called, the Restaurant reviews page is refreshed.
+	2.If UC-10 is called check if any of the review is deleted refresh the page
 	Exceptional Situations:
 	-
 	Successful Scenario:
 	1)Check for Any Use Case call
-	2)If UCBa is called change the restaurant reviews page
-	3)If UCBe is called refresh Restaurant page
-	4)If UC1 is called, the restaurant reviews page is refreshed.
+	2)If UC-11 is called change the restaurant reviews page
+	3)If UC-12 is called refresh Restaurant page
+	4)If UC-10 is called, the restaurant reviews page is refreshed.
 
 ## **3.2.10 Commenting And Rating**
 Use case name:Commenting And Rating
@@ -485,20 +485,20 @@ Typical Flow Description:
 	4)created a shortest route to the restaurant
 	5)a map is drawn as an app.
 
-# **3.3	Performance Requirements **
+# **3.3	Performance Requirements**
 For the best performance user’s should have updated android services in their phone and Network connection to have stable and up to date info regarding restaurants. 
 # **3.4. Design Constraint**
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
-# **3.5	Software System Attributes **
-## **3.5.1	Portability**	
+# **3.5	Software System Attributes**
+## **3.5.1 Portability**	
 We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones. Our project will be pretty portable.
-## **3.5.2	Usability**	
+## **3.5.2 Usability**	
 This app. is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
-## **3.5.3	Reliability	**
+## **3.5.3 Reliability**
 first of all we are making sure no bot’s are entered to this app, also we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort we are also going to use store user data in separate database which only admin can reach that database.
-## **3.5.4	Availability**	
+## **3.5.4 Availability**	
 This mobile application is going to be available on Google play store so anyone who has google play in their phone, and has network connection can use this application
-## **3.5.5	Security**
+## **3.5.5 Security**
 For security we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 
 
