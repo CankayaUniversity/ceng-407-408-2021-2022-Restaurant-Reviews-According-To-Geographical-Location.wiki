@@ -197,7 +197,7 @@ Typical Flow Description:
 ## **3.2.4 Admin Login**
 
 Use Case Diagram:
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/issues/1#issue-1077057967)
+![Admin Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Adminloginuc4.PNG?raw=true)
 Use case name:Admin Login
 
 Use case number:UC-04
