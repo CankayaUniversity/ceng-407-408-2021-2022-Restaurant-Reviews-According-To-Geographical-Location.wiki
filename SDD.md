@@ -10,6 +10,8 @@ Sequence Diagrams:
 
 ### Anonymous:
 
+[Anonymous](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/main/Anonymous.jpeg)
+
 ### Logged_User:
 
 
