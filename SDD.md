@@ -1,6 +1,6 @@
 Diagram:
 
-[Diagram](WhatsApp Image 2021-12-28 at 22.02.05.jpeg)
+[Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/WhatsApp%20Image%202021-12-28%20at%2022.02.05.jpeg?raw=true)
 
 -Koymaya çalıştığımm image
 
