@@ -59,4 +59,14 @@ Sequence Diagrams:
 
 
 Flowcharts:
--Yarın akşama eklenecek.
+
+### ShowRestaurants:
+
+![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/ShowRestaurantsFC.jpeg?raw=true)
+
+### GiveRewiew:
+
+![GiveRewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GiveRewiewFC.jpeg?raw=true)
+
+### GivePointsToRewiews:
+![Pointing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GivePointFC.jpeg?raw=true)
