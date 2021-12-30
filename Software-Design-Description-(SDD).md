@@ -1,3 +1,23 @@
+# 1. Introduction
+Software Design Description, is a document to detail implementation and design of the project in question and detailing it with visuals.
+## 1.1 Purpose
+This software design document provides information about the EATIE  (Restaurant-Reviews-According-To-Geographical-Location) architecture and system design. The target audience of this document is customers who cannot decide what to eat and where to go. For better understanding, this SDD includes various diagrams of the project such as UML diagram, activity diagram and block diagram.
+## 1.2 Overview
+ 
+## 1.3 Definitions and Acronyms. Abbreviations 
+SDD: Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project. 
+UML: UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process or any job with graphics.
+DFD: Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
+User: Any user character that is yet to register to the system.
+Admin: The user character that supervised the system and a registered administration user.
+Anonymous:
+Database: The database where the registered users of the system are stored with their personal information.
+Class Diagram: A modeling language that is used in the software development process.
+IEEE: Institute of Electrics and Electronics Engineering
+UML: Unified Modeling Language
+## 1.4 References
+
+
 # 2. Approach
 
 The heart of the whole system is the database. Currently the system is only considered for term project. For large restaurants, performance considerations should be taken into account in terms of Hardware/Software capacity, page load time etc. In addition, vulnerabilities should be evaluated for large-scale systems. In the future this may also be available as a Mobile app and integrated in App stores.
