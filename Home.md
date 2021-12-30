@@ -16,6 +16,8 @@ EATIE is a project that helps users find restaurants based on their needs. The m
 
 [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Work-Plan/)
 
-[Software Requirement Specification(SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Requirement-Specification)
+[Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Requirement-Specification)
 
 [Web Page](https://prjctrwatgl.wixsite.com/findanddine)
+
+[Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Design-Description-(SDD))
