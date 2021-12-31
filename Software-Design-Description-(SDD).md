@@ -78,3 +78,6 @@ Flowcharts:
 
 ![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniUye.jpeg?raw=true)
 
+### Database Diagram:
+
+![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Db.jpeg?raw=true)
