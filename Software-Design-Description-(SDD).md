@@ -54,7 +54,7 @@ For now, the language used to build this application is Java and on the client s
 
 ![Anonymous](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/main/Anonymous.jpeg)
 
-### 3.2.3 Logged User
+### 3.2.3 Logged_User
 
 ![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Logged.jpeg)
 
@@ -68,7 +68,7 @@ For now, the language used to build this application is Java and on the client s
 
 ![GiveRewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GiveRewiewFC.jpeg?raw=true)
 
-### 3.3.3 GivePointsToRewiews
+### 3.3.3 GivePointsToReviews
 ![Pointing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GivePointFC.jpeg?raw=true)
 
 ### 3.3.4 AddingToBlackList
