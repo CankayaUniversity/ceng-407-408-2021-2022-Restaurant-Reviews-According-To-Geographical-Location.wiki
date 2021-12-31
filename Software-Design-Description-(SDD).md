@@ -3,6 +3,7 @@ Software Design Description, is a document to detail implementation and design o
 ## 1.1 Purpose
 This software design document provides information about the EATIE  (Restaurant-Reviews-According-To-Geographical-Location) architecture and system design. The target audience of this document is customers who cannot decide what to eat and where to go. For better understanding, this SDD includes various diagrams of the project such as UML diagram, activity diagram and block diagram.
 ## 1.2 Overview
+In the Introduction section, information was given about the purpose and design of our product. In the Approach section, the approach we will use while designing the product was highlighted. In the System Design section, the current class diagram, sequence diagram and flowcharts of the product were designed.
  
 ## 1.3 Definitions and Acronyms. Abbreviations 
 * SDD: Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project. 
