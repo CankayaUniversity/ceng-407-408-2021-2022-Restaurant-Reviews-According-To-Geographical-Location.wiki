@@ -73,9 +73,8 @@ Flowcharts:
 
 ### AddingToBlackList:
 
-# TBA
-
+![GaraListe](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GaraListe.jpeg?raw=true)
 ### SIGNIN
 
-# TBA
+![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniUye.jpeg?raw=true)
 
