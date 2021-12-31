@@ -38,46 +38,47 @@ Briefly,
 
 For now, the language used to build this application is Java and on the client side, and the Oracle database on the back-end.
 
+# 3. System Design
 
-Class Diagram:
+## 3.1 Class Diagram
 
 ![Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/WhatsApp%20Image%202021-12-28%20at%2022.02.05.jpeg?raw=true)
 
-Sequence Diagrams:
+## 3.2 Sequence Diagrams
 
-### Admin:
+### 3.2.1 Admin
 
 ![Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Admin.jpeg)
 
-### Anonymous:
+### 3.2.2 Anonymous
 
 ![Anonymous](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/main/Anonymous.jpeg)
 
-### Logged_User:
+### 3.2.3 Logged User
 
 ![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Logged.jpeg)
 
 
-Flowcharts:
+## 3.3 Flowcharts
 
-### ShowRestaurants:
+### 3.3.1 ShowRestaurants
 
 ![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/ShowRestaurantsFC.jpeg?raw=true)
 
-### GiveRewiew:
+### 3.3.2 GiveReview
 
 ![GiveRewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GiveRewiewFC.jpeg?raw=true)
 
-### GivePointsToRewiews:
+### 3.3.3 GivePointsToRewiews
 ![Pointing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GivePointFC.jpeg?raw=true)
 
-### AddingToBlackList:
+### 3.3.4 AddingToBlackList
 
 ![GaraListe](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GaraListe.jpeg?raw=true)
 ### SIGNIN
 
 ![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniUye.jpeg?raw=true)
 
-### Database Diagram:
+### 3.3.5 Database Diagram
 
 ![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
