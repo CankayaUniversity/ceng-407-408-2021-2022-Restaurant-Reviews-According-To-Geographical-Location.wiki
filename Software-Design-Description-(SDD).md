@@ -58,7 +58,6 @@ For now, the language used to build this application is Java and on the client s
 
 ![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Logged.jpeg)
 
-
 ## 3.3 Flowcharts
 
 ### 3.3.1 ShowRestaurants
@@ -75,10 +74,11 @@ For now, the language used to build this application is Java and on the client s
 ### 3.3.4 AddingToBlackList
 
 ![GaraListe](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GaraListe.jpeg?raw=true)
-### SIGNIN
+
+### 3.3.5 Sign-in
 
 ![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniUye.jpeg?raw=true)
 
-### 3.3.5 Database Diagram
+### 3.3.6 Database Diagram
 
 ![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
