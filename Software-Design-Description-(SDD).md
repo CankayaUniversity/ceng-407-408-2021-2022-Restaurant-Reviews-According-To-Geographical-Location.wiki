@@ -16,7 +16,7 @@ This software design document provides information about the EATIE  (Restaurant-
 * IEEE: Institute of Electrics and Electronics Engineering
 * UML: Unified Modeling Language
 ## 1.4 References
-
+http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
 
 # 2. Approach
 
