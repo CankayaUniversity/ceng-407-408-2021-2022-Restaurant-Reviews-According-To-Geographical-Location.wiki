@@ -95,7 +95,9 @@ For now, the language used to build this application is Java and on the client s
 
 We got limited Time to Create this project so we will using 3 step to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
 -1st step is creating the general parts of project(Creating UI, Adding new user activating mail system etc..) which should take 1 week,
+
 -2nd step is Adding details step which is Creating under layers of project(Update Reviews DB, Giving votes, calculating average, Banning user etc.) which should again take 1 week,
+
 -3rd step is Completing the hardest part(which is Creating a map, Showing restaurants around user, etc...) and completing the project which should take around 2 weeks.
 
 ### 4.1.2 Performance
@@ -105,6 +107,7 @@ As our project is a mobile project that is going to run in Users phones our proj
 ## 4.1.3 Application Constraints
 
 -User can only use 5000(TBC) Words When giving a review.
+
 -The maximum distance that a map can be drawed is 20KM(TBC)
 
 ## 4.2 Assumption and Dependencies
