@@ -16,8 +16,13 @@ In the Introduction section, information was given about the purpose and design 
 * Class Diagram: A modeling language that is used in the software development process.
 * IEEE: Institute of Electrics and Electronics Engineering
 * UML: Unified Modeling Language
+
 ## 1.4 References
+
 1. http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+2. https://pencil.evolus.vn
+3. https://app.diagrams.net
+4. https://lucid.app/documents#/documents?folder_id=home
 
 # 2. Approach
 
@@ -41,11 +46,11 @@ For now, the language used to build this application is Java and on the client s
 
 # 3. System Design
 
-## 3.1 Class Diagram
+## 3.1 Class Diagram [3]
 
 ![Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/WhatsApp%20Image%202021-12-28%20at%2022.02.05.jpeg?raw=true)
 
-## 3.2 Sequence Diagrams
+## 3.2 Sequence Diagrams[2]
 
 ### 3.2.1 Admin
 
@@ -59,7 +64,7 @@ For now, the language used to build this application is Java and on the client s
 
 ![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Logged.jpeg)
 
-## 3.3 Flowcharts
+## 3.3 Flowcharts[2]
 
 ### 3.3.1 ShowRestaurants
 
@@ -80,6 +85,28 @@ For now, the language used to build this application is Java and on the client s
 
 ![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniUye.jpeg?raw=true)
 
-### 3.3.6 Database Diagram
+### 3.3.6 Database Diagram[4]
 
 ![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
+
+## 4.1 Constraints
+
+### 4.1.1 Time
+
+We got limited Time to Create this project so we will using 3 step to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
+-1st step is creating the general parts of project(Creating UI, Adding new user activating mail system etc..) which should take 1 week,
+-2nd step is Adding details step which is Creating under layers of project(Update Reviews DB, Giving votes, calculating average, Banning user etc.) which should again take 1 week,
+-3rd step is Completing the hardest part(which is Creating a map, Showing restaurants around user, etc...) and completing the project which should take around 2 weeks.
+
+### 4.1.2 Performance
+
+As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's internet, and Android phone's Memory and Their Android version. 
+
+## 4.1.3 Application Constraints
+
+-User can only use 5000(TBC) Words When giving a review.
+-The maximum distance that a map can be drawed is 20KM(TBC)
+
+## 4.2 Assumption and Dependencies
+
+Assumption and Dependencies are written in the SRS file please check from there.
