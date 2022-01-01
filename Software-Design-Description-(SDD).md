@@ -17,7 +17,7 @@ In the Introduction section, information was given about the purpose and design 
 * IEEE: Institute of Electrics and Electronics Engineering
 * UML: Unified Modeling Language
 
-## 1.4 References
+## 1.4 References(Referance no 2-4 is added on 1/1/2022)
 
 1. http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
 2. https://pencil.evolus.vn
@@ -89,7 +89,7 @@ For now, the language used to build this application is Java and on the client s
 
 ![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
 
-## 4.1 Constraints
+## 4.1 Constraints (This part till finish is added on 1/1/2022)
 
 ### 4.1.1 Time
 
