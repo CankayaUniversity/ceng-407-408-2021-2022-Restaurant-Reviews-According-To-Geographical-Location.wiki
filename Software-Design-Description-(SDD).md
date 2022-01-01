@@ -94,6 +94,7 @@ For now, the language used to build this application is Java and on the client s
 ### 4.1.1 Time
 
 We got limited Time to Create this project so we will using 3 step to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
+
 -1st step is creating the general parts of project(Creating UI, Adding new user activating mail system etc..) which should take 1 week,
 
 -2nd step is Adding details step which is Creating under layers of project(Update Reviews DB, Giving votes, calculating average, Banning user etc.) which should again take 1 week,
