@@ -11,7 +11,7 @@ In the Introduction section, information was given about the purpose and design 
 * DFD: Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
 * User: Any user character that is yet to register to the system.
 * Admin: The user character that supervised the system and a registered administration user.
-* Anonymous:
+* Anonymous: A user who can use the system in a limited way without being a member of the system.
 * Database: The database where the registered users of the system are stored with their personal information.
 * Class Diagram: A modeling language that is used in the software development process.
 * IEEE: Institute of Electrics and Electronics Engineering
