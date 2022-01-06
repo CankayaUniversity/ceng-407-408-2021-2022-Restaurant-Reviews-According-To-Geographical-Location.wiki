@@ -89,6 +89,40 @@ For now, the language used to build this application is Java and on the client s
 
 ![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
 
+## 3.4 UI'S (İf permission is not given delete)[2]
+
+### 3.4.1 User Log_In
+
+![gir](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Giris.jpeg?raw=true)
+
+### 3.4.2 New User
+
+![New](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniK.jpeg)
+
+### 3.4.3 Show Restaurants in app
+
+![Goster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Mekanlar.jpeg)
+
+### 3.4.4 Show Reviews of Restaurant(For Logged User)
+
+![Uye](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/yorumlar.jpeg)
+
+### 3.4.5 Show Reviews of Restaurant(For Anonymous User) 
+
+![Anonim](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/anonimlerdeyorum.jpeg)
+
+### 3.4.6 New Review
+
+![NewUye](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YenYorum.jpeg)
+
+### 3.4.7 Show Restaurants in Map
+
+![Gosterbea](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/göster.jpeg)
+
+### 3.4.8 Create Map
+
+![Cızbea](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/yol.jpeg)
+
 ## 4.1 Constraints (This part till finish is added on 1/1/2022)
 
 ### 4.1.1 Time
