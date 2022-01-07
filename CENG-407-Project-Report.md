@@ -764,13 +764,6 @@ In the Introduction section, information was given about the purpose and design 
 * IEEE: Institute of Electrics and Electronics Engineering
 * UML: Unified Modeling Language
 
-## 4.1.4. References(Reference no 2-4 is added on 1/1/2022)
-
-1. http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
-2. https://pencil.evolus.vn
-3. https://app.diagrams.net
-4. https://lucid.app/documents#/documents?folder_id=home
-
 # 4.2. Approach
 
 The heart of the whole system is the database. Currently the system is only considered for term project. For large restaurants, performance considerations should be taken into account in terms of Hardware/Software capacity, page load time etc. In addition, vulnerabilities should be evaluated for large-scale systems. In the future this may also be available as a Mobile app and integrated in App stores.
@@ -793,11 +786,11 @@ For now, the language used to build this application is Java and on the client s
 
 # 4.3. System Design
 
-## 4.3.1. Class Diagram [3]
+## 4.3.1. Class Diagram [24]
 
 ![Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/WhatsApp%20Image%202021-12-28%20at%2022.02.05.jpeg?raw=true)
 
-## 4.3.2. Sequence Diagrams[2]
+## 4.3.2. Sequence Diagrams[23]
 
 ### 4.3.2.1. Admin
 
@@ -811,7 +804,7 @@ For now, the language used to build this application is Java and on the client s
 
 ![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Logged.jpeg)
 
-## 4.3.3. Flowcharts[2]
+## 4.3.3. Flowcharts[23]
 
 ### 4.3.3.1. ShowRestaurants
 
@@ -832,11 +825,11 @@ For now, the language used to build this application is Java and on the client s
 
 ![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniUye.jpeg?raw=true)
 
-### 4.3.3.6. Database Diagram[4]
+### 4.3.3.6. Database Diagram[25]
 
 ![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
 
-## 4.3.4. UI'S (If permission is not given delete)[2]
+## 4.3.4. UI'S (If permission is not given delete)[23]
 
 ### 4.3.4.1. User Log_In
 
@@ -870,11 +863,11 @@ For now, the language used to build this application is Java and on the client s
 
 ![Cızbea](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/yol.jpeg)
 
-# 4.4. Constraints (This part till finish is added on 1/1/2022)
+# 4.4. Constraints
 
 ## 4.4.1 Time
 
-We got limited Time to Create this project so we will using 3 step to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
+We got limited time to create this project so we will using 3 step to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
 
 -1st step is creating the general parts of project(Creating UI, Adding new user activating mail system etc..) which should take 1 week,
 
@@ -884,7 +877,7 @@ We got limited Time to Create this project so we will using 3 step to finish met
 
 ## 4.4.2. Performance
 
-As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's internet, and Android phone's Memory and Their Android version. 
+As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's Internet, and Android phone's memory and their Android version. 
 
 ## 4.4.3. Application Constraints
 
