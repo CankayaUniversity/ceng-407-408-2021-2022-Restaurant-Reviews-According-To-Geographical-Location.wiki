@@ -951,3 +951,6 @@ Whether users will be allowed to withdraw their points is a topic that discussed
 There are ways to add a restaurant to the system and we discuss solutions on how it can be done. The system have a Administrator role which has the ability to add/modify restaurant details. Additionally, the system can allow registered users to "Add a Restaurant" but this addition is simply stored as "suggestions" which are evaluated by the administrator before they actually appear formally in the system.
 
 # 6. Conclusion
+
+# 7. References
+
