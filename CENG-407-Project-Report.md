@@ -939,3 +939,15 @@ As our project is a mobile project that is going to run in Users phones our proj
 ## 4.4.4. Assumption and Dependencies
 
 Assumption and Dependencies are written in the SRS file please check from there.
+
+# 5. Discussion
+
+Information about the functioning of the system was shared in the SRS and SDD sections. In the discussion section, we talk about some potential problems that may occur in the system and their solutions (if any). Alternative improvements to the System Components (login, add restaurant, rating etc.) will be discussed in this section.
+
+Multiple users sharing an account and rating simultaneously. We're not entirely sure where the problem might be, as we won't allow duplicate ratings (same user rated the same rating at the same restaurant). However, by comparing the browser-string/user-agent/geolocation information of the submission and the corresponding timestamp, we can use an algorithm to detect these cases and determine if there is a case where the same user account is rated from two different locations, or the browsers are within a very short time of each other.
+
+Whether users will be allowed to withdraw their points is a topic that discussed in project. After the changes, it is aimed that the user will have the authority to withdraw or update their score.
+
+There are ways to add a restaurant to the system and we discuss solutions on how it can be done. The system have a Administrator role which has the ability to add/modify restaurant details. Additionally, the system can allow registered users to "Add a Restaurant" but this addition is simply stored as "suggestions" which are evaluated by the administrator before they actually appear formally in the system.
+
+# 6. Conclusion
