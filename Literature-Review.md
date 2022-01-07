@@ -25,11 +25,11 @@ In the article named A Mobile Location-based Information Recommendation System B
 Yemeksepeti is actually a food ordering app but in Yemeksepeti you could also look at comments made for any restaurant, but in Yemeksepeti you can’t add images to food you ordered or you can't vote any comment done for any restaurant, unlike in Yemeksepeti in our project we could upvote, downvote other reviews add images of food and you could even have road map to the destination [9].
 
 # 4. Background
-## 4.1 Location-Based Services (LBS)
+## 4.1. Location-Based Services (LBS)
 LBS is the term that describes the technology used to locate the device. LBS is basically finding users Location by taking signal from users telephone catching that signal from satellites and resending that location in mathematical location to user. After finding the user's location, use that location to give services. LBS are composed of two parts; first part is Location Manager second part is Location Providers [12,13] .
-## 4.2 Location Manager (API Maps)
+## 4.2. Location Manager (API Maps)
 Location Manager is something like a middleman. It takes data from Location Providers and helps the user to process that data like getting mathematical values turning them into maps or changing maps or changing the view of the user like satellite views etc. This package is located at com.google.android.maps.
-## 4.3 Location Providers (API Locations)
+## 4.3. Location Providers (API Locations)
 By detecting displacement, users can determine their location, track movement, and determine proximity to a particular location. Currently, it is built from new information and communication technologies (New Information and Communication Technologies / NICTS), mobile telecommunications systems and handheld devices, data from the Internet and Geographic Information Systems (GIS) using spatial databases. Location Based Services has five key components, including:
 
 * Mobile Devices: A tool used by the user to request the required information. Information can be provided in the form of sound, images, and text.
@@ -42,7 +42,7 @@ By detecting displacement, users can determine their location, track movement, a
 
 * Data and Content Provider: As Service providers are not responsible for saving all the required data. Data and content providers are needed to request data.
 
-## 4.4 Captcha 
+## 4.4. Captcha 
 
 Captcha is an test that stops automated sign in process.Captcha is a test that Gives an text in what is wanted is written and different photos and ask user to choose which photos are related to text.For average human it takes 10 sec[14] to solve a captcha as it is easy for a human brain to read a text and create a image that corresponds to that text but for a computer it firstly have to know what the text means than check for images that corresponds to that and find images closer to the image the computer finds so it is harder for computer than human.[15]
 
