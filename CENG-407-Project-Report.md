@@ -774,7 +774,7 @@ This mobile application is going to be available on Google Play Store so anyone 
 ### **3.3.6.5. Security**
 For security, we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 
-# **3.3.4. Reference**
+# **3.4. Reference**
 
 1. What Is a Use Case & How To Write One | Wrike. Accessed on: https://www.wrike.com/blog/what-is-a-use-case/.
 
