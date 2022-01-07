@@ -924,7 +924,7 @@ There are ways to add a restaurant to the system and we discuss solutions on how
 19. Akıllı telefon harcamaları yüzde 50 arttı - Son Dakika Haberleri. Accessed on: https://www.trthaber.com/haber/ekonomi/akilli-telefon-harcamalari-son-bir-yilda-yuzde-50-artti-571161.html.
 20. Google Maps Platform: Maps API nedir? | Başarsoft. Accessed on: https://www.basarsoft.com.tr/google-maps-platform-api-nedir/.
 21. API Nedir? Ne İşe Yarar? | ceaksan | Web Analisti & Veri Bilimi Meraklısı. Accessed on: https://ceaksan.com/tr/api-nedir.
-22. http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
-23. https://pencil.evolus.vn
-24. https://app.diagrams.net
-25. https://lucid.app/documents#/documents?folder_id=home
+22. IEEE Std 1016-2009 (Revision of IEEE Std 1016-1998), IEEE Standard for Information Technology--Systems Design--Software Design Descriptions. Accessed on: http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf.
+23. Home - Pencil Project. Accessed on: https://pencil.evolus.vn.
+24. Flowchart Maker & Online Diagram Software. Accessed on: https://app.diagrams.net.
+25. Lucid visual collaboration suite: Log in. Accessed on: https://lucid.app/documents#/documents?folder_id=home.
