@@ -908,8 +908,8 @@ There are ways to add a restaurant to the system and we discuss solutions on how
 3. Juan C. Correa, Phillip Broker, Gopal Sakarkar. Urban Mobility and Food Ordering Services: A Web Mining Perspective. Accessed on https://www.researchgate.net/publication/319493783_Urban_Mobility_and_Food_Ordering_Services_A_web_mining_perspective .
 4. William R. King, Jun He. A meta-analysis of the technology acceptance model. Accessed on https://www.researchgate.net/publication/222297603_A_meta-analysis_of_the_Technology_Acceptance_Model#read .
 5. Shantashree Das, Debomalya Ghose. Influence Of Online Food Delivery Apps On The Operations Of The Restaurant Business. Accessed on http://www.ijstr.org/final-print/dec2019/Influence-Of-Online-Food-Delivery-Apps-On-The-Operations-Of-The-Restaurant-Business-.pdf
-6. https://ourworldindata.org/internet#:~:text=Globally%20the%20number%20of%20internet,online%20for%20the%20first%20time.
-7. https://www.oberlo.com/blog/internet-statistics
+6. Internet - Our World in Data. Accessed on: https://ourworldindata.org/internet#:~:text=Globally%20the%20number%20of%20internet,online%20for%20the%20first%20time.
+7. 10 Internet Statistics Every Marketer Should Know in 2021 [Infographic]. Accessed on: https://www.oberlo.com/blog/internet-statistics
 8. https://www.science.org/doi/ 10.1126/science.aap9559
 9. https://tr.wikipedia.org/wiki/Yemeksepeti
 10. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.590.1029&rep=rep1&type=pdf
