@@ -1,8 +1,8 @@
-Abstract
+# Abstract
 
 Most of us have thought about where to go while eating, but we may not be able to decide exactly what we want to choose. Especially if we are going to eat from a place we have not been to before and we have no idea whether this place is good or bad, it can become an inextricable task. We decided to make an application in order to prevent this situation. Today, people spend an average of 248 minutes a day looking at their mobile devices and they aim to reach the information they want to learn quickly and easily. After knowing this information we decided to make a mobile application. This project sorts the restaurants around the users according to their scores and distance from the user, and shows other comments made to the chosen restaurant by the other users. At the same time, it uses a captcha-style for Sign in to prevent bots from commenting.
 
-ÖZET
+# ÖZET
 
 Çoğumuz yemek yerken nereye gideceğimizi düşündük ama tam olarak ne seçmek istediğimize karar veremeyebiliriz. Özellikle daha önce gitmediğimiz bir yerden yemek yiyeceksek ve bu yerin iyi mi kötü mü olduğu hakkında hiçbir fikrimiz yoksa bu içinden çıkılmaz bir iş haline gelebilir. Bu durumun önüne geçmek için bir uygulama yapmaya karar verdik. Günümüzde insanlar günde ortalama 248 dakikalarını mobil cihazlarına bakarak geçirmekte ve öğrenmek istedikleri bilgiye hızlı ve kolay bir şekilde ulaşmayı hedeflemektedir. Bu bilgileri öğrendikten sonra bir mobil uygulama yapmaya karar verdik. Bu proje, restoranları kullanıcıların puanlarına ve kullanıcıya olan uzaklıklarına göre sıralar ve seçilen restorana diğer kullanıcılar tarafından yapılan diğer yorumları gösterir. Aynı zamanda, botların yorum yapmasını önlemek için Oturum aç için bir captcha stili kullanır.
 
