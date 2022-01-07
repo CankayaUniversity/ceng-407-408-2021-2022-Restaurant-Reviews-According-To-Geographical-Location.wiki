@@ -545,7 +545,7 @@ Typical Flow Description:
 	4) If there is no difference Then Let the review be there.
 
 
-## **3.2.12. GPS Services**
+### **3.2.12. GPS Services**
 
 Use case name: GPS services
 
