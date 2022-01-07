@@ -56,15 +56,15 @@ The results that can be obtained from the application of a geographic informatio
 
 * The generated Google Maps road data is more complete to support a more diverse route selection.
 
-There are a lot of Review systems and GPS systems but there are not many applications that combine those two systems to create a new one. In our system we hope to create an application that would help users to find new places to go when they are hungry, help them locate hidden nice restaurants in hard to find places. Users don’t even need to go to that location to know if that place is good or bad as other reviewers would score that place already. User’s could also get achievements for scoring a restaurant that doesn’t have any reviews or scores. In conclusion we hope to create a Restaurant reviewing application that would help users to find new locations to eat food and enjoy.
+There are a lot of Review systems and GPS systems but there are not many applications that combine those two systems to create a new one. In our system we hope to create an application that would help users to find new places to go when they are hungry, help them locate hidden nice restaurants in hard to find places. Users don’t even need to go to that location to know if that place is good or bad as other reviewers would score that place already. User’s could also get achievements for scoring a restaurant that doesn’t have any reviews or scores. In conclusion, we hope to create a Restaurant reviewing application that would help users to find new locations to eat food and enjoy.
 
 # 3. Software Requirements Specification
 # **3.1. Introduction**
-"Restaurant Review App according to Geographic Location" is a project that helps users find restaurants based on their needs. The main goal of the project is to provide users with an easy-to-use application that helps them find restaurants according to their taste and convenience. Users can also give feedback about restaurants by rating and writing reviews. The Google Maps API shows the restaurants in the current range. The application also makes it easy for the user to send invitations to friends/colleagues for events.
+“Restaurant Review App according to Geographic Location” is a project that helps users find restaurants based on their needs. The main goal of the project is to provide users with an easy-to-use application that helps them find restaurants according to their taste and convenience. Users can also give feedback about restaurants by rating and writing reviews. The Google Maps API shows the restaurants in the current range. The application also makes it easy for the user to send invitations to friends/colleagues for events.
 ## **3.1.1. Purpose**
 The purpose of this document is to give a detailed description of the requirements for the “Restaurant Review App according to Geographic Location” project. It will indicate the purpose and complete statement for the development of the system. It will also explain system constraints, interface and interactions with other external applications. Through this app, users can share their experience of visiting restaurants and provide reviews of foods reach the restaurants they want to go to. Basically, this app will help build a social community for food lovers.
 ## **3.1.2. Scope of Project**
-"Restaurant Review App according to Geographic Location" is a GPS-based mobile application that helps users find the closest restaurants based on the user's current location and other features such as top rated restaurants, restaurant type, and more.
+“Restaurant Review App according to Geographic Location” is a GPS-based mobile application that helps users find the closest restaurants based on the user's current location and other features such as top rated restaurants, restaurant type, and more.
 Restaurant owners can provide restaurant information using this application. This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. For example, the manager can verify reviews posted in the restaurant's comments section.
 This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. The administrator can, for example, update restaurants and manage user information.
 Also, the software needs both an Internet and GPS connection to receive and display results.  
@@ -74,7 +74,7 @@ Thanks to this navigator, users can easily find the closest and most perfect pla
 
 
 ## **3.1.3. Glossary (Definitions, Abbreviations, Acronyms)**
-Android Studio: A mobile coding environment for creating an mobile application for Google Play.
+Android Studio: A mobile coding environment for creating a mobile application for Google Play.
 
 Real Time Maps App (Application): Mobile application software which prepared to work on mobile devices.
 
@@ -98,7 +98,7 @@ IEEE: Institute of Electrical and Electronics Engineers
 
 ## **3.1.4. Overview of Document**
 This SRS document is generated by using the IEEE STD 830-1998. Also, the rest of the document contains five important parts which are Introduction, Overall Description, Specific Requirements and References.
-Introduction part describes an overview of the whole SRS. Overall description part contains general information that is not too specific and is provided as a background for the following sections. Specific Requirements contains more detail and presents the requirements with many different diagrams that illustrate the functional requirements of the project.
+Introduction part describes an overview of the whole SRS. Overall description part contains general information that is not too specific and is provided as a background for the following sections. Specific Requirements contains more detail and presents the requirements with many diagrams that illustrate the functional requirements of the project.
 # **3.2. Overall Description**
 ## **3.2.1. Product Perspective**
 This section will give an overview of the whole system. The system will be explained in its context to show how the system interacts with other systems and introduce the basic functionality of it. It will also describe what type of stakeholders that will use the system and what functionality is available for each type. At last, the constraints and assumptions for the system will be presented.
@@ -110,7 +110,7 @@ Getting desired position: After receiving a position name from the user, get the
 Creating a Map: After getting position and desired position create a 2D map using road map creator(Open for change) to wanted position using the most ideal way.
 Sending a mail: If a user gets banned or one or more of the user's reviews are getting deleted send a notification to the user(also used for signing up).
 Update Restaurants/Reviews: As we don't want our information of restaurants or reviews to be old we constantly update our reviews or restaurant information.
-CheckImage:(Optional): Check if the image entered is a food or food related or other image, if not food ignore image, else receive image.
+CheckImage(Optional): Check if the image entered is a food or food related or other image, if not food ignore image, else receive image.
 Authentication Services: Making sure user is not bot and User has entered from legal ways.
 ## **3.2.3. User Characteristics**
 In particular, the users who use this project are the people who have difficulty in deciding what to eat and where to go, and they need options for this. Users should have this information for functions such as search, GPS information and filtering. They should also be aware of the use of mobile phones.
@@ -122,7 +122,7 @@ The mobile application is constrained by the system interface to the GPS navigat
 
 -User should have bare minimum knowledge regarding smart phone usage.
 
--Mail services is expected to working.
+-Mail services is expected to work.
 
 -Google services should be running.
 
@@ -320,7 +320,7 @@ Use Case Diagram:
 
 ![Anonymous Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/anonimuc5.PNG?raw=true)
 
-Use case name: Anonymous login
+Use case name: Anonymous Login
 
 Use case number: UC-05
 
@@ -330,7 +330,7 @@ Actors: Anonymous User, System
 
 Overview:
 
-When user’s do not want to waste their time to logging in and just search restaurants around them or look for particular restaurant’s reviews. Calls login setter for system,sets value of user to anonymous.
+When users do not want to waste their time to logging in and just search restaurants around them or look for particular restaurant’s reviews. Calls login setter for system, sets value of user to anonymous.
 
 References: [16], [17], [18]
 
@@ -347,7 +347,7 @@ Typical Flow Description:
 	1. User pressed around the button but not to the button.
 	Successful Scenario:
 	1) Presses the anonymous login.
-	2) System sets user’s login type as Anonymous .
+	2) System sets user’s login type as Anonymous.
 	3) Sets acceptable operations.	
 
 ### **3.3.2.6. Adding to the blacklist**
@@ -366,7 +366,7 @@ Actors: Users, Admin, System, Mail System
 
 Overview:
 
-When a particular User constantly writes wrong reviews that deletes or add’s inappropriate images below food images they are added to blacklist so they can’t reenter this app. 
+When a particular User constantly writes wrong reviews that deletes or adds inappropriate images below food images they are added to blacklist, so they can’t re-enter this app. 
 
 References: [16], [17], [18]
 
@@ -377,10 +377,10 @@ Typical Flow Description:
 	Pre-Conditions:
 	1. Student DB should be accessible.
 	2. Admin must select to add blacklist.
-	3. There should be an user with given id.
+	3. There should be a user with given id.
 	Post-Conditions:
-	1. A mail is sended to the user that says she/he is banned.
-	2. Users data is added to BlackList Db.
+	1. A mail is sent to the user that says she/he is banned.
+	2. Users data is added to Blacklist Db.
 	3. User’s id is deleted from User database.
 	4. User’s reviews is not changed.		
 	Exceptional Situation:
@@ -411,7 +411,7 @@ Usage Case Number: UC-07
 
 Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors: Anonymous,User
+Actors: Anonymous, User
 
 Overview: This use case allows users and Admin to filter by distance and meal options when choosing a restaurant.
 
