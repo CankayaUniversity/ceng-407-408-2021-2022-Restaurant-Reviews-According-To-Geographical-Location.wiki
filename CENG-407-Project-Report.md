@@ -88,7 +88,7 @@ There are a lot of Review systems and GPS systems but there are not many applica
 
 15. https://en.wikipedia.org/wiki/CAPTCHA
 
-#3. Software Requirements Specification
+# 3. Software Requirements Specification
 # **3.1. Introduction**
 "Restaurant Review App according to Geographic Location" is a project that helps users find restaurants based on their needs. The main goal of the project is to provide users with an easy-to-use application that helps them find restaurants according to their taste and convenience. Users can also give feedback about restaurants by rating and writing reviews. The Google Maps API shows the restaurants in the current range. The application also makes it easy for the user to send invitations to friends/colleagues for events.
 ## **3.1.1. Purpose**
@@ -788,7 +788,7 @@ For security, we are going to put user data in separate database. Also we could 
 
 6. API Nedir? Ne İşe Yarar? | ceaksan | Web Analisti & Veri Bilimi Meraklısı. Accessed on: https://ceaksan.com/tr/api-nedir.
 
-4.Software Design Description
+# 4. Software Design Description
 # 4.1. Introduction
 Software Design Description, is a document to detail implementation and design of the project in question and detailing it with visuals.
 ## 4.1.1. Purpose
