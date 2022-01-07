@@ -468,7 +468,7 @@ Typical Flow Description:
 	-
 	Successful Scenario:
 	1) User clicks show.
-	2) User’s current coordinate is sended to System.
+	2) User’s current coordinate is sent to System.
 	3) Restaurant N meters close to the user is selected.
 	4) Restaurant details are added.
 	5) Restaurant points are added.
@@ -503,7 +503,7 @@ Typical Flow Description:
 	Pre-Conditions:
 	1. There should be restaurant details in the database.
 	2. User should have internet connection.
-	3. UC1,UCBa,UCBe should be accessible.
+	3. UC1, UCBa, UCBe should be accessible.
 	Post-Conditions:
 	1. If UC-11 or UC-12 is called, the Restaurant reviews page is refreshed.
 	2. If UC-10 is called check if any of the review is deleted refresh the page.
@@ -543,7 +543,7 @@ Typical Flow Description:
 	- User should be logged in.
 	- User should have Internet connection.
 	- User should give access to GPS services.
-	- User’s should opened the application in Restaurant location.
+	- User’s should open the application in Restaurant location.
 	Post-Conditions:
 	- Check location service.
 	If was in location
@@ -557,7 +557,7 @@ Typical Flow Description:
 	Successful Scenario:
 	1) User clicks give review.
 	2) System checks if User had been in location for past 2 hours.
-	İf was in location:
+	If was in location:
 	3a) Get user review message.
 	4a) Send Review to Restaurant DB.
 	5a) Call refresh use case.
@@ -596,7 +596,7 @@ Typical Flow Description:
 	2. User should have internet connection.
 	Post-Conditions:
 	1. Review's points should be changed.
-	2. if negative is higher review should be deleted.
+	2. If negative is higher review should be deleted.
 	Exceptional Situations:
 	1. At the same time 2 reviews is given.
 	Successful Scenario:
@@ -632,14 +632,14 @@ Typical Flow Description:
 	3. Users should accept GPS services.
 	4. Google Maps should be accessible.
 	Post-Conditions:
-	1.User exits the application.
-	2.User reaches the destination, UC6 is called.
+	1. User exits the application.
+	2. User reaches the destination, UC6 is called.
 	Exceptional Situations:
 	-
 	Successful Scenario:
 	1) User clicks Scan.
 	2) UC 4 is called in which user asked to select which restaurant does user would like to go.
-	3) After an Restaurant is selected and accept is selected UC 3 is called which draws a map and reads users coordinates.
+	3) After a restaurant is selected and accept is selected UC 3 is called which draws a map and reads users coordinates.
 	4a) If User has reached their destination User will be asked to review that restaurant.
 	4b) If User closes the app before the user reaches their destination nothing would happen.
 	5a) UC6 is called.
@@ -660,7 +660,7 @@ Actors: Users, System, Google Maps
 
 Overview:
 
-When user would like to choose a restaurant around him/her, he/she opens the map every restaurant around the user with different colours according to average points that restaurant has, would have a button that would send user to that location.
+When user would like to choose a restaurant around him/her, he/she opens the map every restaurant around the user with different colors according to average points that restaurant has, would have a button that would send user to that location.
 
 References: [16], [17], [18]
 
@@ -680,7 +680,7 @@ Typical Flow Description:
 	1. Restaurant is closed.
 	Successful Scenario:
 	1) User selects scan.
-	2) Other restaurants around user would shown according to coordinates in coordinate select.
+	2) Other restaurants around user would have shown according to coordinates in coordinate select.
 	3) System checks their points according to their point average give them a color tag.
 	4) According to their color tag show restaurant in different colors.
 	5) Map is done user would choose.
@@ -698,7 +698,7 @@ Use case number: UC-14
 
 Authors: Beste Şankaynağı, Baran Yiğit, Coşkun Oruç
 
-Actors: User, GoogleMaps, System
+Actors: User, Google Maps, System
 
 Overview:
 
@@ -718,31 +718,31 @@ Typical Flow Description:
 	1. Google Maps will open.
 	2. A map is drawn according to location.
 	Exceptional Situations:
-	1.Restaurant is Closed.
+	1. Restaurant is Closed.
 	Successful Scenario:
 	1) Users clicks take me there.
 	2) User’s location is packaged with restaurant location.
 	3) Package is sent to Google Maps.
-	4) Created a shortest route to the restaurant.
+	4) Created the shortest route to the restaurant.
 	5) A map is drawn as an app.
 
 ## **3.3.3. Performance Requirements**
 For the best performance user’s should have updated Android services in their phone and Network connection to have stable and up to date info regarding restaurants. 
-## **3.3.4. Security Requiments**
-For security, we are holding our user's data in web database so there won't be any data of any user in another user's mobile device. Also we are going to add encryption to our database when uploading data so even when someone manage to get user's data in their hands they could not read or change that data as they want.
+## **3.3.4. Security Requirements**
+For security, we are holding our user's data in web database so there won't be any data of any user in another user's mobile device. Also, we are going to add encryption to our database when uploading data so even when someone manages to get user's data in their hands they could not read or change that data as they want.
 ## **3.3.5. Design Constraint**
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
 ## **3.3.6. Software System Attributes**
 ### **3.3.6.1. Portability**	
 We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones [19]. After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
 ### **3.3.6.2. Usability**	
-This application is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
+This application is created for those who are not so close with mobile phones so this app will be pretty easy to use and user-friendly.
 ### **3.3.6.3. Reliability**
-First of all we are making sure no bot’s are entered to this application. Also we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort. We are also going to use store user data in separate database which only admin can reach that database.
+First of all we are making sure no bots are entered to this application. Also, we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort. We are also going to use store user data in separate database which only admin can reach that database.
 ### **3.3.6.4. Availability**	
 This mobile application is going to be available on Google Play Store so anyone who has Google Play in their phone, and has network connection can use this application.
 ### **3.3.6.5. Security**
-For security, we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
+For security, we are going to put user data in separate database. Also, we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 
 # 4. Software Design Description
 # 4.1. Introduction
@@ -766,7 +766,7 @@ In the Introduction section, information was given about the purpose and design 
 
 # 4.2. Approach
 
-The heart of the whole system is the database. Currently the system is only considered for term project. For large restaurants, performance considerations should be taken into account in terms of Hardware/Software capacity, page load time etc. In addition, vulnerabilities should be evaluated for large-scale systems. In the future this may also be available as a Mobile app and integrated in App stores.
+The heart of the whole system is the database. Currently, the system is only considered for term project. For large restaurants, performance considerations should be taken into account in terms of Hardware/Software capacity, page load time etc. In addition, vulnerabilities should be evaluated for large-scale systems. In the future this may also be available as a Mobile app and integrated in App stores.
 
 There is a module that provides functionality for the Administrator only. It will not be available to any other users. Using a graphical interface, it will allow an Administrator to manage the menu that is displayed to users. Also, Administrator can add & delete restaurants and update restaurant information.
 
@@ -800,7 +800,7 @@ For now, the language used to build this application is Java and on the client s
 
 ![Anonymous](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/main/Anonymous.jpeg)
 
-### 4.3.2.3. Logged_User
+### 4.3.2.3. Logged User
 
 ![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Logged.jpeg)
 
@@ -831,7 +831,7 @@ For now, the language used to build this application is Java and on the client s
 
 ## 4.3.4. UI'S (If permission is not given delete)[23]
 
-### 4.3.4.1. User Log_In
+### 4.3.4.1. User Log-in
 
 ![gir](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Giris.jpeg?raw=true)
 
@@ -867,13 +867,13 @@ For now, the language used to build this application is Java and on the client s
 
 ## 4.4.1 Time
 
-We got limited time to create this project so we will using 3 step to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
+We got limited time to create this project, so we will use 3 steps to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
 
 -1st step is creating the general parts of project(Creating UI, Adding new user activating mail system etc..) which should take 1 week,
 
 -2nd step is Adding details step which is Creating under layers of project(Update Reviews DB, Giving votes, calculating average, Banning user etc.) which should again take 1 week,
 
--3rd step is Completing the hardest part(which is Creating a map, Showing restaurants around user, etc...) and completing the project which should take around 2 weeks.
+-3rd step is Completing the hardest part(which is Creating a map, Showing restaurants around user, etc.) and completing the project which should take around 2 weeks.
 
 ## 4.4.2. Performance
 
@@ -881,13 +881,13 @@ As our project is a mobile project that is going to run in Users phones our proj
 
 ## 4.4.3. Application Constraints
 
--User can only use aproximately 5000 words when giving a review. Real value of word to be confirmed later.
+-User can only use approximately 5000 words when giving a review. Real value of word to be confirmed later.
 
--The maximum distance that a map can be drawed is approximately 20 kilometer. Real value of distance to be confirmed later.
+-The maximum distance that a map can be drawed is approximately 20 kilometers. Real value of distance to be confirmed later.
 
 ## 4.4.4. Assumption and Dependencies
 
-Assumption and Dependencies are written in the Software Specification Requierements.
+Assumption and Dependencies are written in the Software Specification Requirements.
 
 # 5. Discussion
 
@@ -897,7 +897,7 @@ Multiple users sharing an account and rating simultaneously. We're not entirely 
 
 Whether users will be allowed to withdraw their points is a topic that discussed in project. After the changes, it is aimed that the user will have the authority to withdraw or update their score.
 
-There are ways to add a restaurant to the system and we discuss solutions on how it can be done. The system have a Administrator role which has the ability to add/modify restaurant details. Additionally, the system can allow registered users to "Add a Restaurant" but this addition is simply stored as "suggestions" which are evaluated by the administrator before they actually appear formally in the system.
+There are ways to add a restaurant to the system and we discuss solutions on how it can be done. The system has an Administrator role which has the ability to add/modify restaurant details. Additionally, the system can allow registered users to "Add a Restaurant" but this addition is simply stored as "suggestions" which are evaluated by the administrator before they actually appear formally in the system.
 
 # 6. Conclusion
 
