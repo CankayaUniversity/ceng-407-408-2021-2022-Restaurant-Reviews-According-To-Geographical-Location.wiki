@@ -106,12 +106,19 @@ This section will give an overview of the whole system. The system will be expla
 This system will consist of two parts: one mobile application and one web server. The mobile application will be used to find restaurants and view information about them while the web server will be used for managing the information about the restaurants and the system as a whole.  The mobile application will need to communicate to a GPS application within the mobile phone, which in turn communicates with a physical GPS device to find the location of the user. The GPS will provide the mobile application with locations of both the user and the restaurants and the distance between them, but it will also provide maps and the functionality to display the application’s data on the map. The functionality provided by the GPS will be embedded into the application in order for the user to be able to use the functions in the application in a seamlessly manner. Since this is a data-centric product it will need somewhere to store the data. For that, a database will be used. Both the mobile application and web server will communicate with the database, however in slightly different ways. The mobile application will only use the database to get data while the web server will also add and modify data. All of the database communication will go over the Internet.
 ## **3.2.2. Product Functions**
 Getting user position: After receiving permission from the user we receive their coordinates from their mobile phone.
+
 Getting desired position: After receiving a position name from the user, get the desired location’s mathematical coordinates from the database and send that to the receiver.
+
 Creating a Map: After getting position and desired position create a 2D map using road map creator(Open for change) to wanted position using the most ideal way.
+
 Sending a mail: If a user gets banned or one or more of the user's reviews are getting deleted send a notification to the user(also used for signing up).
+
 Update Restaurants/Reviews: As we don't want our information of restaurants or reviews to be old we constantly update our reviews or restaurant information.
+
 CheckImage(Optional): Check if the image entered is a food or food related or other image, if not food ignore image, else receive image.
+
 Authentication Services: Making sure user is not bot and User has entered from legal ways.
+
 ## **3.2.3. User Characteristics**
 In particular, the users who use this project are the people who have difficulty in deciding what to eat and where to go, and they need options for this. Users should have this information for functions such as search, GPS information and filtering. They should also be aware of the use of mobile phones.
 ## **3.2.4. Constraints**
