@@ -123,9 +123,9 @@ For now, the language used to build this application is Java and on the client s
 
 ![Cızbea](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/yol.jpeg)
 
-## 4.1. Constraints (This part till finish is added on 1/1/2022)
+# 4. Constraints (This part till finish is added on 1/1/2022)
 
-### 4.1.1. Time
+## 4.1 Time
 
 We got limited Time to Create this project so we will using 3 step to finish method(Which is just created by me that is dividing project to 3 major parts going step by step to completing them if it takes longer than it should have go past that step.);
 
@@ -135,16 +135,16 @@ We got limited Time to Create this project so we will using 3 step to finish met
 
 -3rd step is Completing the hardest part(which is Creating a map, Showing restaurants around user, etc...) and completing the project which should take around 2 weeks.
 
-### 4.1.2. Performance
+## 4.2. Performance
 
 As our project is a mobile project that is going to run in Users phones our project's performance will be dependent on User's internet, and Android phone's Memory and Their Android version. 
 
-## 4.1.3. Application Constraints
+## 4.3. Application Constraints
 
--User can only use 5000(TBC) Words When giving a review.
+-User can only use aproximately 5000 words when giving a review. Real value of word to be confirmed later.
 
--The maximum distance that a map can be drawed is 20KM(TBC)
+-The maximum distance that a map can be drawed is approximately 20 kilometer. Real value of distance to be confirmed later.
 
-## 4.2. Assumption and Dependencies
+## 4.4. Assumption and Dependencies
 
 Assumption and Dependencies are written in the SRS file please check from there.
