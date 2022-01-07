@@ -1,10 +1,13 @@
-# 1. Abstract
+# 1. Introduction
+
+# 2.Literature Review
+# 2.1. Abstract
 Most of us have thought about where to go while eating, but we may not be able to decide exactly what we want to choose. Especially if we are going to eat from a place we have not been to before and we have no idea whether this place is good or bad, it can become an inextricable task. We decided to make an application in order to prevent this situation. Today, people spend an average of 248 minutes a day looking at their mobile devices and they aim to reach the information they want to learn quickly and easily. After knowing this information we decided to make a mobile application. This project sorts the restaurants around the users according to their scores and distance from the user, and shows other comments made to the chosen restaurant by the other users. At the same time, it uses a captcha-style for Sign in to prevent bots from commenting.
 
-# 2. Introduction
+# 2.2. Introduction
 Thanks to this project, users will be able to learn how the restaurant food is, whether they comply with the hygiene rules, without going to certain restaurants, they will be able to post pictures to support what they say, and they will be able to decide whether the comments made by others are useful or useless. The number of active internet users has increased by 1036% in the last 20 years (413 million to 4.66 billion)[6,7] and according to the documents published by Science, false stories and documents are shared faster than the truth [8]. Since we estimate how much a user who uses a commenting site or application can trust this information in an environment where misinformation spreads so quickly and comfortably, we will first ask a commenter to share his/her comment with a picture that supports his/her comment. Since we think that it will not be completely reliable, we will authorize users to evaluate other users' comments (as useful and useless). Comments with a certain amount of useless evaluations higher than useful will be automatically deleted by the system. Likewise, there may be business owners who want to increase their restaurant's score, so they can log in to comment. Required and to login a small captcha approval is required. While thinking about this project, we will add an option to show restaurants on the map, considering that there may be people who have just come to the city (There will be a certain score with the distance to the user and the points given by other users. Restaurants will appear on the map in different colors according to this score (from green to red).) so that the user will be able to read the reviews of the restaurant that is more attractive to him and choose whether he wants to go there.) Likewise, if the user knows what he wants to eat but does not know which restaurant he wants to go to, we can filter certain types of restaurants by searching with certain keywords. We will chart a path.
  
-# 3. Related Works
+# 2.3. Related Works
 
 Mobile apps are the easiest way to order food. It has been observed that there is an exponential growth in online food ordering due to the rapid increase in mobile users. Consumers find it very easy to search websites or apps to select dishes from restaurants they like. Reviews and ratings given by consumers on websites are helpful in making purchasing decisions for new customers. Filters are also added to websites and mobile apps to categorize and customize the order according to the consumer's needs. Everyone is a stakeholder in business. However, the most important stakeholder is the customer. Delivery time is the most important and decisive factor in customer retention. Company employees also know that delaying an order means consumers are more likely to switch to other food ordering and delivery services. Food delivery companies understand the importance of delivery time very well, so they provide live tracking order facility to know the arrival time of their orders. Order tracking is completely dependent on GPS (global positioning system), meaning the delivery agent needs to enable GPS service on mobile or vehicle so that customer and consumer can track the cargo on mobile phone. Relationships are the key to success in the service industry, so companies focus more on building strong relationships with customers. In food delivery services, the company does not take ownership of the food flavor. This responsibility is taken by the restaurant owners. The main concern of the meal delivery service is to provide the food to the door of the consumer and this within the promised time frame (William R. King, Jun He, 2006) [4].
 
@@ -20,12 +23,12 @@ In the article named A Mobile Location-based Information Recommendation System B
 
 Yemeksepeti is actually a food ordering app but in Yemeksepeti you could also look at comments made for any restaurant, but in Yemeksepeti you can’t add images to food you ordered or you can't vote any comment done for any restaurant, unlike in Yemeksepeti in our project we could upvote, downvote other reviews add images of food and you could even have road map to the destination [9].
 
-# 4. Background
-## 4.1. Location-Based Services (LBS)
+# 2.4. Background
+## 2.4.1. Location-Based Services (LBS)
 LBS is the term that describes the technology used to locate the device. LBS is basically finding users Location by taking signal from users telephone catching that signal from satellites and resending that location in mathematical location to user. After finding the user's location, use that location to give services. LBS are composed of two parts; first part is Location Manager second part is Location Providers [12,13] .
-## 4.2. Location Manager (API Maps)
+## 2.4.2. Location Manager (API Maps)
 Location Manager is something like a middleman. It takes data from Location Providers and helps the user to process that data like getting mathematical values turning them into maps or changing maps or changing the view of the user like satellite views etc. This package is located at com.google.android.maps.
-## 4.3. Location Providers (API Locations)
+## 2.4.3. Location Providers (API Locations)
 By detecting displacement, users can determine their location, track movement, and determine proximity to a particular location. Currently, it is built from new information and communication technologies (New Information and Communication Technologies / NICTS), mobile telecommunications systems and handheld devices, data from the Internet and Geographic Information Systems (GIS) using spatial databases. Location Based Services has five key components, including:
 
 * Mobile Devices: A tool used by the user to request the required information. Information can be provided in the form of sound, images, and text.
@@ -38,11 +41,11 @@ By detecting displacement, users can determine their location, track movement, a
 
 * Data and Content Provider: As Service providers are not responsible for saving all the required data. Data and content providers are needed to request data.
 
-## 4.4. Captcha 
+## 2.4.4. Captcha 
 
 Captcha is an test that stops automated sign in process.Captcha is a test that Gives an text in what is wanted is written and different photos and ask user to choose which photos are related to text.For average human it takes 10 sec[14] to solve a captcha as it is easy for a human brain to read a text and create a image that corresponds to that text but for a computer it firstly have to know what the text means than check for images that corresponds to that and find images closer to the image the computer finds so it is harder for computer than human.[15]
 
-# 5. Conclusion
+# 2.5. Conclusion
 The results that can be obtained from the application of a geographic information system to use the location search of a restaurant in the province of Ankara with an Android-based local-based service method are:
  
 * The closest restaurant using a smartphone as this media application. 
@@ -53,7 +56,7 @@ The results that can be obtained from the application of a geographic informatio
 
 There are a lot of Review systems and GPS systems but there are not many applications that combine those two systems to create a new one. In our system we hope to create an application that would help users to find new places to go when they are hungry, help them locate hidden nice restaurants in hard to find places. Users don’t even need to go to that location to know if that place is good or bad as other reviewers would score that place already. User’s could also get achievements for scoring a restaurant that doesn’t have any reviews or scores. In conclusion we hope to create a Restaurant reviewing application that would help users to find new locations to eat food and enjoy.
 
-# 6. References
+# 2.6. References
  
 1. Layona Rita & Budi Yulianto, An Implementation of Location Based Service (LBS) for Community Tracking. Accessed on https://journal.binus.ac.id/index.php/comtech/article/view/3749/3129 .
  
@@ -85,11 +88,12 @@ There are a lot of Review systems and GPS systems but there are not many applica
 
 15. https://en.wikipedia.org/wiki/CAPTCHA
 
-# **1. Introduction**
+#3. Software Requirements Specification
+# **3.1. Introduction**
 "Restaurant Review App according to Geographic Location" is a project that helps users find restaurants based on their needs. The main goal of the project is to provide users with an easy-to-use application that helps them find restaurants according to their taste and convenience. Users can also give feedback about restaurants by rating and writing reviews. The Google Maps API shows the restaurants in the current range. The application also makes it easy for the user to send invitations to friends/colleagues for events.
-## **1.1. Purpose**
+## **3.1.1. Purpose**
 The purpose of this document is to give a detailed description of the requirements for the “Restaurant Review App according to Geographic Location” project. It will indicate the purpose and complete statement for the development of the system. It will also explain system constraints, interface and interactions with other external applications. Through this app, users can share their experience of visiting restaurants and provide reviews of foods reach the restaurants they want to go to. Basically, this app will help build a social community for food lovers.
-## **1.2. Scope of Project**
+## **3.1.2. Scope of Project**
 "Restaurant Review App according to Geographic Location" is a GPS-based mobile application that helps users find the closest restaurants based on the user's current location and other features such as top rated restaurants, restaurant type, and more.
 Restaurant owners can provide restaurant information using this application. This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. For example, the manager can verify reviews posted in the restaurant's comments section.
 This information will form the basis for the search results displayed to the user. An administrator also uses this application to manage the system and keep information accurate. The administrator can, for example, update restaurants and manage user information.
@@ -99,7 +103,7 @@ Thanks to this navigator, users can easily find the closest and most perfect pla
 
 
 
-## **1.3. Glossary (Definitions, Abbreviations, Acronyms)**
+## **3.1.3. Glossary (Definitions, Abbreviations, Acronyms)**
 Android Studio: A mobile coding environment for creating an mobile application for Google Play.
 
 Real Time Maps App (Application): Mobile application software which prepared to work on mobile devices.
@@ -122,15 +126,15 @@ DB: Database
 
 IEEE: Institute of Electrical and Electronics Engineers
 
-## **1.4. Overview of Document**
+## **3.1.4. Overview of Document**
 This SRS document is generated by using the IEEE STD 830-1998. Also, the rest of the document contains five important parts which are Introduction, Overall Description, Specific Requirements and References.
 Introduction part describes an overview of the whole SRS. Overall description part contains general information that is not too specific and is provided as a background for the following sections. Specific Requirements contains more detail and presents the requirements with many different diagrams that illustrate the functional requirements of the project.
-# **2. Overall Description**
-## **2.1. Product Perspective**
+# **3.2. Overall Description**
+## **3.2.1. Product Perspective**
 This section will give an overview of the whole system. The system will be explained in its context to show how the system interacts with other systems and introduce the basic functionality of it. It will also describe what type of stakeholders that will use the system and what functionality is available for each type. At last, the constraints and assumptions for the system will be presented.
- ### **2.1.1. Development Methodology**
+ ### **3.2.1.1. Development Methodology**
 This system will consist of two parts: one mobile application and one web server. The mobile application will be used to find restaurants and view information about them while the web server will be used for managing the information about the restaurants and the system as a whole.  The mobile application will need to communicate to a GPS application within the mobile phone, which in turn communicates with a physical GPS device to find the location of the user. The GPS will provide the mobile application with locations of both the user and the restaurants and the distance between them, but it will also provide maps and the functionality to display the application’s data on the map. The functionality provided by the GPS will be embedded into the application in order for the user to be able to use the functions in the application in a seamlessly manner. Since this is a data-centric product it will need somewhere to store the data. For that, a database will be used. Both the mobile application and web server will communicate with the database, however in slightly different ways. The mobile application will only use the database to get data while the web server will also add and modify data. All of the database communication will go over the Internet.
-## **2.2. Product Functions**
+## **3.2.2. Product Functions**
 Getting user position: After receiving permission from the user we receive their coordinates from their mobile phone.
 Getting desired position: After receiving a position name from the user, get the desired location’s mathematical coordinates from the database and send that to the receiver.
 Creating a Map: After getting position and desired position create a 2D map using road map creator(Open for change) to wanted position using the most ideal way.
@@ -138,12 +142,12 @@ Sending a mail: If a user gets banned or one or more of the user's reviews are g
 Update Restaurants/Reviews: As we don't want our information of restaurants or reviews to be old we constantly update our reviews or restaurant information.
 CheckImage:(Optional): Check if the image entered is a food or food related or other image, if not food ignore image, else receive image.
 Authentication Services: Making sure user is not bot and User has entered from legal ways.
-## **2.3. User Characteristics**
+## **3.2.3. User Characteristics**
 In particular, the users who use this project are the people who have difficulty in deciding what to eat and where to go, and they need options for this. Users should have this information for functions such as search, GPS information and filtering. They should also be aware of the use of mobile phones.
-## **2.4. Constraints**
+## **3.2.4. Constraints**
 The mobile application is constrained by the system interface to the GPS navigation system within the mobile phone. Since there are multiple system and multiple GPS manufacturers, the interface will most likely not be the same for every one of them. Also, there may be a difference between what navigation features each of them provide. The Internet connection is also a constraint for the application. Since the application fetches data from the database over the Internet, it is crucial that there is an Internet connection for the application to function. Both the web server and the mobile application will be constrained by the capacity of the database. Since the database is shared between both application it may be forced to queue incoming requests and therefore increase the time it takes to fetch data.
-## **2.5. Assumptions and Dependencies**
-### **2.5.1. Assumptions**
+## **3.2.5. Assumptions and Dependencies**
+### **3.2.5.1. Assumptions**
 -User expected to know how Google Maps is used.
 
 -User should have bare minimum knowledge regarding smart phone usage.
@@ -154,7 +158,7 @@ The mobile application is constrained by the system interface to the GPS navigat
 
 -We hope users upload images relevant to their comments. 
 
-### **2.5.2. Dependencies**
+### **3.2.5.2. Dependencies**
 -User should give access to GPS services.
 
 -User should have stable internet connections.
@@ -163,22 +167,22 @@ The mobile application is constrained by the system interface to the GPS navigat
 
 -This application is not made for specified users so it doesn’t have text-to voice services so User is expected to have the capacity to see.
 
-# **3. Specific Requirements**
-## **3.1. External Interface Requirements**
-### **3.1.1. User Interfaces**
+# **3.3. Specific Requirements**
+## **3.3.1. External Interface Requirements**
+### **3.3.1.1. User Interfaces**
  User Interface must be in a clear and user-friendly structure. UI should provide the users consistency of users’ information. Also, possible errors should be minimized because of the situation of target user group. If user meets any error during using the system, error messages should help the user in positive, actionable and professional approach. Also, error messages should be appropriate for user knowledge and situation. The user interface should be successfully designed not to encounter any difficulties.
  The target user group in the project is the people who are undecided about where to go and what to eat and need options. So the UI filtering option should be good and the options should be well listed.
 
-### **3.1.2. Hardware Interfaces**
+### **3.3.1.2. Hardware Interfaces**
 The project is a mobile based application. Client side application will be developed as an Android application. To use this system, User should have an Android based operating system. In addition, a camera may be needed for this project in order to comment on restaurants by adding photos. There will also be a server. And on this server, information such as restaurant type, score, location and user information will be stored here.
 
-### **3.1.3. Software Interfaces**
+### **3.3.1.3. Software Interfaces**
 To develop the Android application, Eclipse will be used as a client-side IDE. Also, Java is the main programming language to develop Android applications in Eclipse. Android Studio will be used and Google libraries will be used.
 
 In addition, in order to develop this project, Google's own database, especially the Google API, will be provided by Başarsoft, and information will be gained about roads and a map library. This library will help us to define successful and minimum error.
 
-## **3.2. Use Cases:**
-### **3.2.1. Open Page**
+## **3.3.2. Use Cases:**
+### **3.3.2.1. Open Page**
 Use Case: Open page
 * Register 
 * Login as Admin 
@@ -221,7 +225,7 @@ Typical Flow Description:
 	"Login as Anonymous " button.
 
 
-### **3.2.2. Registration Page**
+### **3.3.2.2. Registration Page**
 
 Use Case Name: Registration Page
 
@@ -259,7 +263,7 @@ Typical Flow Description:
 	2. The system checks whether the Username and E-mail are already registered.
 	3. If there is an error condition, it is indicated on the screen. Re-enters user information.
 
-### **3.2.3.  Member Login Page**
+### **3.3.2.3.  Member Login Page**
 
 Use Case Diagram:
 
@@ -301,7 +305,7 @@ Typical Flow Description:
 	2. The system sends a password reset mail to the e-mail address.
 	3. The user can reset his password in line with the incoming mail.
 
-### **3.2.4. Admin Login**
+### **3.3.2.4. Admin Login**
 
 Use Case Diagram:
 
@@ -340,7 +344,7 @@ Typical Flow Description:
         Alternatives:	
         1) Admin enters Reboot code.
 
-### **3.2.5. Anonymous Login**
+### **3.3.2.5. Anonymous Login**
 
 Use Case Diagram:
 
@@ -376,7 +380,7 @@ Typical Flow Description:
 	2) System sets user’s login type as Anonymous .
 	3) Sets acceptable operations.	
 
-### **3.2.6. Adding to the blacklist**
+### **3.3.2.6. Adding to the blacklist**
 
 Use Case Diagram:
 
@@ -419,7 +423,7 @@ Typical Flow Description:
 
 
 
-### **3.2.7. Filtering**
+### **3.3.2.7. Filtering**
 
 Use Case Diagram:
 
@@ -460,7 +464,7 @@ Typical Flow Description:
 	Alternate Stream Description:
 	1. If there is no restaurant in the desired type or range, it will receive an error message.
 
-### **3.2.8. Showing Restaurant Details**
+### **3.3.2.8. Showing Restaurant Details**
 
 Use Case Diagram:
 
@@ -501,7 +505,7 @@ Typical Flow Description:
 	6) Restaurant are listed according to their location.
 	7) Restaurants are shown in search.
 
-### **3.2.9. Reviewing Restaurants**
+### **3.3.2.9. Reviewing Restaurants**
 
 Use Case Diagram:
 
@@ -541,7 +545,7 @@ Typical Flow Description:
 	3) If UC-12 is called refresh Restaurant page.
 	4) If UC-10 is called, the restaurant reviews page is refreshed.
 
-### **3.2.10. Commenting And Rating**
+### **3.3.2.10. Commenting And Rating**
 
 Use Case Diagram:
 
@@ -597,7 +601,7 @@ Typical Flow Description:
 	Alternate Stream Description:
 	If the 1st user has not been to this restaurant, he/she will receive an error message and cannot give points.
 
-### **3.2.11. Deleting Reviews**
+### **3.3.2.11. Deleting Reviews**
 
 Use case name: Deleting reviews
 
@@ -632,7 +636,7 @@ Typical Flow Description:
 	4) If there is no difference Then Let the review be there.
 
 
-### **3.2.12. GPS Services**
+### **3.3.2.12. GPS Services**
 
 Use case name: GPS services
 
@@ -670,7 +674,7 @@ Typical Flow Description:
 	4b) If User closes the app before the user reaches their destination nothing would happen.
 	5a) UC6 is called.
 
-### **3.2.13. Show Restaurants**
+### **3.3.2.13. Show Restaurants**
 
 Use Case Diagram:
 
@@ -712,7 +716,7 @@ Typical Flow Description:
 	5) Map is done user would choose.
 
 
-### **3.2.14. Send To Restaurants**
+### **3.3.2.14. Send To Restaurants**
 
 Use Case Diagram:
 
@@ -752,25 +756,25 @@ Typical Flow Description:
 	4) Created a shortest route to the restaurant.
 	5) A map is drawn as an app.
 
-## **3.3. Performance Requirements**
+## **3.3.3. Performance Requirements**
 For the best performance user’s should have updated Android services in their phone and Network connection to have stable and up to date info regarding restaurants. 
-## **3.4. Security Requiments**
+## **3.3.4. Security Requiments**
 For security, we are holding our user's data in web database so there won't be any data of any user in another user's mobile device. Also we are going to add encryption to our database when uploading data so even when someone manage to get user's data in their hands they could not read or change that data as they want.
-## **3.5. Design Constraint**
+## **3.3.5. Design Constraint**
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
-## **3.6. Software System Attributes**
-### **3.6.1. Portability**	
+## **3.3.6. Software System Attributes**
+### **3.3.6.1. Portability**	
 We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones [4]. After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
-### **3.6.2. Usability**	
+### **3.3.6.2. Usability**	
 This application is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
-### **3.6.3. Reliability**
+### **3.3.6.3. Reliability**
 First of all we are making sure no bot’s are entered to this application. Also we are making sure users are logged in to make reviews for any restaurant so our program will be quite reliable also for our user’s comfort. We are also going to use store user data in separate database which only admin can reach that database.
-### **3.6.4. Availability**	
+### **3.3.6.4. Availability**	
 This mobile application is going to be available on Google Play Store so anyone who has Google Play in their phone, and has network connection can use this application.
-### **3.6.5. Security**
+### **3.3.6.5. Security**
 For security, we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
 
-# **4. Reference**
+# **3.3.4. Reference**
 
 1. What Is a Use Case & How To Write One | Wrike. Accessed on: https://www.wrike.com/blog/what-is-a-use-case/.
 
@@ -784,7 +788,7 @@ For security, we are going to put user data in separate database. Also we could 
 
 6. API Nedir? Ne İşe Yarar? | ceaksan | Web Analisti & Veri Bilimi Meraklısı. Accessed on: https://ceaksan.com/tr/api-nedir.
 
-
+4.Software Design Description
 # 1. Introduction
 Software Design Description, is a document to detail implementation and design of the project in question and detailing it with visuals.
 ## 1.1. Purpose
