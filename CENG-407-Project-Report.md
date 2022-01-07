@@ -620,7 +620,7 @@ Overview:
 
 When the user clicks the scan button this use case is called this use case is the parent of UC4 and UC3.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: UC12, UC13
 
