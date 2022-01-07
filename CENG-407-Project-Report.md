@@ -175,7 +175,7 @@ Overview:
 
 This use case is the page with the options to login to the application.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related Use Cases: -
 
@@ -217,7 +217,7 @@ Overview:
 
 This use case allows users to register with the system.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related Use Cases: UC-01
 
@@ -255,7 +255,7 @@ Overview:
 
 This use case allows users to log into the system.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related Use Cases: UC-01
 
@@ -294,7 +294,7 @@ Overview:
 The role of an admin is important to manage the mobile application maintainability after the deployment. The potential actions that the restaurant admin 
 can perform. This is a super user role that can control or edit the roles of all the other actors in the system. The admin can add, delete or edit the menu items. The admin can edit the users and their roles in the system.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: UC-01
 
@@ -332,7 +332,7 @@ Overview:
 
 When user’s do not want to waste their time to logging in and just search restaurants around them or look for particular restaurant’s reviews. Calls login setter for system,sets value of user to anonymous.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: UC-01
 
@@ -368,7 +368,7 @@ Overview:
 
 When a particular User constantly writes wrong reviews that deletes or add’s inappropriate images below food images they are added to blacklist so they can’t reenter this app. 
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: -
 
@@ -415,7 +415,7 @@ Actors: Anonymous,User
 
 Overview: This use case allows users and Admin to filter by distance and meal options when choosing a restaurant.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases:
 
@@ -452,7 +452,7 @@ Overview:
 
 When the show button is pressed Restaurant names, average points, location difference between user and restaurant would show if clicked show other reviews according to different user’s reviews to that particular restaurant.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: -
 
@@ -494,7 +494,7 @@ Overview:
 When users are choosing the restaurants that they would like to eat they would like to make sure that the restaurant is good so reviewing restaurants uc 
 is used to give users an easier way to make sure that restaurant is good.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: UC-10, UC-11, UC-12
 
@@ -533,7 +533,7 @@ Overview:
 
 The user can write a review and see all the reviews of a selected restaurant from these screens. The review includes the rating and an opinion about the restaurant. This use case also allows users to rate restaurants. 
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases:-
 
@@ -585,7 +585,7 @@ Overview:
 
 When other users find particular review useful for what they are searching for they would give it a positive point, or if it is fake, irrelevant to the food or not useful to the user’s they could give it a negative point, when a review gets lot genitive points than positive it automatically gets removed by the system.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: UC-10
 
@@ -662,7 +662,7 @@ Overview:
 
 When user would like to choose a restaurant around him/her, he/she opens the map every restaurant around the user with different colours according to average points that restaurant has, would have a button that would send user to that location.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: UC-14
 
@@ -704,7 +704,7 @@ Overview:
 
 When User would choose the restaurant that he/she would like to go he/she press the button and the location would open in Google Maps with given coordinates.
 
-References: [1], [2], [3]
+References: [16], [17], [18]
 
 Related use cases: -
 
@@ -734,7 +734,7 @@ For security, we are holding our user's data in web database so there won't be a
 The design shall be according to IEEE Standard 1016-1998 Recommended Practice for Software.
 ## **3.3.6. Software System Attributes**
 ### **3.3.6.1. Portability**	
-We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones [4]. After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
+We are creating a mobile application as around 97.2% of Turkey's population are using mobile phones [19]. After looking at this we could say that around 97% of Turkeys population might use our project on their phone so our project will be pretty portable.
 ### **3.3.6.2. Usability**	
 This application is created for those who are not so close with mobile phones so this app will be pretty easy to use and user friendly.
 ### **3.3.6.3. Reliability**
@@ -743,20 +743,6 @@ First of all we are making sure no bot’s are entered to this application. Also
 This mobile application is going to be available on Google Play Store so anyone who has Google Play in their phone, and has network connection can use this application.
 ### **3.3.6.5. Security**
 For security, we are going to put user data in separate database. Also we could use encryption for changing their data in case of data stealing thieves can't reach users' data in a short time.
-
-# **3.4. Reference**
-
-1. What Is a Use Case & How To Write One | Wrike. Accessed on: https://www.wrike.com/blog/what-is-a-use-case/.
-
-2. UML Use Case Examples of Common Scenarios | EdrawMax. Accessed on: https://www.edrawsoft.com/article/use-case-diagram-examples.html.
-
-3. Designing Use Cases for a Project - GeeksforGeeks. Accessed on: https://www.geeksforgeeks.org/designing-use-cases-for-a-project/.
-
-4. Akıllı telefon harcamaları yüzde 50 arttı - Son Dakika Haberleri. Accessed on: https://www.trthaber.com/haber/ekonomi/akilli-telefon-harcamalari-son-bir-yilda-yuzde-50-artti-571161.html.
-
-5. Google Maps Platform: Maps API nedir? | Başarsoft. Accessed on: https://www.basarsoft.com.tr/google-maps-platform-api-nedir/.
-
-6. API Nedir? Ne İşe Yarar? | ceaksan | Web Analisti & Veri Bilimi Meraklısı. Accessed on: https://ceaksan.com/tr/api-nedir.
 
 # 4. Software Design Description
 # 4.1. Introduction
