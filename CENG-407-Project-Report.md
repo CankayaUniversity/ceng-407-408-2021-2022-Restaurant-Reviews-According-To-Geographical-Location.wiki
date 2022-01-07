@@ -836,7 +836,7 @@ For now, the language used to build this application is Java and on the client s
 
 ![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
 
-## 4.3.4. UI'S (If permission is not given delete)[23]
+## 4.3.4. UI'S[23]
 
 ### 4.3.4.1. User Log-in
 Members who have previously registered on this page, admin or anonymous accounts can log in to the site. They can log in by typing a user name and password in the relevant section
