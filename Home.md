@@ -12,12 +12,14 @@ EATIE is a project that helps users find restaurants based on their needs. The m
 
 # Contents
 
-[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Literature-Review/)
+[Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Literature-Review/)
 
-[Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Work-Plan/)
+[CENG-407 Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Work-Plan/)
 
 [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Requirement-Specification)
 
-[Web Page](https://prjctrwatgl.wixsite.com/findanddine)
+[CENG-407 Project Web Page](https://prjctrwatgl.wixsite.com/findanddine)
 
 [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Design-Description-(SDD))
+
+[CENG-407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/CENG-407-Project-Report)
