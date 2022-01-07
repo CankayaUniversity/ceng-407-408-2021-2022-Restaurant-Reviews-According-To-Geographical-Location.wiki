@@ -151,7 +151,7 @@ To develop the Android application, Eclipse will be used as a client-side IDE. A
 
 In addition, in order to develop this project, Google's own database, especially the Google API, will be provided by Başarsoft, and information will be gained about roads and a map library. This library will help us to define successful and minimum error.
 
-## **3.3.2. Use Cases:**
+## **3.3.2. Use Cases**
 ### **3.3.2.1. Open Page**
 Use Case: Open page
 * Register 
