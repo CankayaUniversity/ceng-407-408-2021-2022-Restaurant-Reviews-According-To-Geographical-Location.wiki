@@ -159,8 +159,8 @@ To develop the Android application, Eclipse will be used as a client-side IDE. A
 In addition, in order to develop this project, Google's own database, especially the Google API, will be provided by Başarsoft, and information will be gained about roads and a map library. This library will help us to define successful and minimum error.
 
 ## **3.3.2. Use Cases**
-### **3.3.2.1. Open Page**
-Use Case: Open page
+### **3.3.2.1. Opening Page**
+Use Case: Opening page
 * Register 
 * Login as Admin 
 * Login as Anonymous
@@ -170,7 +170,7 @@ Use Case Diagram:
 
 ![Open Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/openpageuc1.PNG?raw=true)
 
-Use Case Name: Open Page
+Use Case Name: Opening Page
 
 Use Case Number: UC-01
 
@@ -839,27 +839,30 @@ For now, the language used to build this application is Java and on the client s
 ## 4.3.4. UI'S (If permission is not given delete)[23]
 
 ### 4.3.4.1. User Log-in
+Members who have previously registered on this page, admin or anonymous accounts can log in to the site. They can log in by typing a user name and password in the relevant section
 
 ![gir](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Giris.jpeg?raw=true)
 
 ### 4.3.4.2. New User
+Users who have not registered before can register from this page. It is necessary to enter e-mail, password and user name in the relevant sections.
 
 ![New](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniK.jpeg)
 
 ### 4.3.4.3. Show Restaurants in app
+In this section, we can view the restaurants. We can also view the average ratings of restaurants.
 
 ![Goster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Mekanlar.jpeg)
 
 ### 4.3.4.4. Show Reviews of Restaurant(For Logged User)
-
+Users who have previously registered on this page can comment on restaurants and view restaurant reviews.
 ![Uye](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/yorumlar.jpeg)
 
 ### 4.3.4.5. Show Reviews of Restaurant(For Anonymous User) 
-
+Anonymous people cannot comment on restaurants on this page, but can view restaurant reviews.
 ![Anonim](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/anonimlerdeyorum.jpeg)
 
 ### 4.3.4.6. New Review
-
+This part is the part of commenting. After typing the comment in a certain field, the add comment button is clicked. At the same time, points are given to  the restaurant from this part.
 ![NewUye](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YenYorum.jpeg)
 
 ### 4.3.4.7. Show Restaurants in Map
@@ -907,6 +910,7 @@ Whether users will be allowed to withdraw their points is a topic that discussed
 There are ways to add a restaurant to the system and we discuss solutions on how it can be done. The system has an Administrator role which has the ability to add/modify restaurant details. Additionally, the system can allow registered users to "Add a Restaurant" but this addition is simply stored as "suggestions" which are evaluated by the administrator before they actually appear formally in the system.
 
 # 6. Conclusion
+As a result, it can be said that a literature review for the system was made and the methods to be used were decided according to this research. After the literature review, the software requirements specifications document is prepared. This document provides information about the functionality and performance criteria of the systems. The final document is the software design disclosure document, which contains information about the architecture of the system as well as the UI design information. This report covers all the theoretical aspects of recommendation systems and the next step in the project is the implementation of a system that covers the theoretical knowledge prepared in this document.
 
 # 7. References
 
