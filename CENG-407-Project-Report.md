@@ -940,7 +940,7 @@ As our project is a mobile project that is going to run in Users phones our proj
 
 ## 4.4.4. Assumption and Dependencies
 
-Assumption and Dependencies are written in the SRS file please check from there.
+Assumption and Dependencies are written in the Software Specification Requierements.
 
 # 5. Discussion
 
