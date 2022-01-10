@@ -846,7 +846,7 @@ For now, the language used to build this application is Java and on the client s
 
 ### 4.3.3.6. Database Diagram[25]
 
-![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Database.jpeg?raw=true)
+![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/image.png?raw=true)
 
 ## 4.3.4. UI'S[23]
 
