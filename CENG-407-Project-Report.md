@@ -807,42 +807,42 @@ For now, the language used to build this application is Java and on the client s
 
 ## 4.3.1. Class Diagram [24]
 
-![Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/WhatsApp%20Image%202021-12-28%20at%2022.02.05.jpeg?raw=true)
+![Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/ClassDiagramSon.jpeg?raw=true)
 
 ## 4.3.2. Sequence Diagrams[23]
 
 ### 4.3.2.1. Admin
 
-![Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Admin.jpeg)
+![Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/AdminSequenceSon.jpeg?raw=true)
 
 ### 4.3.2.2. Anonymous
 
-![Anonymous](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/main/Anonymous.jpeg)
+![Anonymous](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/AnonymousSequenceSon.jpeg?raw=true)
 
 ### 4.3.2.3. Logged User
 
-![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Logged.jpeg)
+![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/LoggedSequenceSon.jpeg?raw=true)
 
 ## 4.3.3. Flowcharts[23]
 
 ### 4.3.3.1. ShowRestaurants
 
-![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/ShowRestaurantsFC.jpeg?raw=true)
+![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/ShowSon.jpeg?raw=true)
 
 ### 4.3.3.2. GiveReview
 
-![GiveRewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GiveRewiewFC.jpeg?raw=true)
+![GiveRewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YorumlamaSon.jpeg?raw=true)
 
 ### 4.3.3.3. GivePointsToReviews
-![Pointing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GivePointFC.jpeg?raw=true)
+![Pointing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YorumPuanlamaSon.jpeg?raw=true)
 
 ### 4.3.3.4. AddingToBlackList
 
-![GaraListe](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GaraListe.jpeg?raw=true)
+![GaraListe](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GaraListeEklemeSon.jpeg?raw=true)
 
 ### 4.3.3.5. Sign-in
 
-![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniUye.jpeg?raw=true)
+![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/GirisSon.jpeg?raw=true)
 
 ### 4.3.3.6. Database Diagram[25]
 
@@ -858,7 +858,7 @@ Members who have previously registered on this page, admin or anonymous accounts
 ### 4.3.4.2. New User
 Users who have not registered before can register from this page. It is necessary to enter e-mail, password and user name in the relevant sections.
 
-![New](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YeniK.jpeg)
+![New](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/NewUserSon.jpeg?raw=true)
 
 ### 4.3.4.3. Show Restaurants in app
 In this section, we can view the restaurants. We can also view the average ratings of restaurants.
@@ -875,6 +875,7 @@ Anonymous people cannot comment on restaurants on this page, but can view restau
 
 ### 4.3.4.6. New Review
 This part is the part of commenting. After typing the comment in a certain field, the add comment button is clicked. At the same time, points are given to  the restaurant from this part.
+
 ![NewUye](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/YenYorum.jpeg)
 
 ### 4.3.4.7. Show Restaurants in Map
