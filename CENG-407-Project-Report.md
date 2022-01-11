@@ -457,7 +457,7 @@ Typical Flow Description:
 
 Use Case Diagram:
 
-![Showing restaurant details](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/detail.jpeg?raw=true)
+![Showing restaurant details](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/3.3.2.8.jpeg?raw=true)
 
 Use Case Name: Showing Restaurant Details
 
