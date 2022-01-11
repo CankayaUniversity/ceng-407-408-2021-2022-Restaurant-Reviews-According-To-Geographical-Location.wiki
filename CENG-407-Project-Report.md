@@ -667,7 +667,7 @@ Typical Flow Description:
 
 Use Case Diagram:
 
-![Showing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/3.3.2.13_d%C3%BCzeltme.jpeg?raw=true)
+![Showing Restaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/3.13_sonuncu_son.jpeg?raw=true)
 
 Use case name: Show restaurants
 
@@ -709,7 +709,7 @@ Typical Flow Description:
 
 Use Case Diagram:
 
-![Creating a map](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/3.3.2.14_d%C3%BCzeltme.jpeg?raw=true)
+![Creating a map](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/3.14_sonuncu_son.jpeg?raw=true)
 
 Use case name: Send to restaurants
 
