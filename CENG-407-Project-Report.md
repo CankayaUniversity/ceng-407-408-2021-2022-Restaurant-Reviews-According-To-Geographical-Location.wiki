@@ -18,8 +18,6 @@ Most of us have thought about where to go while eating, but we may not be able t
 
 The Restaurant Reviews according to Geographical Location project report consists of Introduction, Literature Review, Software Requirement Specification, Software Design Description, Discussion, Conclusion and References sections. Details on the content of the project are available in our report.
 
-As a result, it can be said that the methods to be used for the system were decided according to the researches and a literature review was made. After the literature review, the software requirements specifications document is prepared. This document provides information on the functionality and performance criteria of the systems. The final document is the software design disclosure document, which contains information about the architecture of the system. In addition, we have added the UI design information. This report covers all theoretical aspects of recommendation systems and the next step in the project is the implementation of a system that covers the theoretical information prepared in this document.
-
 # 2. Literature Review
 
 # 2.1. Introduction
