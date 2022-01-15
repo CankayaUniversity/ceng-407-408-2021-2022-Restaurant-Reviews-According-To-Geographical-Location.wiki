@@ -786,8 +786,8 @@ In the Introduction section, information was given about the purpose and design 
 * SDD: Software design document is a written description of the software product. Software design document is a document written and given by the software designer to guide the software developer team through the architecture of the software project. 
 * UML: UML (Unified Modeling Language) is an emerging language for modeling business systems. Although it is generally used in the software industry, it is used by those who want to explain business systems, a process or any job with graphics.
 * DFD: Data flow diagram is a form of diagram that is closer to programming. The level system is used and as the level systems starting from zero increase, the detail is specified.
-* User: Any user character that is yet to register to the system.
-* Admin: The user character that supervised the system and a registered administration user.
+* User: the character that is using our system.
+* Admin: The user  who checks if the system is running smoothly and blacklists users who purposely give fake review.
 * Anonymous: A user who can use the system in a limited way without being a member of the system.
 * Database: The database where the registered users of the system are stored with their personal information.
 * Class Diagram: A modeling language that is used in the software development process.
