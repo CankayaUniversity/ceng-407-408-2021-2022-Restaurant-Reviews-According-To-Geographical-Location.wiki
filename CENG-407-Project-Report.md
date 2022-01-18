@@ -939,9 +939,14 @@ Whether users will be allowed to withdraw their points is a topic that discussed
 There are ways to add a restaurant to the system and we discuss solutions on how it can be done. The system has an Administrator role which has the ability to add/modify restaurant details. Additionally, the system can allow registered users to "Add a Restaurant" but this addition is simply stored as "suggestions" which are evaluated by the administrator before they actually appear formally in the system.
 
 # 6. Conclusion
+
 As a result, we made a literature review for the system and decided the methods we would choose according to this review. After the literature review, we prepared the software requirements specifications document. SRS provides information about the serviceableness and performance criteria of the systems. The final document is the software design disclosure document that contains information about the architecture of the system. This report contains the entire theoretical part of our application. In addition, we have added the UI design information to this report. The last step of our project for the next term is the implementation of the system that contains the theoretical information we have been processing in this document.
 
-# 7. References
+# 7. Acknowledgement
+
+We would like to thank our advisor, Prof. Dr. Hadi Hakan MARAŞ, who contributed to the completion of this report.
+
+# 8. References
 
 1. Layona Rita & Budi Yulianto, An Implementation of Location Based Service (LBS) for Community Tracking. Accessed on: https://journal.binus.ac.id/index.php/comtech/article/view/3749/3129 .
 2. Girish Deore1, Pranav Shete. To Study the Inclination of Consumers in Baner Area in Relation to the Online Food Ordering. Accessed on: https://hmct.dypvp.edu.in/Documents/Girish-Paper.pdf .
