@@ -1,0 +1,1 @@
+(https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/raw/main/CENG%20407%20Projectsunum-son%20hali%20.pptx)
