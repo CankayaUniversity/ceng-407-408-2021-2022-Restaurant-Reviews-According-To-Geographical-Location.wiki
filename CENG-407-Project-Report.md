@@ -194,7 +194,7 @@ Use Case: Opening page
 
 Use Case Diagram:
 
-![Open Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/openpageuc1.PNG?raw=true)
+![Open Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/openpageuc1.PNG?raw=true)
 
 Use Case Name: Opening Page
 
