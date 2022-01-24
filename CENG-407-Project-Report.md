@@ -4,7 +4,7 @@
 
 # Word
 
-[WORD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Project_report%20(1).docx)
+[WORD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/CENG-407%20Project%20Report.docx)
 
 # Abstract
 
