@@ -4,11 +4,11 @@ Doç. Dr. Hadi Hakan MARAŞ
 
 # Project Members
 
-201811046 Coşkun Oruç
-
 201711061 Beste Şankaynağı
 
 201711071 Baran Yiğit
+
+201811046 Coşkun Oruç
 
 # Project Description
 
