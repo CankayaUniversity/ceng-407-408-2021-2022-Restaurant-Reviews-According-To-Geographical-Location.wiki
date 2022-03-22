@@ -1,3 +1,16 @@
+# 1. Introduction
+
+# 2. Features to be tested
+
+# 3. Features not to be tested
+
+# 4. Pass Fail Criteria
+
+# 5. References
+
+
+# 6.Test Cases
+
 -Entered a valid Id and Password->Login Suscesful,Role is activated.
 {
 
