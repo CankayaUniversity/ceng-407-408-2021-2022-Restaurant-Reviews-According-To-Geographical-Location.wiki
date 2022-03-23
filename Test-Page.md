@@ -1,12 +1,16 @@
 # 1. Introduction
 
-## 1.2 Overview
+## 1.1. Version Control
+
+## 1.2. Overview
 
 In this test plan document, the purpose is to test the functions of the Restaurant Reviews according to Geographical Location project according to the Software Requirement Specification (SRS) and Software Design Description (SDD) files that were uploaded in the CENG-407 project.
 
-## 1.3 Scope
+## 1.3. Scope
 
 This test plan document has test cases for User Type Choice (Logged User and Anonymous User), Log-In (also for Logged User and Anonymous User), Commenting (Making Review and Comment, Give Rating), Showing Reviews and Filtering. Each of these functions will be detailed in this document.
+
+## 1.4. Glossary
 
 # 2. Features to be tested
 
@@ -16,7 +20,7 @@ This test plan document has test cases for User Type Choice (Logged User and Ano
 
 If given function is handling the way it is detailed in Software Requirement Specification (SRS) and Software Design Description (SDD), then the function passes the test case; else the task fails. There might be some further time or performance constraints for certain tasks which are going to be detailed further.
 
-## 4.1 Exit Criteria
+## 4.1. Exit Criteria
 
 In this document, “H” refers to Highest priority and “M” refers to Medium priority. If all the High (also called “H”) and Medium (also called “M”) priority cases are passed the product is considered to be successful. Optional priorities will be discussed later.
 
