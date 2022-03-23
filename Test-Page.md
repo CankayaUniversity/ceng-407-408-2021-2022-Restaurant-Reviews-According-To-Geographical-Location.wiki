@@ -12,7 +12,13 @@ This test plan document has test cases for User Type Choice (Logged User and Ano
 
 # 3. Features not to be tested
 
-# 4. Pass Fail Criteria
+# 4. Pass/Fail Criteria
+
+If given function is handling the way it is detailed in Software Requirement Specification (SRS) and Software Design Description (SDD), then the function passes the test case; else the task fails. There might be some further time or performance constraints for certain tasks which are going to be detailed further.
+
+## 4.1 Exit Criteria
+
+In this document, “H” refers to Highest priority and “M” refers to Medium priority. If all the High (also called “H”) and Medium (also called “M”) priority cases are passed the product is considered to be successful. Optional priorities will be discussed later.
 
 # 5. References
 
