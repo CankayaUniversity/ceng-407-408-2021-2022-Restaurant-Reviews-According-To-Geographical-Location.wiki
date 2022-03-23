@@ -12,6 +12,14 @@ This test plan document has test cases for User Type Choice (Logged User and Ano
 
 ## 1.4. Glossary
 
+* LG – Login
+* US – User
+* GR – Give Review, Give Rate
+* SR – Show Review
+* RR – Rate Review
+* FR – Filter Restaurant
+* TF – Tag Filter
+
 # 2. Features to be tested
 
 # 3. Features not to be tested
