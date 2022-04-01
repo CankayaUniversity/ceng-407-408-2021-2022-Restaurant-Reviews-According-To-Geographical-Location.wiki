@@ -21,8 +21,25 @@ This test plan document has test cases for User Type Choice (Logged User and Ano
 * TF – Tag Filter
 
 # 2. Features to be tested
+## 2.1 Open Page (OP)
+The start page contains basic buttons to interact with the application such as sign up and sign in.
+## 2.2 Login  Up (LU)
+Members using the app enter an email and password. Then click the Sign Up button and the account should be created successfully
+## 2.3 Login (LG)
+Users enter their email and password. After clicking the Member Login button, it redirects to the homepage.
+## 2.4 Filtering(FR)
+It includes features such as food type and distance. The user clicks on the desired filtering feature and selects the save button. Afterwards, suitable restaurants are listed.
+## 2.5 Give Rate(GR)
+Users give points to the restaurants they go to. These scores are then kept and averaged.
+## 2.6 Show Reviews (SR)
+Users can access the comments by clicking the show reviews button.
+## 2.7 Give Reviews (GR)
+Members can make critiques and recommendations about the restaurant they go to by clicking on the comment section.
+## 2.8 Mapping (MP)
+It runs location information and directions that take users to the restaurant they want.
 
 # 3. Features not to be tested
+Technical work related to the hardware of the mobile device will not be tested. Features such as  whether the internet connection is working will not be tested during the test scenario.
 
 # 4. Pass/Fail Criteria
 
