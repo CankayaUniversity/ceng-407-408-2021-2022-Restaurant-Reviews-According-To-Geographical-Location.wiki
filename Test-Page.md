@@ -50,14 +50,19 @@ In this document, “H” refers to Highest priority and “M” refers to Mediu
 
 ## 6.1  Login Part
 
+![Login Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.1.jpeg)
 
 ## 6.2  Reviewing Part
 
+![Reviewing Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.2.jpeg)
 
 ## 6.3  Searching Part
 
+![Searching Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.3.jpeg)
 
 ## 6.4  UserError Part
+
+![UserError Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.4.jpeg)
 
 # 7.Detailed Test Cases 
  
