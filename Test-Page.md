@@ -2,7 +2,7 @@
 
 ## 1.1. Version Control
 
-We are going to write this after finishing the project
+Version Control part will be specified after finishing the project.
 
 ## 1.2. Overview
 
@@ -23,9 +23,9 @@ The start page contains basic buttons to interact with the application such as s
 Members using the app enter an email and password. Then click the Sign Up button and the account should be created successfully
 ## 2.3 Login (LG)
 Users enter their email and password. After clicking the Member Login button, it redirects to the homepage.
-## 2.4 Filtering(FR)
+## 2.4 Filtering (FR)
 It includes features such as food type and distance. The user clicks on the desired filtering feature and selects the save button. Afterwards, suitable restaurants are listed.
-## 2.5 Give Rate(GR)
+## 2.5 Give Rate (GR)
 Users give points to the restaurants they go to. These scores are then kept and averaged.
 ## 2.6 Show Reviews (SR)
 Users can access the comments by clicking the show reviews button.
