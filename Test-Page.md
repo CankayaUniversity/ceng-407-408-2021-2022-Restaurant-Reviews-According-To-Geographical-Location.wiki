@@ -2,6 +2,8 @@
 
 ## 1.1. Version Control
 
+We are going to write this after finishing the project
+
 ## 1.2. Overview
 
 In this test plan document, the purpose is to test the functions of the Restaurant Reviews according to Geographical Location project according to the Software Requirement Specification (SRS) and Software Design Description (SDD) files that were uploaded in the CENG-407 project.
