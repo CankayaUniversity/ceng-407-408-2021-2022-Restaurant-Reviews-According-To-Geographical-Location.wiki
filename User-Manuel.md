@@ -27,7 +27,7 @@ Enter The ID of the Deleted part,Select what is deleted review,restourant or use
 In this page users could look at restourants around their location and their average rate İn this page,this apge is same for both Anonymous users and logged users.
 when we click at a restourant we could see their reviews(Which i tell about in part 5)
 
-![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/4.png)
+![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/7.png)
 
 ## 5-Show reviews page
 In this page we could see what other users say about this restourant and by clicking green button we could say that this review is useful but if red button is pressed that means this review is not helpful.
@@ -38,13 +38,13 @@ And if the users would  like to add a new revşew we could press in the right bo
 ## 6-Add Reviews page 
 When users would like to give a new review based on what he go throught in this restourants he could give his review and press send button to send his review.
 
-![AddReview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.png)
+![AddReview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/4.png)
 
 
 ## 7-Show Maps page
 User could send his position to recive restourants based on his location;also usser could create a map from his location to desired location based on his location.
 
-![Map](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/7.png)
+![Map](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.png)
 
 
 
