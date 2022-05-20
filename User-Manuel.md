@@ -6,7 +6,7 @@ Firstly User has to download the application from Google Play Store,Then from th
 phone's application List.This is the page that shows up when we open up the application,if this is the first time they are using
 our application they must sign up(I Talked about SignUp details in 2.part)or they could enter as anonymous users.after signin up they could enter their UserId and password to look at restourants around their location.
 
-![mainpage](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/1.png)
+![mainpage](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Screenshot_1.png)
 
 ## 2-Sign Up Page
 
