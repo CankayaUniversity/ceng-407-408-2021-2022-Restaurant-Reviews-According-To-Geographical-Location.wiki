@@ -1,1 +1,1 @@
-[CENG-407 Project Presentation](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FCankayaUniversity%2Fceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location%2Fmain%2FCENG%2520407%2520Projectsunum-son%2520hali%2520.pptx&wdOrigin=BROWSELINK)
+[CENG-407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Project%20Deliverables/CENG-407%20Project%20Presentation.pptx)
