@@ -1,1 +1,1 @@
-![ProjectPoster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Project_poster.png)
+![ProjectPoster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Project%20Deliverables/Project_poster.png)
