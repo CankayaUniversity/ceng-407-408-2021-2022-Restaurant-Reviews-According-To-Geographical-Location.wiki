@@ -14,7 +14,7 @@ This test plan document has test cases for User Type Choice (Logged User and Ano
 
 ## 1.4. Glossary
 
-![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Glossory.jpeg?raw=true)
+![Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Glossary.jpeg?raw=true)
 
 # 2. Features to be tested
 ## 2.1 Open Page (OP)
