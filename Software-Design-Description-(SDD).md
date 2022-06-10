@@ -54,15 +54,15 @@ For now, the language used to build this application is Java and on the client s
 
 ### 3.2.1. Admin
 
-![Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Admin.jpeg)
+![Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Sequence%20Diagrams/Admin.jpeg)
 
 ### 3.2.2. Anonymous
 
-![Anonymous](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/main/images/Anonymous.jpeg)
+![Anonymous](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Sequence%20Diagrams/Anonymous.jpeg)
 
 ### 3.2.3. Logged_User
 
-![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Logged.jpeg)
+![Logged_User](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Sequence%20Diagrams/Logged.jpeg)
 
 ## 3.3. Flowcharts[2]
 
