@@ -1,6 +1,6 @@
 # Project Advisor
 
-[Doç. Dr. Hadi Hakan MARAŞ](http://www.cankaya.edu.tr/akademik_birimler/cv/Do%C3%A7.Dr.HadiHakanMARA%C5%9E.html)
+[Doç. Dr. Hadi Hakan MARAŞ]()
 
 # Project Members
 
