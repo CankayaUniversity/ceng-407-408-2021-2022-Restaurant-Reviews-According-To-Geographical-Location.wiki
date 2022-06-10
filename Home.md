@@ -16,12 +16,6 @@ EATIE is a project that helps users find restaurants based on their needs. The m
 
 # Contents
 
-[Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Literature-Review-(LR))
-
-[Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Design-Description-(SDD))
-
-[Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Requirement-Specification-(SRS))
-
 [CENG-407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/Project%20Deliverables/CENG-407%20Project%20Presentation.pptx)
 
 [CENG-407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/CENG-407-Project-Report)
@@ -39,3 +33,9 @@ EATIE is a project that helps users find restaurants based on their needs. The m
 [CENG-408 Test Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/CENG-408-Test-Page)
 
 [CENG-408 User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/CENG-408-User-Manuel)
+
+[Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Literature-Review-(LR))
+
+[Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Design-Description-(SDD))
+
+[Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/Software-Requirement-Specification-(SRS))
