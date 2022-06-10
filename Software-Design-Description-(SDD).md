@@ -68,26 +68,26 @@ For now, the language used to build this application is Java and on the client s
 
 ### 3.3.1. ShowRestaurants
 
-![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/ShowRestaurantsFC.jpeg?raw=true)
+![ShowRestaurants](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Flowcharts/ShowRestaurantsFC.jpeg?raw=true)
 
 ### 3.3.2. GiveReview
 
-![GiveRewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/GiveRewiewFC.jpeg?raw=true)
+![GiveRewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Flowcharts/GiveRewiewFC.jpeg?raw=true)
 
 ### 3.3.3. GivePointsToReviews
-![Pointing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/GivePointFC.jpeg?raw=true)
+![Pointing](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Flowcharts/GivePointFC.jpeg?raw=true)
 
 ### 3.3.4. AddingToBlackList
 
-![GaraListe](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/GaraListe.jpeg?raw=true)
+![GaraListe](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Flowcharts/GaraListe.jpeg?raw=true)
 
 ### 3.3.5. Sign-in
 
-![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/YeniUye.jpeg?raw=true)
+![NewUser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Flowcharts/YeniUye.jpeg?raw=true)
 
 ### 3.3.6. Database Diagram[4]
 
-![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Database.jpeg?raw=true)
+![Database](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Flowcharts/Database.jpeg?raw=true)
 
 ## 3.4. UI'S (If permission is not given delete)[2]
 
