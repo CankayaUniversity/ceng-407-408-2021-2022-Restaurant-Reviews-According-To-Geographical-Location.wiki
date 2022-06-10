@@ -48,7 +48,7 @@ For now, the language used to build this application is Java and on the client s
 
 ## 3.1. Class Diagram [3]
 
-![Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/WhatsApp%20Image%202021-12-28%20at%2022.02.05.jpeg?raw=true)
+![Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Class%20Diagram/WhatsApp%20Image%202021-12-28%20at%2022.02.05.jpeg?raw=true)
 
 ## 3.2. Sequence Diagrams[2]
 
