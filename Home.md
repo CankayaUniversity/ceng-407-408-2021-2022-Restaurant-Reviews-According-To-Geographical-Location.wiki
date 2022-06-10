@@ -36,4 +36,4 @@ EATIE is a project that helps users find restaurants based on their needs. The m
 
 [CENG-408 Test Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/CENG-408-Test-Page)
 
-[CENG-408 User Manuel]()
+[CENG-408 User Manuel](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/wiki/CENG-408-User-Manuel)
