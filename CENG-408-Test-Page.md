@@ -49,74 +49,74 @@ In this document, “H” refers to Highest priority and “M” refers to Mediu
 
 ## 5.1  Login Part
 
-![Login Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.1.jpeg)
+![Login Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/6.1.jpeg)
 
 ## 5.2  Reviewing Part
 
-![Reviewing Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.2.jpeg)
+![Reviewing Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/6.2.jpeg)
 
 ## 5.3  Searching Part
 
-![Searching Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.3.jpeg)
+![Searching Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/6.3.jpeg)
 
 ## 5.4  UserError Part
 
-![UserError Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/6.4.jpeg)
+![UserError Part](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/6.4.jpeg)
 
 # 6.Detailed Test Cases 
  
 ## 6.1  LG.US01
 
-![LG.US01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Lg.Us01.jpeg?raw=true)
+![LG.US01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Lg.Us01.jpeg?raw=true)
 
 ## 6.2  LG.US02
 
-![LG.Us02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Lg.Us02.jpeg?raw=true)
+![LG.Us02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Lg.Us02.jpeg?raw=true)
 
 ## 6.3  LG.US03
 
-![Lg.Us03](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Lf.Us03.jpeg?raw=true)
+![Lg.Us03](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Lf.Us03.jpeg?raw=true)
 
 ## 6.4  LG.US04
 
-![LG.US04](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Lg.Us04.jpeg?raw=true)
+![LG.US04](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Lg.Us04.jpeg?raw=true)
 
 ## 6.5  GR.RS01
 
-![Gr.Rs01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Gr.Rs01.jpeg?raw=true)
+![Gr.Rs01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Gr.Rs01.jpeg?raw=true)
 
 ## 6.6  GR.RS02
 
-![Gr.Rs02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Gr.Rs02.jpeg?raw=true)
+![Gr.Rs02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Gr.Rs02.jpeg?raw=true)
 
 ## 6.7  GR.RS03
 
-![Gr.Rs03](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Gr.Rs03.jpeg?raw=true)
+![Gr.Rs03](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Gr.Rs03.jpeg?raw=true)
 
 ## 6.8  GR.DR01
 
-![Gr.Dr01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Gr.Dr01.jpeg?raw=true)
+![Gr.Dr01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Gr.Dr01.jpeg?raw=true)
 
 ## 6.9  GR.SR01
 
-![Gr.Sr01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Gr.Sr01.jpeg?raw=true)
+![Gr.Sr01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Gr.Sr01.jpeg?raw=true)
 
 ## 6.10 FR.TF01
 
-![FR.Tf01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Fr.TF01.jpeg?raw=true)
+![FR.Tf01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Fr.TF01.jpeg?raw=true)
 
 ## 6.11 MP.SL01
 
-![Mp.Sl01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Mp.Sl01.jpeg?raw=true)
+![Mp.Sl01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Mp.Sl01.jpeg?raw=true)
 
 ## 6.12 UE.RL01
 
-![Ue.Rl01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Ue.Rl01.jpeg?raw=true)
+![Ue.Rl01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Ue.Rl01.jpeg?raw=true)
 
 ## 6.13 UE.RL02
 
-![Ue.Rl02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Ue.Rl02.jpeg?raw=true)
+![Ue.Rl02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Ue.Rl02.jpeg?raw=true)
 
 ## 6.14 UE.RL03
 
-![Ue.Rl03](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Ue.Rl03.jpeg?raw=true)
+![Ue.Rl03](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Restaurant-Reviews-According-To-Geographical-Location/blob/main/images/Test%20Cases/Ue.Rl03.jpeg?raw=true)
